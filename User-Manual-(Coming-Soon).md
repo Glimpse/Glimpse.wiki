@@ -1,4 +1,4 @@
- 1. **What is Glimpse?**
+ 1. **Why Use Glimpse?**
     * *Elevator pitch of Glimpse, its features and uses with screenshots and demo video.*
  2. **Getting Started With Glimpse**
     1. Installation via NuGet
@@ -17,7 +17,9 @@
             * *How to turn on logging and change the log file location.*
         3. Tabs, Pipeline Inspectors and other "discoverables"
             * *How to force Glimpse to ignore "discoverables".*
-    6. Getting Help
+    6. Changes Since Beta
+        * *Coverage of the changes made for 1.0*
+    7. Getting Help
         * *Pointers to GitHub issues, StackOverflow and Developers List*
  3. **Tabs**
     * *Each page in this section will be linked to directly from the Glimpse UI*
@@ -46,5 +48,7 @@
         * *How report bugs and open feature requests*
     2. Documentation
         * *How to contrib documentation*
-    3. Developer Community
+    3. Write a Blog Post
+        * *Provide links to Glimpse logo and resources*
+    4. Join the Community
         * *Links to dev list, stackoverflow and API documentation*
