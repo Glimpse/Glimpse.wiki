@@ -24,7 +24,7 @@
     8. More Information
         * *Links to podcasts and videos*
             * [Hanselminutes 273: Glimpse - A client-side Glimpse into your server](http://www.hanselminutes.com/273/glimpse-a-client-side-glimpse-into-your-server)
-            * [Hanselminutes 338: Glimpse gets a benefactor - Can Open Source and Commercial Software live together?]
+            * [Hanselminutes 338: Glimpse gets a benefactor - Can Open Source and Commercial Software live together?](http://www.hanselminutes.com/338/glimpse-gets-a-benefactor-can-open-source-and-commercial-software-live-together)
             * [Herding Code 124: Anthony van der Hoorn and Nik Molnar on Glimpse](http://herdingcode.com/?p=355)
  3. **Tabs**
     * *Each page in this section will be linked to directly from the Glimpse UI*
