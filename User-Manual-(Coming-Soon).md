@@ -21,6 +21,11 @@
         * *Coverage of the changes made for 1.0*
     7. Getting Help
         * *Pointers to GitHub issues, StackOverflow and Developers List*
+    8. More Information
+        * *Links to podcasts and videos*
+            * [Hanselminutes 273: Glimpse - A client-side Glimpse into your server](http://www.hanselminutes.com/273/glimpse-a-client-side-glimpse-into-your-server)
+            * [Hanselminutes 338: Glimpse gets a benefactor - Can Open Source and Commercial Software live together?]
+            * [Herding Code 124: Anthony van der Hoorn and Nik Molnar on Glimpse](http://herdingcode.com/?p=355)
  3. **Tabs**
     * *Each page in this section will be linked to directly from the Glimpse UI*
     1. Binding
