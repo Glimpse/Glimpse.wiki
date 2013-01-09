@@ -1,0 +1,50 @@
+ 1. **What is Glimpse?**
+    * *Elevator pitch of Glimpse, its features and uses with screenshots and demo video.*
+ 2. **Getting Started With Glimpse**
+    1. Installation via NuGet
+        * *Breakdown of packages (Glimpse.AspNet vs. Glimpse.Mvc3 vs Glimpse), and installation via Visual Studio and console.*
+    2. Manual Installation
+        * *Downloading the DLL's, updating `web.config`*
+    3. First Run
+        * *Hitting Glimpse.axd the first time, explanation of the buttons and introduction to bookmarklets*
+    4. Using Glimpse
+        * *Minimizing, Closing, Popout, URL bar, Updates, Help*
+    5. Configuring Glimpse
+        * *Coverage of the various configuration options in `web.config`*
+        1. Security
+            * *Cover default policies, generated `GlimpseSecurityPolicy` stub, how to configure policies and how to move Glimpse.axd's path*
+        2. Logging
+            * *How to turn on logging and change the log file location.*
+        3. Tabs, Pipeline Inspectors and other "discoverables"
+            * *How to force Glimpse to ignore "discoverables".*
+    6. Getting Help
+        * *Pointers to GitHub issues, StackOverflow and Developers List*
+ 3. **Tabs**
+    * *Each page in this section will be linked to directly from the Glimpse UI*
+    1. Binding
+        * *(MVC Only)*
+    2. Config
+    3. Execution
+        * *(MVC Only)*
+    4. Metadata
+        * *(MVC Only)*
+    5. Routes
+    6. Session
+    7. Timeline
+    8. Trace
+    9. Views
+        * *(MVC Only)*
+ 3. **Customizing Glimpse**
+    1. Tabs
+        * *Simple overview on creating a custom tab*
+    2. Logging
+        * *How to hook the trace tab into popular logging frameworks like Log4Net and NLog*
+    3. Plugins
+        * *Discus plugin ecosystem and describe how to acquire and install additional plugins*
+ 4. **Contributing**
+    1. Bugs & Feature Requests
+        * *How report bugs and open feature requests*
+    2. Documentation
+        * *How to contrib documentation*
+    3. Developer Community
+        * *Links to dev list, stackoverflow and API documentation*
