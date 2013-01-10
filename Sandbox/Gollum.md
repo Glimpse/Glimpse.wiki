@@ -1,6 +1,8 @@
 # Gollum Tests
 ***
 ## Tests
- - [x] Sidebar
- - [x] Footer
- - [ ] Header
+Sidebar Supported
+Footer Supported
+Header **Not** Supported
+
+Lists **Not** Supported
