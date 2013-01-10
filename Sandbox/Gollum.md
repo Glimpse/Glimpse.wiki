@@ -1,4 +1,6 @@
 # Gollum Tests
-
-## Sidebar Files
 ***
+## Tests
+- [x] Sidebar
+- [x] Footer
+- [ ] Header
