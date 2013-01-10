@@ -8,6 +8,8 @@
 
 ***
 ## Tests
+[Link Test](Resource-Endpoints)
+
 Sidebar Supported
 Footer Supported
 Header **Not** Supported
