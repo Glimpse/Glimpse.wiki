@@ -1,5 +1,3 @@
-<!-- --- title: Title Override -->
-
 # Gollum Tests
 ***
 ## Tests
