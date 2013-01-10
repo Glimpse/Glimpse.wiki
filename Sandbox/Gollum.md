@@ -19,4 +19,4 @@ Build Status Indicator
 ```
 
 
-```html:Glimpse/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
+```html:/Glimpse/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
