@@ -17,3 +17,7 @@ Lists **Not** Supported
 
 ```html:glimpse/glimpse/System.Web.Abstraction/source/ReadMe.txt```
 
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
