@@ -2,7 +2,7 @@
 ***
 [![Build Status](https://secure.travis-ci.org/github/gollum.png?branch=master)](http://travis-ci.org/github/gollum)
 
-![Build Status](http%3A%2F%2Fteamcity.codebetter.com%2Fapp%2Frest%2Fbuilds%2FbuildType%3A(id%3Abt428)%2FstatusIcon)
+![Build Status](http://teamcity.codebetter.com/app/rest/builds/buildType:%28id:bt428%29/statusIcon)
 
 [[http://teamcity.codebetter.com/app/rest/builds/buildType:(id:bt428)/statusIcon]]
 
