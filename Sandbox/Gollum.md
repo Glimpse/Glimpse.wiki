@@ -6,18 +6,15 @@ Build Status Indicator
 ## Tests
 [Link Test](Resource-Endpoints)
 
-Sidebar Supported
-Footer Supported
-Header **Not** Supported
-
-Lists **Not** Supported
-
-[Normal Hyperlink](http://google.com)
-
 ```ruby
   def foo
     puts 'bar'
   end
 ```
-***
 ```html:Glimpse/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
+
+```html
+<body>
+  <h1>test</h1>
+</body>
+```
