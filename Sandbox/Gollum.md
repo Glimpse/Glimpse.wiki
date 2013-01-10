@@ -7,3 +7,5 @@ Header **Not** Supported
 
 Lists **Not** Supported
 
+[Normal Hyperlink](http://google.com)
+
