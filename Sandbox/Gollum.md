@@ -9,4 +9,10 @@ Lists **Not** Supported
 
 [Normal Hyperlink](http://google.com)
 
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
+
 
