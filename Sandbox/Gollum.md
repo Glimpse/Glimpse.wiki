@@ -15,9 +15,9 @@ Lists **Not** Supported
   end
 ```
 
-```html:glimpse/glimpse/System.Web.Abstraction/source/ReadMe.txt```
+```html:Glimpse/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
 
 {{{{{{ blue-modern
   alice->bob: Test
-  bob->alice: Test response
+  bob->alice: Back
 }}}}}}
