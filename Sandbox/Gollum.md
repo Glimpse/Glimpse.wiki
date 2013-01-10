@@ -1,3 +1,5 @@
+<!-- --- title: Title Override -->
+
 # Gollum Tests
 ***
 ## Tests
@@ -7,4 +9,3 @@ Header **Not** Supported
 
 Lists **Not** Supported
 
-<!-- --- title: Title Override -->
