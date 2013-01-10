@@ -15,9 +15,4 @@ Lists **Not** Supported
   end
 ```
 ***
-{{{{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Back
-}}}}}}
-***
 ```html:Glimpse/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
