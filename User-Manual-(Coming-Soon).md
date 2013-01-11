@@ -29,18 +29,14 @@
  3. **Tabs**
     * *Each page in this section will be linked to directly from the Glimpse UI*
     1. Binding
-        * *(MVC Only)*
     2. Config
     3. Execution
-        * *(MVC Only)*
     4. Metadata
-        * *(MVC Only)*
     5. Routes
     6. Session
     7. Timeline
     8. Trace
     9. Views
-        * *(MVC Only)*
  3. **Customizing Glimpse**
     1. Tabs
         * *Simple overview on creating a custom tab*
