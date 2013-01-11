@@ -1,5 +1,5 @@
  1. **Why Use Glimpse?**
-    * *Elevator pitch of Glimpse, its features and uses with screenshots and demo video.*
+    * *Elevator pitch of Glimpse, its features and uses with screenshots.*
  2. **Getting Started With Glimpse**
     1. Installation via NuGet
         * *Breakdown of packages (Glimpse.AspNet vs. Glimpse.Mvc3 vs Glimpse), and installation via Visual Studio and console.*
