@@ -18,5 +18,6 @@ Build Status Indicator
 </body>
 ```
 
+This seems broken to me
 
-```html:nikmd23/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
+```html:Glimpse/Glimpse/System.Web.Abstraction/source/ReadMe.txt```
