@@ -27,3 +27,7 @@ As if this view into your application wasn't enough, there are even more mind-bl
 * Aim Sessions - Trace and analyse traffic from other devices using a bookmarklet
 * Discrete Tracing - Analyse traffic from production instances using a bookmarklet to gather data from your customers' browsing
 * Customisable - Glimpse is Open Source Software (OSS) so you can improve and adapt it however you want, but by simply creating a new assembly, referencing the Glimpse.Core.dll and implementing the IGlimpsePlugin interface is practically all you need to start creating your own custom plugins and tabs.
+
+## The Bottom Line
+
+Glimpse empowers the web developer with an information-rich, comprehensive view into the entire breadth of the application, making your task easier and more productive.
