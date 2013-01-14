@@ -1,4 +1,4 @@
- 1. **Why Use Glimpse?**
+ 1. **[Why Use Glimpse?](https://github.com/Glimpse/Glimpse/wiki/Why-use-Glimpse%3F)**
     * *Elevator pitch of Glimpse, its features and uses with screenshots.*
  2. **Getting Started With Glimpse**
     1. Installation via NuGet
