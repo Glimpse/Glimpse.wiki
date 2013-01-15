@@ -47,7 +47,7 @@
     3. Plugins
         * *Discus plugin ecosystem and describe how to acquire and install additional plugins*
  4. **Contributing**
-    1. Bugs & Feature Requests [nikmd23](http://github.com/nikmd23/)
+    1. Bugs & Feature Requests
         * *How report bugs and open feature requests*
     2. Documentation
         * *How to contrib documentation*
