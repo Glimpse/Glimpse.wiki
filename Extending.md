@@ -1,14 +1,5 @@
 The Glimpse team is providing general plugins for ASP.NET and ASP.NET MVC, however it may be beneficial to use additional plugins. Third parties that build frameworks or applications on top of ASP.NET may provide their own plugins to allow an insight in what is happening on the server. 
 
-## Ideas
-If you are using your own application framework, you may want to write a Glimpse plugin for that. Examples would be:
-
-* **Current User Plugin**: Information about the currently logged on user with information about the permissions or roles the user has or site customization settings of the user.
-* **Caching Plugin**: If you run your own caching framework, you may want some metrics on how well the cache works.
-* **Complex data structures**: A site uses a complex data structure that drives certain aspects of the site that changes during runtime. A plugin could visualize the structure and the content of the data during the time of the request.
-* **Settings**: In addition to app settings you site may use additional settings stored in the database or another configuration store. A plugin could display these settings.
-* **Data Access Layer**: There may be Glimpse plugins for Entity Framework or nHibernate in the future, but if you have your own data access layer, you could write a plugin to show all hits to the database. This is especially helpful in cases where you can't use SQL Profiler.
-
 ## Getting started
 We recommend to create a new assembly for your plugins and then reference the Glimpse.Core assembly and your business logic assemblies. This way there is no direct dependency of your business logic assemblies on Glimpse.
 
@@ -43,8 +34,19 @@ namespace Sample.Docs
 }
 ```
 
-All we need to do is implement the ITab interface. In this case though, we have implemented TabBase, as it takes care of some defaults for us. The `Name` property will be used as the caption of the tab, so make sure you don't create a name that is already there.
+All we need to do is implement the `ITab` interface. In this case though, we have implemented `TabBase`, as it takes care of some defaults for us. The `Name` property will be used as the caption of the tab, so make sure you don't create a name that is already there.
 
 The meat of the class is in GetData, this is called by the Glimpse framework and the data it returns is serialized as JSON according to the Glimpse protocol and is then sent to the browser.
 
 To be super flexible we return a generic List of object arrays. The very first object array holds the headers. In our case: `Key` and `Value`. We then just add a few more object arrays with data which translate into rows under our Sample tab.
+
+
+
+## Ideas
+If you are using your own application framework, you may want to write a Glimpse plugin for that. Examples would be:
+
+* **Current User Plugin**: Information about the currently logged on user with information about the permissions or roles the user has or site customization settings of the user.
+* **Caching Plugin**: If you run your own caching framework, you may want some metrics on how well the cache works.
+* **Complex data structures**: A site uses a complex data structure that drives certain aspects of the site that changes during runtime. A plugin could visualize the structure and the content of the data during the time of the request.
+* **Settings**: In addition to app settings you site may use additional settings stored in the database or another configuration store. A plugin could display these settings.
+* **Data Access Layer**: There may be Glimpse plugins for Entity Framework or nHibernate in the future, but if you have your own data access layer, you could write a plugin to show all hits to the database. This is especially helpful in cases where you can't use SQL Profiler.
