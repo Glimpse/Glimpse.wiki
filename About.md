@@ -23,9 +23,9 @@ Aside from offering out-of-the-box debugging information, it also opens up oppor
 
 As if this view into your application wasn't enough, there are even more mind-blowing things you can monitor and discover:
 
-* Aim Sessions - Trace and analyse traffic from other devices using a bookmarklet
+* Remote Sessions - Trace and analyse traffic from other devices using a bookmarklet
 * Discrete Tracing - Analyse traffic from production instances using a bookmarklet to gather data from your customers' browsing
-* Customisable - Glimpse is Open Source Software (OSS) so you can improve and adapt it however you want, but by simply creating a new assembly, referencing the `Glimpse.Core.dll` and implementing the `ITab` interface is practically all you need to start creating your own custom plugins and tabs.
+* [[Customisable|Extending]] - Glimpse is Open Source Software (OSS) so you can improve and adapt it however you want, but by simply creating a new assembly, referencing the `Glimpse.Core.dll` and implementing the `ITab` interface is practically all you need to start creating your own custom plugins and tabs.
 
 ## Installation
 Installing Glimpse is incredibly easy. It can be installed manually but by far the easiest way is to use Visual Studio's Nuget package manager. Simply open Nuget and search the online package site for "Glimpse". Depending on whether you're building an ASP.Net webforms or MVC site, pick the appropriate package and click the corresponding Install button. Nuget will download and install Glimpse in your solution.
