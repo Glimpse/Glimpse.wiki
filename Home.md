@@ -11,7 +11,7 @@ In the simplest terms, what Firebug does for client-side debugging, Glimpse does
 * Just works: Once its included, Glimpse just works and doesn't get in your way
 * Rich array of plugins: Whether its ASP.NET or MVC, there is probably a plugin for what you want
 
-[[More details...|Why use Glimpse]]
+[[More details about why to use Glimpse...|Why use Glimpse]]
 
 ## Getting Started With Glimpse
 
