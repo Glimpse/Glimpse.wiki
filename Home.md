@@ -3,7 +3,8 @@ _Glimpse's documentation is currently in the process of being rewritten. If you'
 ## Overview 
 Glimpse allows you to take a never before seen look inside your server. Instead of forcing you to go line by line inside your code, Glimpse does the work for you. It tells you exactly what's going on with each request. It's able to summarize your server data in a way that facilitates ease of understanding. Glimpse is the tool that not only lets you follow your code, it combines and displays your data in such a way that the debugging process that once took hours can now take minutes. 
 
-## Why use Glimpse
+## About
+In the simplest terms, what Firebug does for client-side debugging, Glimpse does for server-side debugging. It provides the best view into the inner workings of your application within the server while remaining incredibly easy to install, configure and use. Glimpse allows you to view your application's configuration settings, database connection strings, request pipeline and the server environment details themselves.
 
 * Debug faster: See what your server is really doing under the hood
 * Be more productive: Stop setting endless breakpoints trying to catch a problem
