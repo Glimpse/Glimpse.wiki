@@ -27,10 +27,14 @@ This is the easiest way to add Glimpse to your project. If you don't have NuGet 
 Open the NuGet console: 'View -> Other Windows -> Package Manager Console'
 
 For a web site or web application project type:
-`Install-Package Glimpse
+```
+Install-Package Glimpse
+```
 
 Or for a MVC3 project type:
+```
 `Install-Package Glimpse.MVC3
+```
 
 The package manager will copy new DLLs into your bin directory, make changes to your web.config file and will add a readme file to the `App_Readme` folder.
 
