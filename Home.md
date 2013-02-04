@@ -24,6 +24,11 @@ Glimpse has to be added on a per-site basis, not once per server. It does not ma
 
 [[More details...|Getting started]]
 
+## [[Plugins/Tabs|Default Tabs]]
+Each server plugin corresponds to a tab on the client and a data provider on the server. The data on a tab is displayed in a tabular way. In many cases the data has nested sections where one cell is actually another table. Depending on the size of the nested data we display the table right away or just show the beginning of the underlining JSON and you need to 
+
+[[More details...|Default Tabs]]
+
 ## [[Extending|Extending]]
 The Glimpse team is providing general plugins for ASP.NET and ASP.NET MVC, however it may be beneficial to use additional plugins. Third parties that build frameworks or applications on top of ASP.NET may provide their own plugins to allow an insight in what is happening on the server. 
 
