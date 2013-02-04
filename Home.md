@@ -3,7 +3,12 @@ _Glimpse's documentation is currently in the process of being rewritten. If you'
 ## Overview 
 Glimpse allows you to take a never before seen look inside your server. Instead of forcing you to go line by line inside your code, Glimpse does the work for you. It tells you exactly what's going on with each request. It's able to summarize your server data in a way that facilitates ease of understanding. Glimpse is the tool that not only lets you follow your code, it combines and displays your data in such a way that the debugging process that once took hours can now take minutes. 
 
-## Why use Glimpse
+## [[Why use Glimpse?|Why use Glimpse]]
+
+* Debug faster: See what your server is really doing under the hood
+* Be more productive: Stop setting endless breakpoints trying to catch a problem
+* Just works: Once its included, Glimpse just works and doesn't get in your way
+* Rich array of plugins: Whether its ASP.NET or MVC, there is probably a plugin for what you want
 
 ## Getting Started With Glimpse
 
@@ -11,7 +16,7 @@ Glimpse allows you to take a never before seen look inside your server. Instead 
 
 ## Contributing
 
-## Platform Specificatio
+## Platform Specification
 
 ### Endpoints
 The relationship between the client and server is facilitated by the client being able to depend on the server providing a fixed set of Resource Endpoints. These endpoints server not only content assets like images, scripts, etc but there is a Data Endpoint that's sole purpose is to provide the client with the request data it needs to operate. 
