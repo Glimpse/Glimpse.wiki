@@ -11,7 +11,7 @@ Glimpse allows you to take a never before seen look inside your server. Instead 
 
 ## Contributing
 
-## API
+## Platform Specificatio
 
 ### Endpoints
 The relationship between the client and server is facilitated by the client being able to depend on the server providing a fixed set of Resource Endpoints. These endpoints server not only content assets like images, scripts, etc but there is a Data Endpoint that's sole purpose is to provide the client with the request data it needs to operate. 
