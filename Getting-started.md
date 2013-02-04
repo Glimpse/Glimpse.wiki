@@ -47,7 +47,8 @@ Glimpse follows the xcopy deployment approach; all you need to do is copy the Gl
 
 ## Configure Glimpse on the server
 If you installed Glimpse with NuGet you are already good to go, the default settings are meant for local development.
-You can manually configure Glimpse in the web.config file. First we have to tell the ASP.NET configuration system that we have a Glimpse section in web.config. This is done by adding a node to the in the configSections at the very top of the file:
+
+You can manually configure Glimpse in the web.config file. First we have to tell the ASP.NET configuration system that we have a Glimpse section in `web.config`. This is done by adding a node to the in the `configSections` at the very top of the file:
 ```xml
 <configuration>
   <configSections>
