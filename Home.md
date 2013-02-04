@@ -40,6 +40,6 @@ Glimpse was only made possible by the support and dedication of the community. I
 [[More details...|Contributing]]
 
 ## [[Specification|Specification]]
-The Glimpse Protocol is what makes Glimpse unique. It may soon like something complicated but in reality it's only a JavaScript object that is interpreted and rendered. The interpretation that occurs simply makes certain assumptions about how data that is structured a particular way should be formatted. In addition to the protocol, there are a variety of endpoints that the server provides and client utilize to provide extended functionality (i.e. ajax detection, historical requests, etc).
+The Glimpse Protocol is what makes Glimpse unique. It may appear to be complicated but in reality it's only a JavaScript object that is interpreted and rendered. The interpretation that occurs simply makes certain assumptions about how data that is structured a particular way should be formatted. In addition to the protocol, there are a variety of endpoints that the server provides and client utilizes to provide extended functionality (i.e. ajax detection, historical requests, etc).
 
 [[More details...|Specification]]
