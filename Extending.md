@@ -16,7 +16,7 @@ You need to put your plugin into an assembly, an class in the App_Code folder in
 
 ### Hello World Plugin
 Create a new class library assembly (.NET Framework 4), reference the `Glimpse.Core.dll`. You also need to reference `Glimpse.Core.Extensibility` and `System.Web`, then paste the following code into the `class1.cs`:
-```cs
+```c#
 using System.Collections.Generic; 
 using Glimpse.Core.Extensibility;
 
@@ -48,4 +48,3 @@ All we need to do is implement the ITab interface. In this case though, we have 
 The meat of the class is in GetData, this is called by the Glimpse framework and the data it returns is serialized as JSON according to the Glimpse protocol and is then sent to the browser.
 
 To be super flexible we return a generic List of object arrays. The very first object array holds the headers. In our case: `Key` and `Value`. We then just add a few more object arrays with data which translate into rows under our Sample tab.
-
