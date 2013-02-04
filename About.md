@@ -19,7 +19,7 @@ Aside from offering out-of-the-box debugging information, it also opens up oppor
 
 [[More details...|Platform Structure]]
 
-## Advanced Features
+### Advanced Features
 
 As if this view into your application wasn't enough, there are even more mind-blowing things you can monitor and discover:
 
