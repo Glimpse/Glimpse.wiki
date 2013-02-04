@@ -24,7 +24,7 @@ Glimpse has to be added on a per-site basis, not once per server. It does not ma
 
 [[More details...|Getting started]]
 
-## [[Extending/Customizing|Extending]]
+## [[Extending|Extending]]
 The Glimpse team is providing general plugins for ASP.NET and ASP.NET MVC, however it may be beneficial to use additional plugins. Third parties that build frameworks or applications on top of ASP.NET may provide their own plugins to allow an insight in what is happening on the server. 
 
 [[More details...|Extending]]
