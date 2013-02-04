@@ -1,5 +1,7 @@
 _Glimpse's documentation is currently in the process of being rewritten. If you'd like to be involved in the effort, please see [this post in the Glimpse Developers Mailing list](https://groups.google.com/d/topic/getglimpse-dev/lTWjhTXPkqY/discussion) for further instructions._
 
+***
+
 Glimpse allows you to take a never before seen look inside your server. Instead of forcing you to go line by line inside your code, Glimpse does the work for you. It tells you exactly what's going on with each request. It's able to summarize your server data in a way that facilitates ease of understanding. Glimpse is the tool that not only lets you follow your code, it combines and displays your data in such a way that the debugging process that once took hours can now take minutes. 
 
 ## [[About|About]]
