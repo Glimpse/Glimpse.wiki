@@ -1,4 +1,4 @@
-_Glimpse's documentation is currently in the process of being rewritten. If you'd like to be involved in the effort, please see [this post in the Glimpse Developers Mailing list](https://groups.google.com/d/topic/getglimpse-dev/lTWjhTXPkqY/discussion) for further instructions._
+_Glimpse's documentation is currently in the process of being **rewritten**. If you'd like to be involved in the effort, please see [this post in the Glimpse Developers Mailing list](https://groups.google.com/d/topic/getglimpse-dev/lTWjhTXPkqY/discussion) for further instructions. This is the [[outline|Documentation Outline]] that we are currently trying to work to._
 
 ***
 
