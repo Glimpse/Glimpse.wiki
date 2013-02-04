@@ -11,9 +11,17 @@ In the simplest terms, what Firebug does for client-side debugging, Glimpse does
 * Just works: Once its included, Glimpse just works and doesn't get in your way
 * Rich array of plugins: Whether its ASP.NET or MVC, there is probably a plugin for what you want
 
-[[More details about why to use Glimpse...|Why use Glimpse]]
+[[More details...|Why use Glimpse]]
 
-## Getting Started With Glimpse
+## Getting Started
+Glimpse has to be added on a per-site basis, not once per server. It does not make any changes outside of your project or web site directory. It can be installed easily via Nuget or manually by referencing the relevant DLLs. To get up and running your simply need to:
+
+1. Install the Glimpse server components.
+2. Enable Glimpse for your site on the server.
+3. Turn on Glimpse in the browser by setting a cookie.
+4. Click on the Glimpse logo in the bottom right hand corner of your page.
+
+[[More details...|Getting started with Glimpse]]
 
 ## Customizing Glimpse
 
