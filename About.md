@@ -19,7 +19,7 @@ Aside from offering out-of-the-box debugging information, it also opens up oppor
 
 [[More details...|Platform Structure]]
 
-### Advanced Features
+## Advanced Features
 
 As if this view into your application wasn't enough, there are even more mind-blowing things you can monitor and discover:
 
@@ -28,7 +28,8 @@ As if this view into your application wasn't enough, there are even more mind-bl
 * Customisable - Glimpse is Open Source Software (OSS) so you can improve and adapt it however you want, but by simply creating a new assembly, referencing the `Glimpse.Core.dll` and implementing the `ITab` interface is practically all you need to start creating your own custom plugins and tabs.
 
 ## Installation
-
 Installing Glimpse is incredibly easy. It can be installed manually but by far the easiest way is to use Visual Studio's Nuget package manager. Simply open Nuget and search the online package site for "Glimpse". Depending on whether you're building an ASP.Net webforms or MVC site, pick the appropriate package and click the corresponding Install button. Nuget will download and install Glimpse in your solution.
 
 When you're ready to start using Glimpse, simply browse to `http://your-application-url/Glimpse.axd` and click "Turn Glimpse On".
+
+[[More details...|Getting Started]]
