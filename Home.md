@@ -20,6 +20,3 @@ Part of what makes Glimpse simple for Plugin authors to get their data rendering
 Supports the client's ability to check if new updates are available for any of its plugins. 
 
   * [[Notification|Update Notification]] (draft)
-
-## Future Feature Discussion
-* [[ASP.NET Web Optimizations|ASP.NET Web Optimizations and Glimpse]] (in progress)
