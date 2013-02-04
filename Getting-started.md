@@ -28,7 +28,7 @@ Open the NuGet console: 'View -> Other Windows -> Package Manager Console'
 
 For a web site or web application project type:
 ```
-Install-Package Glimpse
+Install-Package Glimpse.aspnet
 ```
 
 Or for a MVC3 project type:
@@ -60,7 +60,7 @@ You can manually configure Glimpse in the web.config file. First we have to tell
 
 All the 'real' Glimpse configuration then happens in the node 'Glimpse' which can be anywhere under the root configuration node. By default there is only one setting which turns on Glimpse:
 ```xml
-<glimpse enabled="true" />
+<glimpse defaultRuntimePolicy="On" />
 ```
 
 You can turn off Glimpse by setting `enable="false"`. By default Glimpse only works for requests that come from the local machine. To change this and find out about more advanced settings, please check the Configuration section in the Reference part.
