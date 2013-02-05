@@ -2,6 +2,7 @@ The Config tab shows web.config data that you might find yourself needing to ref
 
 ## Layout
 [IMAGE - Screen shot]
+
 1. **Key**: The key column shows the name of an xml element found in the site's main web.config file
 1. **Value**: The value column displays selected information about the given element
 1. **AppSettings**: All the app settings that you currently have defined
