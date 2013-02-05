@@ -6,7 +6,7 @@ Each server plugin corresponds to a tab on the client and a data provider on the
  * [[Config|Tab Config]] - Summary of important stuff in your web.config
  * [[Environment|Tab Environment]] - Details of the server environment
  * [[Request|Tab Request]] - What the server received in the request
- * [[Server|TabServer]] - Web server variables available for the request
+ * [[Server|Tab Server]] - Web server variables available for the request
  * [[Session|Tab Session]] - Is using session, what is being stored
  * [[Trace|Tab Trace]] - Trace output for the request
 
