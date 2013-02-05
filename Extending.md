@@ -1,11 +1,11 @@
 The Glimpse team is providing general plugins for ASP.NET and ASP.NET MVC, however it may be beneficial to use additional plugins. Third parties that build frameworks or applications on top of ASP.NET may provide their own plugins to allow an insight in what is happening on the server. 
 
-## Getting started
+## Tabs
 We recommend to create a new assembly for your plugins and then reference the Glimpse.Core assembly and your business logic assemblies. This way there is no direct dependency of your business logic assemblies on Glimpse.
 
 You need to put your plugin into an assembly, an class in the App_Code folder in a web site project does not work.
 
-### Simple Plugin Example
+### Simple Tab Example
 Create a new class library assembly (.NET Framework 4), reference the `Glimpse.Core.dll`. You also need to reference `Glimpse.Core.Extensibility` and `System.Web`, then paste the following code into the `class1.cs`:
 ```c#
 using System.Collections.Generic; 
@@ -46,12 +46,12 @@ In many cases you need to display nested data on your tab where the value is not
 
 [[More details...|More Plugin Examples]]
 
-## Plugin Extensions
+### Plugin Extensions
 Once you have competed your plugin, there are extra features which you might want to take advantage of. You can take advantage of these features as needed and take the form of a number of different interfaces. These provide functions like, links in the UI that reference Documentation for the plugin, controlling how the layout of the plugin renders, etc.
 
 [[More details...|Plugin Extensions]]
 
-## Ideas
+### Ideas
 If you are using your own application framework, you may want to write a Glimpse plugin for that. Examples would be:
 
 * **Current User Plugin**: Information about the currently logged on user with information about the permissions or roles the user has or site customization settings of the user.
