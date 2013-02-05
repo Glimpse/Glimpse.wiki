@@ -46,6 +46,11 @@ In many cases you need to display nested data on your tab where the value is not
 
 [[More details...|More Plugin Examples]]
 
+## Plugin Extensions
+Once you have competed your plugin, there are extra features which you might want to take advantage of. You can take advantage of these features as needed and take the form of a number of different interfaces. These provide functions like, links in the UI that reference Documentation for the plugin, controlling how the layout of the plugin renders, etc.
+
+[[More details...|Plugin Extensions]]
+
 ## Ideas
 If you are using your own application framework, you may want to write a Glimpse plugin for that. Examples would be:
 
