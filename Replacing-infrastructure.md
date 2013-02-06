@@ -15,6 +15,129 @@ Once you have an implementation `IServiceLocator` the platform will use any inst
 ```
 
 ## Common Usages
+By looking at the Overridable Types you can see that the platform allows you to replace a variety of types. The below sample will show you how to create a simple locator and how to register it, with the aim of replacing the default logger with your own (simulating a need to unify logging across your system).
+
+### Service Locator
+This represents the most simple implementation you could have to return a given instance. In a more complex scenario where you are wanting to return multiple instances, you could use a Dictionary (or like structure) to simplify the implementation. Also note that you could use an IOC container.
+```c#
+using System;
+using System.Collections.Generic;
+
+namespace MvcMusicStore.Framework
+{
+    public class MyServiceLocator : Glimpse.Core.Framework.IServiceLocator
+    {
+        private Glimpse.Core.Extensibility.ILogger logger;
+
+        public MyServiceLocator()
+        {
+            logger = new MyLoggingAdapter(LogManager.GetCurrentClassLogger());
+        }
+
+        public T GetInstance<T>() where T : class
+        {
+            var type = typeof(T);
+            if (type == typeof(Glimpse.Core.Extensibility.ILogger))
+            {
+                return logger as T;
+            } 
+
+            return null;
+        }
+
+        public ICollection<T> GetAllInstances<T>() where T : class
+        {
+            return null;
+        }
+    }
+}
+```
+
+### Web.Config
+Simple example of what your `web.config` would look like with the above locator registered.
+```xml
+<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd" serviceLocatorType="MvcMusicStore.Framework.MyServiceLocator, MvcMusicStore" />
+```
+
+### Alternate Logger
+This shows how you could implement an alternative `Glimpse.Core.Extensibility.ILogger` to take advantage of your own infrastructure. In this example we are leveraging `Glimpse.Core.Extensibility.LoggerBase`. This does nothing more than provide some default implementations for some of the "additive" methods prescribed by `Glimpse.Core.Extensibility.ILogger`.
+```c#
+using System;
+using System.Collections.Generic;
+
+namespace MvcMusicStore.Framework
+{
+    public class MyLoggingAdapter : Glimpse.Core.Extensibility.LoggerBase
+    {
+        private NLog.Logger innerLogger;
+
+        public MyLoggingAdapter(NLog.Logger logger)
+        {
+            innerLogger = logger;
+        }
+
+        public override void Trace(string message)
+        {
+            innerLogger.Trace(message);
+        }
+
+        public override void Debug(string message)
+        {
+            innerLogger.Debug(message);
+        }
+
+        public override void Info(string message)
+        {
+            innerLogger.Info(message);
+        }
+
+        public override void Warn(string message)
+        {
+            innerLogger.Warn(message);
+        }
+
+        public override void Error(string message)
+        {
+            innerLogger.Error(message);
+        }
+
+        public override void Fatal(string message)
+        {
+            innerLogger.Fatal(message);
+        }
+
+        public override void Trace(string message, Exception exception)
+        {
+            innerLogger.Trace(message, exception);
+        }
+
+        public override void Debug(string message, Exception exception)
+        {
+            innerLogger.Debug(message, exception);
+        }
+
+        public override void Info(string message, Exception exception)
+        {
+            innerLogger.Info(message, exception);
+        }
+
+        public override void Warn(string message, Exception exception)
+        {
+            innerLogger.Warn(message, exception);
+        }
+
+        public override void Error(string message, Exception exception)
+        {
+            innerLogger.Error(message, exception);
+        }
+
+        public override void Fatal(string message, Exception exception)
+        {
+            innerLogger.Fatal(message, exception);
+        }
+    }
+}
+```
 
 ## Overridable Types
 The following types, `GetInstance` is called and it is valid only to return one implementation of the interface to be returned:
