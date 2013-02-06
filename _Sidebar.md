@@ -3,7 +3,7 @@
 * [[Getting Started|Getting started]]
 * [[Plugins/Tabs|Default Tabs]]
 * [[Extending|Extending]]
-    * [[Complex Plugin Examples|More Plugin Examples]]
+    * [[Extended Plugin Examples|More Plugin Examples]]
     * [[Plugin Extensions|Plugin Extensions]]
     * [[Replacing Infrastructure|Replacing Infrastructure]]
 * [[Contributing|Contributing]]
