@@ -4,7 +4,7 @@ If for whatever reason you're unable to use NuGet through Visual Studio to insta
 
 To activate Glimpse, you have to make changes to your web.config:
 
-The Glimpse configuration has to be registered with the ASP.NET configuration system. This is done by adding a node in the configSections at the very top of the file:
+The Glimpse configuration has to be registered with the ASP.NET configuration system. This is done by adding a node in the `configSections` at the very top of the file:
 
 ```xml
 <configuration>
@@ -15,9 +15,9 @@ The Glimpse configuration has to be registered with the ASP.NET configuration sy
 </configuration>
 ```
 
-Add the main Glimpse configuration section anywhere within <configuration> to enable Glimpse:
+Add the main Glimpse configuration section anywhere within `<configuration>` to enable Glimpse:
 
-```xml<glimpse enabled="true" />```
+`<glimpse enabled="true" />`
 
 Finally you have to plug in Glimpse into the ASP.NET request pipeline. We are using both a http handler and an http module to do this:
 
@@ -63,4 +63,4 @@ If you are switching between the two server options you can have the settings in
 </system.webServer>
 ```
 
-For more information about options in the web.config file, see the configuration page.
+For more information about options in the web.config file, see the [[configuration page|Configuration]].
