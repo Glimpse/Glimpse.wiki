@@ -20,6 +20,7 @@ The Metadata tab shows the model metadata that MVC has used to build the page yo
  * Primary View Model: Shows the metadata associated with the root View Model of the view.
  * View Model Properties: Shows the metadata associated for each of the properties of the root View Model of the view.
 
+
 * What are the bolded properties?
 
   The bolded properties simply represent values that differ from the default. This is designed to help show you what metadata is being set.
