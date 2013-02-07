@@ -33,6 +33,6 @@ This shows the methods that didn't run in the execution pipeline. This can be us
 
 ## Did you know
 
-Understanding filter execution order can be difficult: There is a complex series of rules to determine filter execution order, and these rules have changed between versions of MVC. Glimpse will always show you the actual order of execution, but if you want a deeper understanding you can read the MSDN filters article.
-    That keeping an eye on your Time Elapsed can make a big difference: This may be obvious but by showing the Time Elapsed we can give you an indication as to where a given request is spending its time.
+* **Understanding filter execution order can be difficult:** There is a complex series of rules to determine filter execution order, and these rules have changed between versions of MVC. Glimpse will always show you the actual order of execution, but if you want a deeper understanding you can read the MSDN filters article.
+* **That keeping an eye on your Time Elapsed can make a big difference:** This may be obvious but by showing the Time Elapsed we can give you an indication as to where a given request is spending its time.
 
