@@ -4,14 +4,14 @@ The Views tab shows all calls made to configured View Engine(s) and View(s).
 
 [Image - View tab screenshot]
 
-1. Ordinal: As views are evaluated in sequence, this lets you see the order that MVC is finding views
-1. Requested View: Name of view that is trying to be resolved
-1. Master Override:
-1. Partial: Whether it's a partial view that is trying to be resolved
-1. View Engine: Which view engine is being asked to resolve the view
-1. Check Cache: Whether it's trying to resolve the view from the cache
-1. Found: Whether a view match was found
-1. Details: The details of the match that tried to occur. In the case where a match failed it will show where it checked for matches. In a successful match, it will show the data passed to that view.
+1. **Ordinal**: As views are evaluated in sequence, this lets you see the order that MVC is finding views
+1. **Requested View**: Name of view that is trying to be resolved
+1. **Master Override**:
+1. **Partial**: Whether it's a partial view that is trying to be resolved
+1. **View Engine**: Which view engine is being asked to resolve the view
+1. **Check Cache**: Whether it's trying to resolve the view from the cache
+1. **Found**: Whether a view match was found
+1. **Details**: The details of the match that tried to occur. In the case where a match failed it will show where it checked for matches. In a successful match, it will show the data passed to that view.
 
 ## Did you know
 
@@ -54,11 +54,16 @@ End Class
 
 ## Frequently Asked Questions
 
-* What are the rows highlighted in yellow and why am I seeing more than one?
+* **What are the rows highlighted in yellow and why am I seeing more than one?**
+
   These rows show you successful matches that a View Engine has made. Depending on your scenario you may have many matches as the View Engines may be searched not only to resolve the core view, but also any Partial Views that the page (or Layout / Master Page reference) and/or any DisplayFor/EdititorFor.
-* Why are you showing me non matches (i.e. rows that aren't yellow)?
+
+* **Why are you showing me non matches (i.e. rows that aren't yellow)?**
+
  As this tab is trying to show you how MVC is searching View Egines within your site, its important to show the non matches that are made. This helps you make decisions as to whether any optimizations can be made in this area (i.e. removing unused View Engines) or where something is not behaving as exspected.
-* I don't want all of my View Model's properties to be serialized, how to I suppress properties being serialized?
+
+* **I don't want all of my View Model's properties to be serialized, how to I suppress properties being serialized?**
+
   You may want to do this for any number of reasons. For instance, if you are sending your data models to the view and your data models lazy load from a database (as your can do with Entity Framework or other ORMs), Glimpse will trigger these properties to load. To avoid this from happening, you can either annotate properties that you don't want serialized with a [ScriptIgnore] attribute, or you can implement an IGlimpseConverter. IGlimpseConverters allow for explicit control over how an object is serialized. In the following example a System.Web.Configuration.CustomErrorsSection object has man of its properties removed before serialization:
 
 ```
