@@ -4,7 +4,7 @@ The Ajax tab allows you to view the Glimpse data associated with any ajax reques
 
 [Image - Ajax tab screenshot]
 
-1.  Request URL**: The URL that was accessed by the Ajax request
+1. **Request URL**: The URL that was accessed by the Ajax request
 1. **Status**: Status of the resulting response from the server
 1. **Date/Time**: Date time of the request
 1. **Duration**: Approximate duration of the request
