@@ -2,12 +2,14 @@ The Ajax tab allows you to view the Glimpse data associated with any ajax reques
 
 ## Layout
 
-1 **Request URL**: The URL that was accessed by the Ajax request
-1 **Status**: Status of the resulting response from the server
-1 **Date/Time**: Date time of the request
-1 **Duration**: Approximate duration of the request
-1 **Is Async**: Whether the request was async/sync
-1 **Inspect**: Allows you to select the request you wish to inspect
+[Image - Ajax tab screenshot]
+
+1.  Request URL**: The URL that was accessed by the Ajax request
+1. **Status**: Status of the resulting response from the server
+1. **Date/Time**: Date time of the request
+1. **Duration**: Approximate duration of the request
+1. **Is Async**: Whether the request was async/sync
+1. **Inspect**: Allows you to select the request you wish to inspect
 
 By default the Glimpse panel shows information about the web page currently shown in your browser. It is likely that your page contains JavaScript that makes further requests to the server using Ajax. Because this is happening in the background and no new page is loaded in the browser, the Glimpse panel does not show information about those requests.
 
