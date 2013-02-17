@@ -2,9 +2,9 @@ On the server all configuration happens in the glimpse section of your web.confi
 
 ## ConfigSections
 
-The Glimpse configuration has to be registered with the ASP.NET configuration system. This is done by adding a node in the configSections at the very top of the file:
+The Glimpse configuration has to be registered with the ASP.NET configuration system. This is done by adding a node in the `configSections` at the very top of the file:
 
-```xml
+```
 <configuration>
   <configSections>
     <section name="glimpse" type="Glimpse.Core.Configuration.GlimpseConfiguration" />
@@ -21,7 +21,7 @@ The minimum configuration you need to get Glimpse working is as follows.
 
 All settings for Glimpse are within a Glimpse node under <configuration> The Glimpse node itself can have optional attributes:
 
-```xml
+```
 <glimpse 
     enabled="false" 
     requestLimit="15" 
@@ -43,7 +43,7 @@ The following sections are all sub-sections of the main Glimpse section.
 
 Our first section enables the IP address filtering:
 
-```xml
+```
 <ipAddresses>
     <add address="127.0.0.1" />
     <!--IPv4-->
@@ -56,7 +56,7 @@ Shown here are the defaults, meaning Glimpse only accepts requests from the loca
 
 If you want to use Glimpse in a remote browser you need to add the IP address of that machine. This is straightforward when you are only using IPv4, however on Vista and Windows 7 you may be on IPv6 only. Use "ipconfig" in cmd.exe to find out the IPv6 address of the machine with the browser and then add it to the allowed addresses:
 
-```xml
+```
 <ipAddresses>
     <add address="127.0.0.1" />
     <add address="192.168.100.59" />
@@ -73,7 +73,7 @@ The next section is the blacklist for plugins, the default is empty:
 
 Which means we don't blacklist any plugins and all available plugins send data down to the browser. You can remove certain plugins by adding them to the section like this:
 
-```xml
+```
 <pluginBlacklist>
       <add plugin="Glimpse.Mvc3.Plugin.MetaData" />
       <add plugin="Glimpse.Mvc3.Plugin.Binders" />
@@ -94,7 +94,7 @@ Another optional blacklist, this is for Urls. It allows you to disable Glimpse f
 *     You are using frames on your site. You want Glimpse for your main content frame but not for the navigation frames because they are pretty static and also too small to display the Glimpse panel. Luckily the pages displaying the navigation always have the same name, so you can add a blacklist entry like 'topmenu\.aspx'.
 *     You are using a control that makes Ajax requests, but does not use the 'XMLHttpRequest' http header. By adding debug information to this request, Glimpse is breaking that control. You can add a blacklist entry to disable Glimpse for such cases: 'somecontrol[\d]+\.asdx$'
 
-```xml
+```
 <urlBlacklist>
     <add url="\.html?$"/>
     <add url="topframe\.aspx" />
@@ -108,7 +108,7 @@ Within the urlBlacklist node you can add your entries. The url attribute takes a
 
 Next up are the content types, the default is:
 
-```xml
+```
 <contentTypes>
     <add contentType="text/html" />
     <add contentType="application/json" />
@@ -126,7 +126,7 @@ Finally we have environments, again the default is empty:
 
 But you may want something like this:
 
-```xml
+```
 <environments>
       <add name="Dev" authority="localhost:33333" />
       <add name="Test" authority="test.getglimpse.com" />
@@ -142,7 +142,7 @@ Glimpse uses an http handler and an http module to do its magic. If you've insta
 Using a site on IIS6, in IIS7.x classic pipeline mode or Visual Studio Development Server
 For this scenario you need to add the handler and the module in the <system.web> section of your web.config file:
 
-```xml
+```
 <system.web>
    <httpModules>
        <add name="Glimpse" type="Glimpse.Core.Module,Glimpse.Core"/>
@@ -158,7 +158,7 @@ For this scenario you need to add the handler and the module in the <system.web>
 
 Here the settings have to go into the <system.webServer> section:
 
-```xml
+```
 <system.webServer>
    <modules>
        <add name="Glimpse" type="Glimpse.Core.Module,Glimpse.Core" preCondition="integratedMode"/>
