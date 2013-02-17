@@ -8,7 +8,7 @@ The following models are what the client expects to receive when making requests
 
 Definition:
 
-```
+``` 
 {  
     ("method" : ("GET" | "POST" | "DELETE" | "PUT")),
     ("duration" : numeric), 
