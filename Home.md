@@ -14,7 +14,7 @@ In the simplest terms, what Firebug does for client-side debugging, Glimpse does
 
 [More details...](About)
 
-## [Getting Started](Getting started)
+## [Getting Started](Getting-started)
 Glimpse has to be added on a per-site basis, not once per server. It does not make any changes outside of your project or web site directory. It can be installed easily via Nuget or manually by referencing the relevant DLLs. To get up and running your simply need to:
 
 1. Install the Glimpse server components.
@@ -22,12 +22,12 @@ Glimpse has to be added on a per-site basis, not once per server. It does not ma
 3. Turn on Glimpse in the browser by setting a cookie.
 4. Click on the Glimpse logo in the bottom right hand corner of your page.
 
-[More details...](Getting started)
+[More details...](Getting-started)
 
-## [Plugins/Tabs](Default Tabs)
+## [Plugins/Tabs](Default-Tabs)
 Each server plugin corresponds to a tab on the client and a data provider on the server. The data on a tab is displayed in a tabular way. In many cases the data has nested sections where one cell is actually another table. Depending on the size of the nested data we display the table right away or just show the beginning of the underlining JSON and you need to 
 
-[More details...](Default Tabs)
+[More details...](Default-Tabs)
 
 ## [Extending](Extending)
 The Glimpse team is providing general plugins for ASP.NET and ASP.NET MVC, however it may be beneficial to use additional plugins. Third parties that build frameworks or applications on top of ASP.NET may provide their own plugins to allow an insight in what is happening on the server. 
