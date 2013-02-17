@@ -4,11 +4,11 @@ The Data Endpoint API represents the contract that the Glimpse Client expects th
 
 The following models are what the client expects to receive when making requests against the Data Resource Endpoint. This is designed to be a formal definition and from this point on, data type described by [] will be defined throughout this section. Other "simple" data type will assume that the reader is able to derive the values via the names and examples. 
 
-### [Glimpse Request]
+### Glimpse Request
 
 Definition:
 
-```js
+```
 {  
     ("method" : ("GET" | "POST" | "DELETE" | "PUT")),
     ("duration" : numeric), 
@@ -40,7 +40,7 @@ Remarks:
  * `data` - An key/value structure, representing the Glimpse Plugin's that where processed in this request
 
 Sample:
-```js
+```
 { 
     method : "GET",
     duration : 123,
@@ -55,11 +55,11 @@ Sample:
 }
 ```
 
-### [Glimpse Metadata]
+### Glimpse Metadata
 
 Definition:
 
-```js
+```
 {  
     ("version" : [Glimpse Metadata Versions]),
     ("paths" : [Glimpse Metadata Resources]),
@@ -116,7 +116,7 @@ Remarks:
  * `plugins` - An key/value structure, the Glimpse Metadata Plugin that is to be applied to individual plugins 
 
 Sample:
-```js
+```
 { 
     version : '1.1.3.2',
     paths : {
@@ -136,11 +136,11 @@ Sample:
 }
 ```
 
-### [Glimpse Plugin]
+### Glimpse Plugin
 
 Definition:
 
-```js
+```
 { 
     ("name" : alphanumeric),
     ("data" : ("" | null | alphanumeric | [Glimpse Simple Layout]))?, 
@@ -159,18 +159,18 @@ Remarks:
     * If this is the case "data" should be set to "".
 
 Sample:
-```js
+```
 { 
     name : "Routes",
     data : { /* [Glimpse Simple Layout] */ }
 }
 ```
 
-### [Glimpse Metadata Plugin]
+### Glimpse Metadata Plugin
 
 Definition: 
 
-```js
+```
 {  
     ("pagingInfo" : [Glimpse Metadata Paging])?,
     ("documentationUri" : url)?,
@@ -200,7 +200,7 @@ Remarks:
  * `structured` - The Glimpse Structured Metadata that describes how the plugins data should be formatted
 
 Sample:
-```js
+```
 {
     pagingInfo : { 
         pagerType : 'continuous', 
@@ -213,14 +213,14 @@ Sample:
 }
 ```
 
-### [Glimpse Simple Layout]
+### Glimpse Simple Layout
 
 See [[Glimpse Simple Layout|Simple Layout]] documentation for the formal specification.
 
 
-### [Glimpse Structured Layout]
+### Glimpse Structured Layout
 
-See [[Glimpse Structured Layout|Structured Layout]] documentation for the formal specification.
+See [Glimpse Structured Layout](Structured-Layout) documentation for the formal specification.
 
 
 
@@ -235,7 +235,7 @@ The following describes what URL can be used to access the corresponding resourc
 Single `[Glimpse Request]` that matches the given `requestId`.
 
 **/glimpse.axd?requestId=alphanumeric**
-```js 
+```
 {
     [Glimpse Request]
 }
@@ -248,7 +248,7 @@ The data returned represents a requests full response. Meaning it not only inclu
 The `[Glimpse Plugin]` data for an individual plugin. Primarily used when lazy loading plugins. 
 
 **/glimpse.axd?requestId=alphanumeric&pluginKey=alphanumeric**
-```js 
+```
 {
     [Glimpse Plugin]
 }
@@ -261,7 +261,7 @@ The data returned represents the payload for an individual plugin. Meaning it in
 List of `[Glimpse Request Heads]` that represent the child ajax requests associated with a given origin `requestId`.
 
 **/glimpse.axd?parentRequestId=alphanumeric&ajaxResults=bool**
-```js 
+```
 [
     [Glimpse Request Heads]
 ]
@@ -276,7 +276,7 @@ The data returned represents the requests *header* response. Meaning it *only* i
 List of `[Glimpse Request Heads]` that represent all the requests that the glimpse storage provider knows about.
 
 **/glimpse.axd**
-```js 
+```
 {
     (sessionName : [
         [Glimpse Request Heads]
