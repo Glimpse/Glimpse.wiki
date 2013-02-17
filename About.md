@@ -32,4 +32,4 @@ Installing Glimpse is incredibly easy. It can be installed manually but by far t
 
 When you're ready to start using Glimpse, simply browse to `http://your-application-url/Glimpse.axd` and click "Turn Glimpse On".
 
-[More details...](Getting Started)
+[More details...](Getting-Started)
