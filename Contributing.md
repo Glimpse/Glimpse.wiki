@@ -1,8 +1,51 @@
+# How to Contribute
+This is a general guide about how to contribute to Glimpse. It is not a set of hard and fast rules. Any questions, concerns or suggestions should be raised on the [Glimpse Developers List](https://groups.google.com/forum/?fromgroups#!forum/getglimpse-dev).
 
-Documentation is the one thing that helps separate good projects from the best projects. If you’re a first time OSS contributor, documentation is a great stepping stone to learn the process and get more involved, and if you’re an OSS veteran, you’ll no doubt understand the need to occasionally update docs. The Glimpse team are always grateful for anyone that wants to lend a hand.
+## Submit Bugs
+Bugs should be reported in the [GitHub Issue](https://github.com/glimpse/glimpse/issues) tracker if they have not been previously submitted. 
 
-In an effort to make documentation contribution as simple as possible, we are leveraging Glimpse’s [GitHub Wiki](https://github.com/Glimpse/Glimpse/wiki), which is just a standard Git repository under the covers, as the entry point for documentation. GitHub wiki’s provide us with an online WYSIWYG interface for adding and editing documentation, completely in browser, with the simple markdown syntax.
+When reporting a bug or issue, please include all pertinent information. This typically includes:
 
-We need people to help with the Glimpse website, documenting the Glimpse APIs, "getting started" guides for new users, plugin or framework authors and so on.
+* Glimpse package(s) installed _(Example: Glimpse.Mvc3.0.87  and FluentSecurity.Glimpse.1.1)_
+* Development platform, including .NET version and web server _(Example: Mvc3 with .NET version 4.0 on IIS Express)_
+* If the problem is UI related include the browser and its version _(Example: IE9)_
+* Steps to reproduce the bug/example code
 
-Even if you know nothing now, we can support you and provide you with whatever information and guidance you need. 
+It is also quite helpful to include the relevant portions of Glimpse’s log file. You can enable Glimpse logging by adding the `loggingEnabled` attribute in web.config.
+
+```xml
+	<glimpse enabled="true" loggingEnabled="true">
+		<!-- ... -->
+	</glimpse>
+```
+
+Bugs will be addressed as soon as humanly possible, but please allow ample time. For quicker responses, you may also choose to implement and contribute the bug fix. 
+
+## Update Documentation
+Any of the documentation contained within the [Glimpse project website](https://github.com/Glimpse/Glimpse/wiki) can be improved via contributions from the community. Feel free to edit pages to improve/add documentation or submit a pull request to add / improve supporting images.
+
+## Contribute Code
+
+Any medium or large contribution should begin by sending a message to the [Glimpse Developers List](https://groups.google.com/forum/?fromgroups#!forum/getglimpse-dev).
+
+The message should describe the contribution you are interested in making, and any initial thoughts on implementation. This will allow the community to discuss and become involved with you from the get go. If you receive positive feedback on the mailing list, go ahead and start implementation! You should also sign and return the Contributor License agreement, which is required for the Glimpse team to accept your contribution.
+
+The Glimpse team maintains a [backlog of feature ideas on Trello](https://trello.com/board/glimpse/4fb1bbcc8166822f2218b6c8) which is good to look through if you want to get involved but aren't quite sure how.
+
+### Code Conventions
+
+Glimpse follows a loose set of coding conventions. Chiefly among them:
+
+* Ensure all unit tests pass successfully
+* Cover additional code with passing unit tests
+* Try not to add any additional StyleCop warnings to the compilation process
+* Ensure your Git autocrlf setting is true to avoid "whole file" diffs.
+
+# Additional Resources
+
+* [General GitHub documentation](http://help.github.com/)
+* [GitHub pull request documentation](http://help.github.com/send-pull-requests/)
+* [Jabbr Chatroom](http://jabbr.net/#/rooms/Glimpse)
+* [Nightly NuGet Feed](http://www.myget.org/F/glimpsenightly/)
+* [Milestone NuGet Feed](http://www.myget.org/F/glimpsemilestone/)
+* [Production NuGet Feed](https://nuget.org/api/v2/)
