@@ -16,6 +16,8 @@ In Visual Studio, open the Manage NuGet Packaged interface: in Solution Explorer
 
 If you have an ASP.NET WebForms project, press the `Install` button on the `Glimpse.AspNet` package. For ASP.NET MVC projects, press `Install` on either the `Glimpse.Mvc3` or `Glimpse.Mvc2` package.
 
+*(Note: There is also a package called `Glimpse`, which contains extensibility interfaces and is not intended for direct use in a web project.)*
+
 ### Package Manager Console
 
 In Visual Studio, open the NuGet console: `View -> Other Windows -> Package Manager Console`. Ensure that the "Default project" is set to your web project.
@@ -23,6 +25,8 @@ In Visual Studio, open the NuGet console: `View -> Other Windows -> Package Mana
 If you have an ASP.NET WebForms project, type: `Install-Package Glimpse.AspNet`
 
 Or, for an ASP.NET MVC project, type: `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc2` depending on the version of ASP.NET MVC you are using.
+
+*(Note: There is also a package called `Glimpse`, which contains extensibility interfaces and is not intended for direct use in a web project.)*
 
 ## Manual Installation
 

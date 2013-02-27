@@ -1,0 +1,27 @@
+﻿# First Run
+
+## Enable Glimpse on the Server
+
+Glimpse can be enabled and disabled on the server in the `web.config` file.
+
+Set the `defaultRuntimePolicy` to `On`, as shown below, to enable Glimpse.
+
+`<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>`
+
+In addition, `defaultRuntimePolicy` can be set to `Off` to completly disable Glimpse.
+
+## Enable Glimpse on the Client
+
+Each developer on a project can control when Glimpse appears by turning Glimpse on and off in the browser. By default, Glimpse is off.
+
+To turn Glimpse on, browse to the `endpointBaseUri`, which defaults to [http://{your-site}/Glimpse.axd](http://{your-site}/Glimpse.axd) and click the "Turn Glimpse On" button. Return back to [http://{your-site}/](http://{your-site}/) and Glimpse will be running in the lower right corner of the web application.
+
+Glimpse can be turned off at the `endpointBaseUri` as well, just click the "Turn Glimpse Off" button on that page.
+
+### Glimpse Bookmarklets
+
+The buttons on the `endpointBaseUri` page can be used [bookmarklets](//en.wikipedia.org/wiki/Bookmarklet) to simplify turning Glimpse on and off.
+
+* In Firefox drag the button onto your bookmarks toolbar or choose 'Bookmark This Link' from the right click context menu on the button.
+* In Chrome drag the button onto your bookmarks toolbar.
+* In Internet Explorer 9 drag the button onto your bookmarks toolbar or choose 'Add to favorites' from the right click context menu on the button. Set the 'Create in' drop down to 'Favorites Bar'.
