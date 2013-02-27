@@ -1,4 +1,59 @@
-Glimpse has to be added on a per-site basis, not once per server. It does not make any changes outside of your project or web site directory. It can be installed easily via Nuget or manually by referencing the relevant DLLs. To get up and running your simply need to:
+_This page has incorect data and needs to be refreshed, but in general has the right purpose_
+
+---
+
+# Installation
+Glimpse must be installed on a per-project basis, not once per server. The quickest way to get Glimpse up and running is by leveraging one of the NuGet packages, but you can also install Glimpse manually if required.
+
+## Using NuGet
+NuGet is a .NET package manager avalible for Visual Studio 2010 and Visual Studio 2012. For more information and instructions on how to install the NuGet Visual Studio extension, visit the [NuGet CodePlex site](http://nuget.codeplex.com/).
+
+Once NuGet has been installed, you can add a package to your project using either the "Manage NuGet Packages" interface or the "Package Manager Console".
+
+### Manage NuGet Packages Interface
+
+In Visual Studio, open the Manage NuGet Packaged interface: in Solution Explorer, right click on your web project `Manage NuGet Packages -> Online -> Search`. Type "Glimpse" into the search bar.
+
+![NuGet Package Manager](images/manageNuGetPackages.png)
+
+
+### Package Manager Console
+
+In Visual Studio, open the NuGet console: `View -> Other Windows -> Package Manager Console`. Ensure that the "Default project" is set to your web project.
+
+If you have an ASP.NET WebForms project, type:
+
+```
+Install-Package Glimpse.AspNet
+```
+
+Or, for an ASP.NET MVC project, type:
+
+```
+Install-Package Glimpse.Mvc3
+```
+
+or
+
+```
+Install-Package Glimpse.Mvc2
+```
+
+deoending on the version of ASP.NET MVC you are using.
+
+The package manager will copy new DLLs into your bin directory, make changes to your web.config file and will add a readme file to the `App_Readme` folder.
+
+
+
+
+
+
+
+
+
+
+
+Glimpse must be installed on a per-project basis, not per server. It does not make any changes outside of your project or web site directory. It can be installed easily via Nuget or manually by referencing the relevant DLLs. To get up and running your simply need to:
 
 1. Install the Glimpse server components.
 2. Enable Glimpse for your site on the server.
@@ -17,26 +72,6 @@ As a side note:
 
 * We have not yet tested Mono or IIS 5.1 on Windows XP.
 * In the future we plan to support other platforms and web frameworks.
-
-## Installation
-Glimpse has to be added on a per-site basis, not once per server. It does not make any changes outside of your project or web site directory.
-
-### Using Visual Studio 2010 and NuGet
-This is the easiest way to add Glimpse to your project. If you don't have NuGet yet, get it from http://nuget.codeplex.com and install it.
-
-Open the NuGet console: 'View -> Other Windows -> Package Manager Console'
-
-For a web site or web application project type:
-```
-Install-Package Glimpse.aspnet
-```
-
-Or for a MVC3 project type:
-```
-Install-Package Glimpse.MVC3
-```
-
-The package manager will copy new DLLs into your bin directory, make changes to your web.config file and will add a readme file to the `App_Readme` folder.
 
 ### Without Visual Studio
 If you don't have Visual Studio or can't use the NuGet package manager, you can add Glimpse manually to your site.
