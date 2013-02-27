@@ -1,3 +1,7 @@
+_This page contains wrong information, but should be cleaned up and reused. In general info seems to be replicated across pages which is bad for maintainability_
+
+---
+
 If for whatever reason you're unable to use NuGet through Visual Studio to install Glimpse, you can set it up manually. Alternatively you could use the NuGet command line tool, which is downloadable from the [NuGet Codeplex Site](http://nuget.codeplex.com/).
 
 ## Changing your web.config file
