@@ -7,7 +7,7 @@ The following documentation helps you get Glimpse up and running as well as cove
 2. [First run](First-Run) covers the expected experience the first time a web application is run with Glimpse installed and provides tips to easily turn Glimpse on and off.
 
 
-3. Using Glimpse - Minimizing, Closing, Popout, URL bar, Updates, Help
+3. [Using Glimpse](Using-Glimpse) demonstrates how to use the Glimpse interface.
 
 4. Configuring Glimpse - Coverage of the various configuration options in web.config
     Security
