@@ -1,25 +1,45 @@
-Each server plugin corresponds to a tab on the client and a data provider on the server. The data on a tab is displayed in a tabular way. In many cases the data has nested sections where one cell is actually another table. Depending on the size of the nested data we display the table right away or just show the beginning of the underlining JSON and you need to 
+# Tabs
 
+The diagnostics information displayed in the Glimpse panel is separated across many tabs. Each tab contains data specific to various server side concerns, and comes as part of a NuGet package.
 
 ## ASP.NET
 
- * [[Config|Tab Config]] - Summary of important stuff in your web.config
- * [[Environment|Tab Environment]] - Details of the server environment
- * [[Request|Tab Request]] - What the server received in the request
- * [[Server|Tab Server]] - Web server variables available for the request
- * [[Session|Tab Session]] - Is using session, what is being stored
- * [[Trace|Tab Trace]] - Trace output for the request
+The `Glimpse.AspNet` package adds the following tabs to Glimpse, useful for diagnosing problems common to ASP.NET based frameworks.
 
-## MVC
+ * [Configuration](Tab-Configuration)
+ * [Environment](Tab-Environment)
+ * [Request](Tab-Request)
+ * [Routes](Tab-Routes)
+ * [Server](Tab-Server)
+ * [Session](Tab-Session)
+ 
+## ASP.NET MVC
 
- * [[Bindings|Tab Bindings]] - How MVC is binding the data
- * [[Execution|Tab Execution]] - What the execution pipeline looks like
- * [[MetaData|Tab MetaData]] - MetaData associated with your View Model
- * [[Routes|Tab Routes]] - How routes are being evaluated
- * [[Views|Tab Views]] - How MVC is finding the view that is being rendered
+In addition to the ASP.NET tabs above, the `Glimpse.Mvc3` and `Glimpse.Mvc2` packages add tabs with functionality specificy for Microsoft's ASP.NET MVC framework.
 
-## Meta	
+ * [Execution](Tab-Execution)
+ * [Model Binding](Tab-Model-Binding)
+ * [Metadata](Tab-MetaData)
+ * [Views](Tab-Views)
 
- * [[Timeline|Tab Timeline]] - Displays requestion timing information
- * [[Ajax|Tab Ajax]] - Lets you dig into your Ajax requests
- * [[Remote|Tab Remote]] - View requests from a remote client
+## Universal
+
+Several Glimpse tabs are part of the core `Glimpse` package, and are thus universal. These tabs fall into two categories:
+
+### Diagnostics
+
+Universal diagnostics tabs are not specific to ASP.NET or any given web development framework.
+
+ * [Timeline](Tab-Timeline)
+ * [Trace](Tab-Trace)
+
+### Control
+
+There are two special universal tabs, which don't provide diagnostics information themselves, but rather provide a mechanism to change the HTTP request that Glimpse is displaying data for at any given time.
+
+ * [Ajax](Tab-Ajax)
+ * [History](Tab-Remote)
+
+ ## And More
+
+ Glimpse is an entirely extensible platform, with many third party tabs available to help with many .NET frameworks.
