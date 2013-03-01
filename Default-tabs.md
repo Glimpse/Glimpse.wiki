@@ -40,6 +40,6 @@ There are two special universal tabs, which don't provide diagnostics informatio
  * [Ajax](Tab-Ajax)
  * [History](Tab-Remote)
 
- ## And More
+## And More!
 
  Glimpse is an entirely extensible platform, with many third party tabs available to help with many .NET frameworks.

@@ -1,10 +1,10 @@
-* [[About|About]]
-    * [[Platform structure]]
-* [[Getting Started|Getting started]]
-* [[Plugins/Tabs|Default Tabs]]
-* [[Extending|Extending]]
-    * [[Extended Plugin Examples|More Plugin Examples]]
-    * [[Plugin Extensions|Plugin Extensions]]
-    * [[Replacing Infrastructure|Replacing Infrastructure]]
-* [[Contributing|Contributing]]
-* [[Specification|Specification]]
+* [About](About)
+    * [Platform structure](Platform-structure)
+* [Getting Started](Getting-started)
+* [Tabs](Default-Tabs)
+* [Extending](Extending)
+    * [Extended Plugin Examples](More-Plugin-Examples)
+    * [Plugin Extensions](Plugin-Extensions)
+    * [Replacing Infrastructure](Replacing-Infrastructure)
+* [Contributing](Contributing)
+* [Specification](Specification)
