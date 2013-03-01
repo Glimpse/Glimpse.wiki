@@ -6,21 +6,21 @@ The diagnostics information displayed in the Glimpse panel is separated across m
 
 The `Glimpse.AspNet` package adds the following tabs to Glimpse, useful for diagnosing problems common to ASP.NET based frameworks.
 
- * [Configuration](Tab-Configuration)
- * [Environment](Tab-Environment)
- * [Request](Tab-Request)
- * [Routes](Tab-Routes)
- * [Server](Tab-Server)
- * [Session](Tab-Session)
+ * [Configuration](Configuration-Tab)
+ * [Environment](Environment-Tab)
+ * [Request](Request-Tab)
+ * [Routes](Routes-Tab)
+ * [Server](Server-Tab)
+ * [Session](Session-Tab)
  
 ## ASP.NET MVC
 
 In addition to the ASP.NET tabs above, the `Glimpse.Mvc3` and `Glimpse.Mvc2` packages add tabs with functionality specificy for Microsoft's ASP.NET MVC framework.
 
- * [Execution](Tab-Execution)
- * [Model Binding](Tab-Model-Binding)
- * [Metadata](Tab-MetaData)
- * [Views](Tab-Views)
+ * [Execution](Execution-Tab)
+ * [Model Binding](Model-Binding-Tab)
+ * [Metadata](MetaData-Tab)
+ * [Views](Views-Tab)
 
 ## Universal
 
@@ -30,15 +30,15 @@ Several Glimpse tabs are part of the core `Glimpse` package, and are thus univer
 
 Universal diagnostics tabs are not specific to ASP.NET or any given web development framework.
 
- * [Timeline](Tab-Timeline)
- * [Trace](Tab-Trace)
+ * [Timeline](Timeline-Tab)
+ * [Trace](Trace-Tab)
 
 ### Control
 
 There are two special universal tabs, which don't provide diagnostics information themselves, but rather provide a mechanism to change the HTTP request that Glimpse is displaying data for at any given time.
 
- * [Ajax](Tab-Ajax)
- * [History](Tab-History)
+ * [Ajax](Ajax-Tab)
+ * [History](History-Tab)
 
 ## And More!
 
