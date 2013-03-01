@@ -38,7 +38,7 @@ Universal diagnostics tabs are not specific to ASP.NET or any given web developm
 There are two special universal tabs, which don't provide diagnostics information themselves, but rather provide a mechanism to change the HTTP request that Glimpse is displaying data for at any given time.
 
  * [Ajax](Tab-Ajax)
- * [History](Tab-Remote)
+ * [History](Tab-History)
 
 ## And More!
 
