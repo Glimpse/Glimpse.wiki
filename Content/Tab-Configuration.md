@@ -1,15 +1,17 @@
-_Just a lite scrubing. Ensure consistency_
+# Configuration
 
----
+The Configuration tab displays `web.config` entries that are helpful during the course of debugging.
 
-The Config tab shows web.config data that you might find yourself needing to reference during the course of debugging.
+![Configuration Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/configurationTab.png)
 
-## Layout
-[IMAGE - Screen shot]
+The Configuration tab shows the [XPath](http://en.wikipedia.org/wiki/XPath) query (**Key**) to a given element in `web.config` and the element's corresponding values in the **Value** column.
 
-1. **Key**: The key column shows the name of an xml element found in the site's main web.config file
-1. **Value**: The value column displays selected information about the given element
-1. **AppSettings**: All the app settings that you currently have defined
-1. **ConnectionStrings**: Any connection strings that are present
-1. **CustomErrors**: How you have configurered custom errors to work within your site
-1. **Authentication**: How authentication is currently configurered
+The Configuration tab is not currently extensible, but out of the box will display:
+
+1. **AppSettings**: Any configured app settings.
+2. **ConnectionStrings**: Any configured connection strings, with passwords masked.
+3. **Authentication**: Web application authentication settings.
+4. **RoleManager**: Configuration of the current `RoleProvider`.
+5. **CustomErrors**: Configuration of custom errors.
+6. **HttpModules**: A listing of all HTTP modules, including modules included in upstream configuration files.
+7. **HttpHandlers**: A listing of all HTTP handlers, including handlers included in upstream configuration files.

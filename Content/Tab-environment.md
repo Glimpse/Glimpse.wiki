@@ -1,30 +1,17 @@
-_Just a lite scrubing. Ensure consistency_
+# Environment
 
----
+The Environment tab provides information about the server that responded to the selected HTTP request. This tab is particularly useful in web farm/load balanced scenarios, when it can be difficult to know which server handled the request.
 
-The Environment tab provides information about the server that responded to the request. This tab is particularly useful in web farm/load balanced scenarios, when it can be difficult to know which server handled the request.
+![Environment Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/environmentTab.png)
 
-## Layout
-[IMAGE - Screen shot]
+The Environment tab displays categories of configuration information (**Key**) for a server along with relevant values in the **Value** column.
 
-1. Key: The key column list the names of values pertinent to the server that responded to the request
-1. Value: The value for the given key. Some values require additional explanation:
-    * Machine Name: Name of the machine that the site is running on
-    * Booted: When the machine was last booted
-    * Operating system: Current running Operating System
-    * .NET Framework: The version of the .NET Framework that is running the site
-    * Web Server: What web server is running (in this case Visual Studio's Web Dev Server is running)
-    * Intergrated Pipeline: Whether the site is running in Intergrated Pipeline mode or not
-    * Debugging: Shows the value of <system.web>/<compilation debug="... in web.config, on a production server this should be set to 'false'
-    * Current Trust Level: Trust level that the site is operated in
-    * Process: Information about the worker process that is running the site
-    * Timezone: Information about the timezone set on the server.
-    * System Assemblies: Lists assemblies loaded in memory that have names starting with System.* or Microsoft.*
-    * Application Assemblies: Lists all other assemblies loaded in memory
+The categories include:
 
-## Frequently Asked Questions
-
-* **I'm seeing 1 or more DLL's under the Application Assemblies section that have names begining with "App_Web_", what are these?**
-    * Each folder containing htmlcs, aspx, or ascx files will compile into a dll prefixed with App_Web. The compiler generates special filenames to avoid naming collisions.
-* **I'm seeing other files with funny names?**
-    * These are most likely assemblies that have been dynamicly generated at run time and contain proxy classes. Frameworks such as Entity Framework offten use such techniques.
+1. **Machine** - Information about the server that responded to the HTTP request.
+2. **Web Server** - Information about the web server *software* that responded to the HTTP request.
+3. **Framework** - Information about the configuration of the Microsoft .NET runtime that executed the HTTP request.
+4. **Process** - Information about the worker process that is running the web application.
+5. **Time Zone** - Information about the time zone set on the server.
+6. **Application Assemblies** -	Lists all non-System and non-Microsoft assemblies loaded into memory. 
+7. **System Assemblies** - Lists assemblies loaded in memory that have names starting with System.* or Microsoft.*.
