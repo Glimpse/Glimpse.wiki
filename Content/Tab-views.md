@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Views tab shows all calls made to configured View Engine(s) and View(s).
 
 ## Layout

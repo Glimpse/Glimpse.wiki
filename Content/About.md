@@ -1,3 +1,7 @@
+_This page is just an overview, similar to home. Remove or merge_
+
+---
+
 In the simplest terms, what Firebug does for client-side debugging, Glimpse does for server-side debugging. It provides the best view into the inner workings of your application within the server while remaining incredibly easy to install, configure and use. Glimpse allows you to view your application's configuration settings, database connection strings, request pipeline and the server environment details themselves.
 
 * Debug faster: See what your server is really doing under the hood

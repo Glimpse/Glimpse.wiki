@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Session tab shows the data that is associated with the current requestors session.
 
 ## Layout

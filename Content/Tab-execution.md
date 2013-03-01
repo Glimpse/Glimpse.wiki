@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Execution tab shows the execution pipeline that was run to build the current page. The items one would typically see in this list are Actions, Filters and ActionResults. Its important to note that Child actions are also shown in this context.
 
 ## Layout

@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Request tab shows very basic HTTP request information. Client-side web debuggers (such as FireBug) often show very similar data.
 
 ## Layout

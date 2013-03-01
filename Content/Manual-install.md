@@ -1,4 +1,4 @@
-_This page contains wrong information, but should be cleaned up and reused. In general info seems to be replicated across pages which is bad for maintainability_
+_This page contains old information, but should be cleaned up and reused. In general info seems to be replicated across pages which is bad for maintainability_
 
 ---
 

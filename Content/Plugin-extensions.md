@@ -1,3 +1,7 @@
+_This page used the old terminolgy and looks like it should be merged in with another page._
+
+---
+
 Once you have competed your plugin, there are extra features which you might want to take advantage of. You can take advantage of these features as needed and take the form of a number of different interfaces. These provide functions like, links in the UI that reference Documentation for the plugin, controlling how the layout of the plugin renders, etc.
 
 ## IDocumentation

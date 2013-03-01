@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency. Do we need how does it work section?_
+
+---
+
 The Ajax tab allows you to view the Glimpse data associated with any ajax requests that have been made from your page.
 
 ## Layout

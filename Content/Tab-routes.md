@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Routes tab shows the Routes that are configured in the system and which one was used to trigger the controller that executed the request.
 
 ## Layout

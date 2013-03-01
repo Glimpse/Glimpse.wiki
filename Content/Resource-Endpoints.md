@@ -1,3 +1,7 @@
+_Confusion on this page between the resource endpoint and a resource. Just need a little scrubing. First up after tabs_
+
+---
+
 The Resource Endpoints API represent the contract that the Glimpse client expects the server to provide to access resources. This contract is important as the Glimpse Client is designed to work with multiple server implementations. This definition allows anyone implementing a Glimpse Service, to know what resources are expected, when given Http `GET` is received by the "Resource Endpoint" manager.
 
 ## Assets

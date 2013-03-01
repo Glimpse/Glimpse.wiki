@@ -1,3 +1,7 @@
+_The info on this page is all against the old version. Unpdate_
+
+---
+
 On the server all configuration happens in the glimpse section of your web.config. When installing Glimpse using NuGet only a minimal configuration is set. There are defaults for all the optional settings which are described here. 
 
 ## ConfigSections

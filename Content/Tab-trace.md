@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Trace tab shows any messages traced to System.Diagnostics.Trace or Debug.
 
 ## Layout

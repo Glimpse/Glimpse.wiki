@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 When creating Glimpse, we realized that as a side effect of the inspection being done, a lot of timing information is available to be collected. The Timeline plugin aims to make this data avaiable in one central soure.
 
 ## Primary Layout

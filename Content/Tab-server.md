@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Server tab shows all web server variables available for the request.
 
 ## Layout

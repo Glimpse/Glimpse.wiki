@@ -1,3 +1,7 @@
+_Not end user focused. Safe for last_
+
+---
+
 ## On the Server
 Glimpse plugins, either built into Glimpse, or provided by third parties or yourself run on the server and collect all server side information that will aid in debugging (i.e. application settings, routes, session variables, trace data, etc.)
 

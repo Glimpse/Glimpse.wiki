@@ -1,3 +1,7 @@
+_Return to this after completing content focused on end users_
+
+---
+
 ## Platform Authors
 Glimpse has the required abstractions which means that is not tied to any one platform. This means that as a framework that doesn't run on under System.Web, to get Glimpse running, all you need to do is implement several different providers to get Glimpse running on your platform.
 

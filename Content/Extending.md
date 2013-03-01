@@ -1,3 +1,7 @@
+_This page is not targeted at end users, but it is perhaps the first step to moving end users into contributors_
+
+---
+
 The Glimpse team is providing general plugins for ASP.NET and ASP.NET MVC, however it may be beneficial to use additional plugins. Third parties that build frameworks or applications on top of ASP.NET may provide their own plugins to allow an insight in what is happening on the server. 
 
 ## Tabs

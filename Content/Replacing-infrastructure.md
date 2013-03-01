@@ -1,3 +1,7 @@
+_Return to this after completing content focused on end users_
+
+---
+
 Glimpse allows for various providers that the platform depends on to be replaced. To take advantage of this functionality, the system allows you to register a service locator that will be used by the platform. Once implemented, as an example, you could replace the default logger, with one of your own in order to unify logging across your system.
 
 ## Implantation

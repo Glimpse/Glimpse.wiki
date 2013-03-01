@@ -1,3 +1,7 @@
+_Just a lite scrubing. Ensure consistency_
+
+---
+
 The Environment tab provides information about the server that responded to the request. This tab is particularly useful in web farm/load balanced scenarios, when it can be difficult to know which server handled the request.
 
 ## Layout

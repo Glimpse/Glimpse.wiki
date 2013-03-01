@@ -1,3 +1,7 @@
+_Sample plugin. Don't need this just yet_
+
+---
+
 In many cases you need to display nested data on your tab where the value is not just a string but another set of data.
 
 Say we have a remote server where some administrator keeps deleting our files. A simple plugin would show us all files in the same directory as the currently executing file:
