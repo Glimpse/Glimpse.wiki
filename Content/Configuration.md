@@ -88,7 +88,7 @@ Policies dictate what Glimpse is allowed to do to any given request. Policies ca
 To run Glimpse on a remote server (like a server in Windows Azure), disable the `LocalPolicy`:
 
 ```
-<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>
+<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd" >
     <runtimePolicies>
         <ignoredTypes>
             <add type="Glimpse.AspNet.Policy.LocalPolicy, Glimpse.AspNet"/>
