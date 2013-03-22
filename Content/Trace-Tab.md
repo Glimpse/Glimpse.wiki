@@ -14,19 +14,19 @@ Configure the `<system.diagnostics>` section in `web.config`:
 
 ```
 <system.diagnostics>
-	<sources>
-		<source name="Example Source" switchName="sourceSwitch" switchType="System.Diagnostics.SourceSwitch">
-			<listeners>
-				<add name="GlimpseListener"/>
-			</listeners>
-		</source>
-	</sources>
-	<switches>
-		<add name="sourceSwitch" value="Warning"/>
-	</switches>
-	<sharedListeners>
-		<add name="GlimpseListener" type="Glimpse.Core.TraceListener, Glimpse.Core"/>
-	</sharedListeners>
+  <sources>
+    <source name="Example Source" switchName="sourceSwitch" switchType="System.Diagnostics.SourceSwitch">
+      <listeners>
+        <add name="GlimpseListener"/>
+      </listeners>
+    </source>
+  </sources>
+  <switches>
+    <add name="sourceSwitch" value="Warning"/>
+  </switches>
+  <sharedListeners>
+    <add name="GlimpseListener" type="Glimpse.Core.TraceListener, Glimpse.Core"/>
+  </sharedListeners>
 </system.diagnostics>
 ```
 
