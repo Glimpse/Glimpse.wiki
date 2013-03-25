@@ -106,6 +106,39 @@ Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` a
 - `DisplayGlimpseClient`: Allows Glimpse to write the Glimpse JavaScript client `<script>` tag to the HTTP response body, in addition to writting headers and to capture and persist results.
 - `On`: Allows Glimpse to run all above mentioned operations against an HTTP request/response.
 
+In addition to the above policy configuration options, some policies allow for additional configuration:
+
+**Content Types** that Glimpse will respond to can be added and removed with the `<contentTypes>` whitelist element.
+
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+		<runtimePolicies>
+		  <contentTypes>
+			<add contentType="application/xml"/>
+			<!-- <clear/> -->
+		  </contentTypes>
+		</runtimePolicies>
+	</glimpse>
+
+**Status Codes** are similar to content types in that the status codes that Glimpse will respond to can be added and removed with the `<statusCodes>` whitelist element.
+
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+		<runtimePolicies>
+		  <statusCodes>
+			<add statusCode="404"/>
+		  </statusCodes>
+		</runtimePolicies>
+	</glimpse>
+
+**URIs** that Glimpse will respond to can be filtered with the `<uris>` blacklist element of regular expressions. This example disables Glimpse for all requests to `/admin` for the configured web application.
+
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+		<runtimePolicies>
+		  <uris>
+			<add regex=".*/admin.*"/>
+		  </uris>
+		</runtimePolicies>
+	</glimpse>
+
 ## Logging
 
 An internal Glimpse diagnostics log can be enabled to help troubleshoot problems with Glimpse.

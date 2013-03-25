@@ -1,5 +1,4 @@
 * [Getting Started](Getting-started)
 * [Tabs](Default-Tabs)
-* Extending
+* [Extensibility](Extensibility)
 * Contributing
-* Specification

@@ -1,0 +1,10 @@
+# Extensibility
+
+In addition to being open source, Glimpse is also highly extensible. Many community built extensions are already available in the [Glimpse Extensions Gallery](http://getglimpse.com/Packages), but further customizations are required, here are a few ways that Glimpse's behavior can be modified and extended.
+
+## Server Side 
+Glimpse can be extended with .NET code right from a web application or a referenced assembly. Common points of extension include:
+
+  1. [Custom Tabs](Custom-Tabs) allow additional tabs can be added to the Glimpse client by implementing the `ITab` interface.
+
+  2. [Custom Runtime Policies](Custom-Runtime-Policy) harden (or soften) the rules used for when Glimpse should be run through the use of custom `IRuntimePolicy` implementations. 
