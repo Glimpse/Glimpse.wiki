@@ -12,27 +12,23 @@ The Trace tab can support messages traced from instances of `System.Diagnostics.
 
 Configure the `<system.diagnostics>` section in `web.config`:
 
-```
-<system.diagnostics>
-  <sources>
-    <source name="Example Source" switchName="sourceSwitch" switchType="System.Diagnostics.SourceSwitch">
-      <listeners>
-        <add name="GlimpseListener"/>
-      </listeners>
-    </source>
-  </sources>
-  <switches>
-    <add name="sourceSwitch" value="Warning"/>
-  </switches>
-  <sharedListeners>
-    <add name="GlimpseListener" type="Glimpse.Core.TraceListener, Glimpse.Core"/>
-  </sharedListeners>
-</system.diagnostics>
-```
+	<system.diagnostics>
+		<sources>
+			<source name="Example Source" switchName="sourceSwitch" switchType="System.Diagnostics.SourceSwitch">
+				<listeners>
+					<add name="GlimpseListener"/>
+				</listeners>
+			</source>
+		</sources>
+		<switches>
+			<add name="sourceSwitch" value="Warning"/>
+		</switches>
+		<sharedListeners>
+			<add name="GlimpseListener" type="Glimpse.Core.TraceListener, Glimpse.Core"/>
+		</sharedListeners>
+	</system.diagnostics>
 
 Once configured, write messages with a properly named instance of `TraceSource`:
 
-```
-var traceSource = new TraceSource("Example Source");
-traceSource.TraceEvent(TraceEventType.Warning, 0, "Log message text...");
-```
+	var traceSource = new TraceSource("Example Source");
+	traceSource.TraceEvent(TraceEventType.Warning, 0, "Log message text...");

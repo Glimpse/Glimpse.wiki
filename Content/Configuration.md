@@ -10,13 +10,11 @@ The minimal configuration for Glimpse registers a HTTP Handler and HTTP Module, 
 
 A custom `<section>`, named `glimpse` is required in `web.config` for Glimpse to work.
 
-```
-<configuration>
-    <configSections>
-        <section name="glimpse" type="Glimpse.Core.Configuration.Section, Glimpse.Core" />
-    </configSections>
-</configuration>
-```
+	<configuration>
+		<configSections>
+			<section name="glimpse" type="Glimpse.Core.Configuration.Section, Glimpse.Core" />
+		</configSections>
+	</configuration>
 
 ### HTTP Module & HTTP Handler
 
@@ -24,29 +22,25 @@ In addition to the custom `<section>`, Glimpse also requires a custom HTTP Modul
 
 For `<system.web>`:
 
-```
-<system.web>
-    <httpModules>
-        <add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet"/>
-    </httpModules>
-    <httpHandlers>
-        <add path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"/>
-    </httpHandlers>
-</system.web>
-```
+	<system.web>
+		<httpModules>
+			<add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet"/>
+		</httpModules>
+		<httpHandlers>
+			<add path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"/>
+		</httpHandlers>
+	</system.web>
 
 For `<system.webServer>`:
 
-```
-<system.webServer>
-    <modules>
-        <add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet" preCondition="integratedMode"/>
-    </modules>
-    <handlers>
-        <add name="Glimpse" path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"  preCondition="integratedMode" />
-    </handlers>
-</system.webServer>
-```
+	<system.webServer>
+		<modules>
+			<add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet" preCondition="integratedMode"/>
+		</modules>
+		<handlers>
+			<add name="Glimpse" path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"  preCondition="integratedMode" />
+		</handlers>
+	</system.webServer>
 
 ## Additional Configuration
 
@@ -56,15 +50,13 @@ In addition to the minimal configuration, Glimpse can optionally have its behavi
 
 Individual Glimpse tabs can be disabled by instructing Glimpse to ignore their types:
 
-```
-<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
-    <tabs>
-        <ignoredTypes>
-            <add type="{Namespace.Type, AssemblyName}"/>
-        </ignoredTypes>
-    </tabs>
-</glimpse>
-```
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+		<tabs>
+			<ignoredTypes>
+				<add type="{Namespace.Type, AssemblyName}"/>
+			</ignoredTypes>
+		</tabs>
+	</glimpse>
 
 Common Glimpse tabs include:
 
@@ -87,27 +79,23 @@ Policies dictate what Glimpse is allowed to do to any given request. Policies ca
 
 To run Glimpse on a remote server (like a server in Windows Azure), disable the `LocalPolicy`:
 
-```
-<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd" >
-    <runtimePolicies>
-        <ignoredTypes>
-            <add type="Glimpse.AspNet.Policy.LocalPolicy, Glimpse.AspNet"/>
-        </ignoredTypes>
-    </runtimePolicies>
-</glimpse>
-```
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd" >
+		<runtimePolicies>
+			<ignoredTypes>
+				<add type="Glimpse.AspNet.Policy.LocalPolicy, Glimpse.AspNet"/>
+			</ignoredTypes>
+		</runtimePolicies>
+	</glimpse>
 
 Similarly, the `ControlCookiePolicy` can be disabled to remove the need to turn Glimpse on and off in the browser:
 
-```
-<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
-    <runtimePolicies>
-        <ignoredTypes>
-            <add type="Glimpse.Core.Policy.ControlCookiePolicy, Glimpse.Core"/>
-        </ignoredTypes>
-    </runtimePolicies>
-</glimpse>
-```
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+		<runtimePolicies>
+			<ignoredTypes>
+				<add type="Glimpse.Core.Policy.ControlCookiePolicy, Glimpse.Core"/>
+			</ignoredTypes>
+		</runtimePolicies>
+	</glimpse>
 
 Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` allows. Values of `On` and `Off` are provided for easy configuration, but there any many values that can be set:
 
@@ -122,11 +110,9 @@ Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` a
 
 An internal Glimpse diagnostics log can be enabled to help troubleshoot problems with Glimpse.
 
-```
-<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
-	<logging level="Trace" />
-</glimpse>
-```
+	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+		<logging level="Trace" />
+	</glimpse>
 
 The `level` attribute can be set to `Trace`, `Debug`, `Info`, `Warn`, `Error` or `Fatal`. The default value is `Off`.
 
