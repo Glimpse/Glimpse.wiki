@@ -14,7 +14,7 @@ In Visual Studio, open the Manage NuGet Packaged interface: in Solution Explorer
 
 ![NuGet Package Manager Interface](//raw.github.com/wiki/Glimpse/Glimpse/images/manageNuGetPackages.png)
 
-If you have an ASP.NET WebForms project, press the `Install` button on the `Glimpse.AspNet` package. For ASP.NET MVC projects, press `Install` on either the `Glimpse.Mvc3` or `Glimpse.Mvc2` package.
+If you have an ASP.NET WebForms project, press the `Install` button on the `Glimpse.AspNet` package. For ASP.NET MVC projects, press `Install` on either the `Glimpse.Mvc3`, `Glimpse.Mvc3`, or`Glimpse.Mvc2` package.
 
 *(Note: There is also a package called `Glimpse`, which contains extensibility interfaces and is not intended for direct use in a web project.)*
 
