@@ -8,7 +8,7 @@ Set the `defaultRuntimePolicy` to `On`, as shown below, to enable Glimpse.
 
 `<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>`
 
-In addition, `defaultRuntimePolicy` can be set to `Off` to completly disable Glimpse.
+In addition, `defaultRuntimePolicy` can be set to `Off` to completely disable Glimpse.
 
 ## Enable Glimpse on the Client
 
