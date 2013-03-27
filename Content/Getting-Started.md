@@ -12,4 +12,4 @@ The following documentation helps you get Glimpse up and running as well as cove
 
 5. [Additional Help](Additional-Help) - Pointers to GitHub issues, StackOverflow and Developers List
 
-6. More Information - Links to podcasts and videos
+6. [More Information](More-Information) - Links to blog postings, articles, podcasts and videos
