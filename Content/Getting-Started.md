@@ -10,6 +10,6 @@ The following documentation helps you get Glimpse up and running as well as cove
 
 4. [Configuration](Configuration) documents all the various configuration options available to Glimpse in `web.config`, including tab management, security and logging.
 
-5. [Additional Help][Additional-Help] - Pointers to GitHub issues, StackOverflow and Developers List
+5. [Additional Help](Additional-Help) - Pointers to GitHub issues, StackOverflow and Developers List
 
 6. More Information - Links to podcasts and videos
