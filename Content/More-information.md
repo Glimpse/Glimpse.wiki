@@ -1,0 +1,26 @@
+#More Information
+
+## Blog Posts
+
+- [Hacking Up A Glimpse Plugin](http://odetocode.com/blogs/scott/archive/2013/03/15/hacking-up-a-glimpse-plugin.aspx) - written by K. Scott Allen on March 15, 2013
+- [Glimpse 1.0.1!](http://odetocode.com/blogs/scott/archive/2013/03/12/glimpse-1-0-1.aspx) - written by K. Scott Allen on March 12, 2013
+- [NuGet Package of the Week #5 - Debugging ASP.NET MVC applications with Glimpse](http://www.hanselman.com/blog/NuGetPackageOfTheWeek5DebuggingASPNETMVCApplicationsWithGlimpse.aspx) - written by Scott Hanselman on April 19, 2011
+
+## Podcasts
+
+![Hanselminutes](//raw.github.com/wiki/Glimpse/Glimpse/images/hanselminutes.jpg)
+
+- [Hanselminutes 338: Glimpse gets a benefactor - Can Open Source and Commercial Software live together?](http://www.hanselminutes.com/338/glimpse-gets-a-benefactor-can-open-source-and-commercial-software-live-together) - September 19, 2012
+- [Hanselminutes 273: Glimpse - A client-side Glimpse into your server](http://www.hanselminutes.com/273/glimpse-a-client-side-glimpse-into-your-server) - June 30, 2011
+
+![Herding Code](//raw.github.com/wiki/Glimpse/Glimpse/images/herdingCode.jpg)
+
+- [Herding Code 160: Glimpse 1.0 release and Semantic Release Notes with Nik Molnar and Anthony vander Hoorn](http://herdingcode.com/?p=519) - March 8, 2013
+- [Herding Code 124: Anthony van der Hoorn and Nik Molnar on Glimpse](http://herdingcode.com/?p=355) - October 24, 2011
+
+## Videos
+
+![Channel 0](//raw.github.com/wiki/Glimpse/Glimpse/images/channel9.png)
+
+- [Web Camps TV: The Glimpse Team on Channel 9](http://channel9.msdn.com/Shows/Web+Camps+TV/The-Glimpse-Team-on-Channel-9) - March 4, 2013
+- [Hanselminutes on 9: "Glimpse" at the Mix11 Open Source Fest](http://channel9.msdn.com/Shows/HanselminutesOn9/Hanselminutes-on-9-Glimpse-at-the-Mix11-Open-Source-Fest) - May 12, 2011

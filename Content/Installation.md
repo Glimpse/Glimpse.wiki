@@ -3,6 +3,11 @@ Installation of Glimpse is relatively straight forward, requiring just a few DLL
 
 Glimpse must be installed on a per-project basis, not once per server. The quickest way to get Glimpse up and running is by leveraging one of the NuGet packages, but you can also install Glimpse manually if required.
 
+Glimpse prerequisites:
+
+- ASP.NET applications using .NET 3.5 runtime (or greater) - including ASP.NET Webforms and ASP.NET MVC
+- IIS 6+, IIS Express and Visual Studio's Web Development Server
+
 ## Using NuGet
 NuGet is a .NET package manager available for Visual Studio 2010 and Visual Studio 2012. For more information and instructions on how to install the NuGet Visual Studio extension, visit the [NuGet CodePlex site](http://nuget.codeplex.com/).
 
