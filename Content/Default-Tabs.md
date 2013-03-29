@@ -42,4 +42,4 @@ There are two special universal tabs, which don't provide diagnostics informatio
 
 ## And More!
 
- Glimpse is an entirely extensible platform, with many third party tabs available to help with many .NET frameworks.
+ Glimpse is an entirely extensible platform, with [many third party tabs available](Extensions-Gallery) to help with many .NET frameworks.
