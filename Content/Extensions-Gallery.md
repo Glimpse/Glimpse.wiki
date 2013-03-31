@@ -21,7 +21,7 @@ The feed can be added to Visual Studio by going to `Tools > Library Package Mana
 To make adding the package feed even easier, GetGlimpse.com participates in [Package Source Discovery](http://psd.myget.org/). Simply open `Package Manager Console` and issue the following commands:
 
     Install-Package DiscoverPackageSources
-	DiscoverPackageSources -Url "http://getGlimpse.com"
+    Discover-PackageSources -Url "http://getGlimpse.com"
 
 An additional package source will no be available in Visual Studio full of Glimpse Extensions!
 
