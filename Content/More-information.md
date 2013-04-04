@@ -24,4 +24,5 @@
 ![Channel 0](//raw.github.com/wiki/Glimpse/Glimpse/images/channel9.png)
 
 - [Web Camps TV: The Glimpse Team on Channel 9](http://channel9.msdn.com/Shows/Web+Camps+TV/The-Glimpse-Team-on-Channel-9) - March 4, 2013
+- [AspConf: Glimpse into ASP.NET - Taking a never before seen look inside your server!](http://channel9.msdn.com/Events/aspConf/aspConf/Glimpse-into-ASP-NET-Taking-a-never-before-seen-look-inside-your-server-) - July 19, 2012
 - [Hanselminutes on 9: "Glimpse" at the Mix11 Open Source Fest](http://channel9.msdn.com/Shows/HanselminutesOn9/Hanselminutes-on-9-Glimpse-at-the-Mix11-Open-Source-Fest) - May 12, 2011
