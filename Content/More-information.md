@@ -9,6 +9,12 @@
 
 ## Podcasts
 
+![.NET Rocks!](//raw.github.com/wiki/Glimpse/Glimpse/images/dnr.jpg)
+
+- [.NET Rocks 862: Anthony van der Hoorn and Nik Molnar Take a Glimpse](http://www.dotnetrocks.com/default.aspx?showNum=862) - April 11, 2013
+
+http://www.dotnetrocks.com/default.aspx?showNum=862
+
 ![Hanselminutes](//raw.github.com/wiki/Glimpse/Glimpse/images/hanselminutes.jpg)
 
 - [Hanselminutes 338: Glimpse gets a benefactor - Can Open Source and Commercial Software live together?](http://www.hanselminutes.com/338/glimpse-gets-a-benefactor-can-open-source-and-commercial-software-live-together) - September 19, 2012
