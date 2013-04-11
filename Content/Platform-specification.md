@@ -15,8 +15,8 @@ For Glimpse to operate on a different platform we assume that every web platform
     * Under `System.Web` on the ASP.NET stack, this would be a `System.Web.IHttpModule`.
 
 Example implementations for these concepts under `System.Web` and how they interact with the Glimpse runtime can be found here:
-* Resource Endpoint - [[Glimpse.AspNet.HttpHandler|https://github.com/Glimpse/Glimpse/blob/System.Web.Abstraction/source/Glimpse.AspNet/HttpHandler.cs]]
-* Request Listeners - [[Glimpse.AspNet.HttpModule|https://github.com/Glimpse/Glimpse/blob/System.Web.Abstraction/source/Glimpse.AspNet/HttpModule.cs]]
+* Resource Endpoint - [[Glimpse.AspNet.HttpHandler|https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.AspNet/HttpHandler.cs]]
+* Request Listeners - [[Glimpse.AspNet.HttpModule|https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.AspNet/HttpModule.cs]]
 
 ### Framework Provider
 Additionally, we need to able able to access various request context details/providers/assets:
@@ -39,10 +39,10 @@ Additionally, we need to able able to access various request context details/pro
     * Writes the Http response. Used by the resource infrastructure to output string content (i.e. generated strings, JSON objects, etc).
 
 The formal definition for the Framework Provider can be found here:
- * [[Glimpse.Core.Framework.IFrameworkProvider|https://github.com/Glimpse/Glimpse/blob/System.Web.Abstraction/source/Glimpse.Core/Framework/IFrameworkProvider.cs]]
+ * [[Glimpse.Core.Framework.IFrameworkProvider|https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Core/Framework/IFrameworkProvider.cs]]
 
 Example implementations for these concepts under `System.Web` and how they interact with the Glimpse runtime can be found here:
- * [[Glimpse.AspNet.AspNetFrameworkProvider|https://github.com/Glimpse/Glimpse/blob/System.Web.Abstraction/source/Glimpse.AspNet/AspNetFrameworkProvider.cs]]
+ * [[Glimpse.AspNet.AspNetFrameworkProvider|https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.AspNet/AspNetFrameworkProvider.cs]]
 
 ### Request Metadata
 Lastly, within a given request, we need to access the properties that describe the metadata associated with a request:
@@ -58,8 +58,8 @@ Lastly, within a given request, we need to access the properties that describe t
 
 
 The formal definition for the Request Metadata can be found here:
- * [[Glimpse.Core.Framework.RequestMetadata|https://github.com/Glimpse/Glimpse/blob/System.Web.Abstraction/source/Glimpse.Core/Framework/IRequestMetadata.cs]]
+ * [[Glimpse.Core.Framework.RequestMetadata|https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Core/Framework/IRequestMetadata.cs]]
 
 Example implementations for these concepts under `System.Web` and how they interact with the Glimpse runtime can be found here:
- * [[Glimpse.AspNet.RequestMetadata|https://github.com/Glimpse/Glimpse/blob/System.Web.Abstraction/source/Glimpse.AspNet/RequestMetadata.cs]]
+ * [[Glimpse.AspNet.RequestMetadata|https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.AspNet/RequestMetadata.cs]]
 
