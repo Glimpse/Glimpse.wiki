@@ -8,3 +8,5 @@ Glimpse can be extended with .NET code right from a web application or a referen
   1. [Custom Tabs](Custom-Tabs) allow additional tabs can be added to the Glimpse client by implementing the `ITab` interface.
 
   2. [Custom Runtime Policies](Custom-Runtime-Policy) harden (or soften) the rules used for when Glimpse should be run through the use of custom `IRuntimePolicy` implementations. 
+
+[Full API documentation is available as a downloadable `.CHM` file.](https://github.com/Glimpse/Glimpse/raw/master/source/Glimpse.Core.Net45/NuSpec/docs/Glimpse.Core.Documentation.chm)
