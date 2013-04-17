@@ -45,7 +45,7 @@ Glimpse tabs are implementations of the `ITab` interface, or the `TabBase` or `A
 
 The `Name` property is used as the label of the tab in the Glimpse client and the `GetData` method returns the data to be displayed inside of said tab.
 
-`GetData` may return any arbitrary object (graph) and Glimpse will do its best to render the output in a sensible fashion. If additional control of the output is desired, `Glimpse.Core.Tab.Assist.Plugin` provides a fluent interface for doing just that. Documentation for this namespace can be found on [@kristofferahl](https://github.com/kristofferahl/), the original contributors, blog:
+`GetData` may return any arbitrary object (graph) and Glimpse will do its best to render the output in a sensible fashion. If additional control of the rendered output is desired, `Glimpse.Core.Tab.Assist.Plugin` provides a fluent interface for doing just that. Documentation for this namespace can be found on the original contributors ([@kristofferahl](https://github.com/kristofferahl/)) blog:
 
 - [Introduction](http://kristofferahl.tumblr.com/post/31937158341/tab-authoring-in-glimpse-1-part1)
 - [Sections, Rows and Columns](http://kristofferahl.tumblr.com/post/31996623630/tab-authoring-in-glimpse-1-part2)
