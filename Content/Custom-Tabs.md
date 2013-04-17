@@ -51,3 +51,34 @@ The `Name` property is used as the label of the tab in the Glimpse client and th
 - [Sections, Rows and Columns](http://kristofferahl.tumblr.com/post/31996623630/tab-authoring-in-glimpse-1-part2)
 - [Styling Rows and Columns](http://kristofferahl.tumblr.com/post/32042641565/tab-authoring-in-glimpse-1-part3)
 
+## Optional Enhancments ##
+
+Glimpse tabs can be enhanced to provide a better user experience in many different ways. None of the following are required, but are all nice touches.
+
+### Tab Documentation ###
+
+Each tab can provide a contextual help button to its users. 
+
+![Help Button](//raw.github.com/wiki/Glimpse/Glimpse/images/help.png)
+
+The help button is only rendered when the tab also implements the `IDocumentation` interface and provides a `DocumentationUri`.
+
+    public class CustomTab : ITab, IDocumentation
+    {
+        public string DocumentationUri
+        {
+            get { return "http://somesite.com/help/customTab"; }
+        }
+
+        public string Name
+        {
+            get { return "Custom Tab"; }
+        }
+
+        public object GetData(ITabContext context)
+        {
+            //return some data
+        }
+    }
+
+Tab authors can feel free to host their tab's documentation on [getGlimpse.com](http://getGlimpse.com). Simply update the [documentation wiki](https://github.com/Glimpse/Glimpse/wiki/) and ask to for the content to be deployed.
