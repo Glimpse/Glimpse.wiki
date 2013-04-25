@@ -8,7 +8,7 @@ The Remote tab provides a mechanism to select a historical or remote HTTP reques
 
 ### Persistense Store
 
-**TODO:** Link to example of how to update `IPersistenseStore`.
+**TODO:** Link to example of how to update `IPersistenceStore`.
 
 ### Session Name
 
