@@ -84,3 +84,9 @@ For instance, assuming the meta-data endpoint already exists:
   </body>
 </html>
 ```
+
+Using this approach,
+the data for each request needs to kept available for some time after the request has already been handled.
+Since keeping data for all requests in memory is likely to be impractical,
+a simple solution is to keep the request data in a circular buffer.
+In other words, keep the request data for the last *n* requests in memory.
