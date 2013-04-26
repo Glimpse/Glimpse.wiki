@@ -65,7 +65,7 @@ For instance:
 
 ```html
     <script src="/glimpse/glimpse.js"></script>
-    <script src="/glimpse/request/<request-id>?callback="></script>
+    <script src="/glimpse/request/<request-id>?callback=glimpse.data.initData"></script>
   </body>
 </html>
 ```
