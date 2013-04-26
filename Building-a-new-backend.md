@@ -71,3 +71,16 @@ For instance:
 ```
 
 As a minimal example, that's it!
+
+If you want to include some metadata for the Glimpse client,
+it's generally best to add this as a separate JSONP request since it can be cached
+(unlike the request-specific data).
+For instance, assuming the meta-data endpoint already exists:
+
+```html
+    <script src="/glimpse/glimpse.js"></script>
+    <script src="/glimpse/metadata?callback=glimpse.data.initMetadata"></script>
+    <script src="/glimpse/request/<request-id>?callback=glimpse.data.initData"></script>
+  </body>
+</html>
+```
