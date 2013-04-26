@@ -22,6 +22,12 @@ In addition to the ASP.NET tabs above, the `Glimpse.Mvc3` and `Glimpse.Mvc2` pac
  * [Metadata](MetaData-Tab)
  * [Views](Views-Tab)
 
+## ADO/SQL/EF
+
+Glimpse also provides a SQL tab which provides insights into the various ADO.NET operations that your system is performing.
+
+ * [SQL](SQL-Tab)
+
 ## Universal
 
 Several Glimpse tabs are part of the core `Glimpse` package, and are thus universal. These tabs fall into two categories:
