@@ -24,7 +24,7 @@ In addition to the ASP.NET tabs above, the `Glimpse.Mvc3` and `Glimpse.Mvc2` pac
 
 ## ADO/SQL/EF
 
-Glimpse also provides a SQL tab which provides insights into the various ADO.NET operations that your system is performing.
+Glimpse also provides a SQL tab via the `Glimpse.ADO` pacakge which provides insights into the various ADO.NET operations that your system is performing.
 
  * [SQL](SQL-Tab)
 
