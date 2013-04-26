@@ -1,3 +1,5 @@
+## Setting up the client
+
 To add Glimpse to a page,
 you need to include [`glimpse.js`](https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.JavaScript/glimpse.js) on the page.
 This loads the Glimpse client,
@@ -27,3 +29,45 @@ glimpse.data.initData({
 ```
 
 You can see [other examples of how to pass data into the Glimpse client over here](http://mwilliamson.github.io/glimpse-client-examples/).
+
+## Building the backend
+
+One way of passing data from the server to the client is to assign each request a unique ID, which we'll refer to as `<request-id>`.
+During the handling of that request,
+the server should store any data you want to display in the Glimpse client.
+There should be an HTTP endpoint so that the data associated with the request can be fetched using JSONP.
+For instance,
+you might make the request data for a specific request available at `/glimpse/request/<request-id>?callback=someFunction`.
+A simple response might look something like:
+
+```javascript
+someFunction({
+    "data": {
+        "Request": {
+            "name": "Request",
+            "data": {
+                "url": "http://example.com/search?q=4#result-2",
+                "protocol": "http",
+                "host": "example.com",
+                "pathname": "/search",
+                "search": "q=4",
+                "hash": "result-2"
+            }
+        }
+    }
+});
+```
+
+Whenever an HTML page is rendered,
+intercept the response and add a `<script>` tag for `glimpse.js` just before the closing `</body>` tag,
+as well as a `<script>` tag for fetching the associated request.
+For instance:
+
+```html
+    <script src="/glimpse/glimpse.js"></script>
+    <script src="/glimpse/request/<request-id>?callback="></script>
+  </body>
+</html>
+```
+
+As a minimal example, that's it!
