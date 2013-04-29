@@ -3,4 +3,3 @@
 * [Extensibility](Extensibility)
 * Contributing
 * [Troubleshooting](Troubleshooting)
-* [Building a new backend](Building a new backend)

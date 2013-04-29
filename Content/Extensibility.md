@@ -10,3 +10,8 @@ Glimpse can be extended with .NET code right from a web application or a referen
   2. [Custom Runtime Policies](Custom-Runtime-Policy) harden (or soften) the rules used for when Glimpse should be run through the use of custom `IRuntimePolicy` implementations. 
 
 Full server side [API documentation](https://github.com/Glimpse/Glimpse/raw/master/source/Glimpse.Core.Net45/NuSpec/docs/Glimpse.Core.Documentation.chm) is available as a downloadable `.CHM` file.
+
+## Porting to Other Platforms
+Efforts of varying maturity have begun to port the Glimpse server to [PHP](https://github.com/Glimpse/Glimpse.PHP), [Rack (Ruby)](https://github.com/Glimpse/Glimpse.Rack), [WSGI (Python)](https://github.com/Glimpse/Glimpse.WSGI) and [Connect (Node.js)](https://github.com/mwilliamson/node-glimpse-connect).
+
+Documentation has been contributed by [@mwilliamson](https://github.com/mwilliamson) covering [the basics of creating a server port](Server-Port).
