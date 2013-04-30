@@ -38,9 +38,7 @@ For those using Entity Framework or using `DbProviderFactory` already you should
 
 **Important note:** If you happen to use EF in you App_Start, EF gets initialized before Glimpse has a chance to set up. In this case, you will need to include the following lines before your first query runs (an example of how this is used can be found here):
 
-```
     Glimpse.Settings.Initialize.Ado();
     Glimpse.Settings.Initialize.EF();
-```
 
 **Note:** Due to the way in which ADO works, are can't pick up on all activity, but if you are using `DbProvidierFacotries` or any data access framework with a Glimpse plugin (like Entity Framework) we have you covered.
