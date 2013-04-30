@@ -15,16 +15,16 @@ The `Glimpse.AspNet` package adds the following tabs to Glimpse, useful for diag
  
 ## ASP.NET MVC
 
-In addition to the ASP.NET tabs above, the `Glimpse.Mvc3` and `Glimpse.Mvc2` packages add tabs with functionality specific for Microsoft's ASP.NET MVC framework.
+In addition to the ASP.NET tabs above, the `Glimpse.Mvc4`, `Glimpse.Mvc3` and `Glimpse.Mvc2` packages add tabs with functionality specific for Microsoft's ASP.NET MVC framework.
 
  * [Execution](Execution-Tab)
  * [Model Binding](Model-Binding-Tab)
  * [Metadata](MetaData-Tab)
  * [Views](Views-Tab)
 
-## ADO/SQL/EF
+## ADO.NET
 
-Glimpse also provides a SQL tab via the `Glimpse.ADO` package which provides insights into the various ADO.NET operations that your system is performing.
+A SQL tab is available via the `Glimpse.ADO` package which provides insights into the various ADO.NET operations that your system is performing. Entity Framework specific packages are available as well for `Glimpse.EF6`, `Glimpse.EF5` and `Glimpse.EF43`.
 
  * [SQL](SQL-Tab)
 
