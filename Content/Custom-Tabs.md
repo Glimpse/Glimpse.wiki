@@ -51,7 +51,7 @@ The `Name` property is used as the label of the tab in the Glimpse client and th
 - [Sections, Rows and Columns](http://kristofferahl.tumblr.com/post/31996623630/tab-authoring-in-glimpse-1-part2)
 - [Styling Rows and Columns](http://kristofferahl.tumblr.com/post/32042641565/tab-authoring-in-glimpse-1-part3)
 
-## Optional Enhancments ##
+## Optional Enhancements ##
 
 Glimpse tabs can be enhanced to provide a better user experience in many different ways. None of the following are required, but are all nice touches.
 
