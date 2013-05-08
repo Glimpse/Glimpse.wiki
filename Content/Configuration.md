@@ -99,7 +99,7 @@ Similarly, the `ControlCookiePolicy` can be disabled to remove the need to turn 
 
 Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` allows. Values of `On` and `Off` are provided for easy configuration, but there any many values that can be set:
 
-- `Off`: Does not allows Glimpse to perform any operations or capture any data.
+- `Off`: Does not allow Glimpse to perform any operations or capture any data.
 - `PersistResults`: Allows Glimpse to only capture request metadata.
 - `ModifyResponseHeaders`: Allows Glimpse to write custom headers and set cookies on HTTP responses in addition to capturing and persisting results.
 - `ModifyResponseBody`: Allows Glimpse to write to a HTTP response body, in addition to modifying headers and to capture and persist results.
