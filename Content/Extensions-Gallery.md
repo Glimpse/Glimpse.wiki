@@ -10,7 +10,7 @@ Searching [NuGet.org for 'Glimpse'](http://nuget.org/packages?q=Glimpse) reveals
 
 ## 2. GetGlimpse.com
 
-Because of the way NuGet.org search works, the Glimpse website maintains [a more precise list of Glimpse extensions](http://getglimpse.com/Packages) with links back to NuGet.org. Unfortunatly, NuGet.org itself does not let you download packages, for that you need a package feed.
+Because of the way NuGet.org search works, the Glimpse website maintains [a more precise list of Glimpse extensions](http://getglimpse.com/Packages) with links back to NuGet.org. Unfortunately, packages downloaded directly from NuGet.org itself do not "auto install", for that you need a package feed.
 
 ## 3. Glimpse Extensions Feed
 
