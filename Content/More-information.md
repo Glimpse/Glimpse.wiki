@@ -12,6 +12,7 @@
 [![Seriously Open](//raw.github.com/wiki/Glimpse/Glimpse/images/seriouslyOpen.jpg)](http://seriouslyopen.com/)
 
 - [Seriously Open 2: : Glimpse with Nik Molnar and Anthony van der Hoorn (Part 1)](http://seriouslyopen.com/glimpse-with-nik-molnar-and-anthony-van-der-hoorn) - April 26, 2013
+- [Seriously Open 3: : Glimpse with Nik Molnar and Anthony van der Hoorn (Part 2)](http://seriouslyopen.com/glimpse-with-nik-molnar-and-anthony-van-der-hoorn-part-2) - May 14, 2013
 
 [![.NET Rocks!](//raw.github.com/wiki/Glimpse/Glimpse/images/dnr.jpg)](http://www.dotnetrocks.com/)
 
