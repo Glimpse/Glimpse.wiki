@@ -1,6 +1,6 @@
 # Extensions Gallery
 
-Before leveraging the [Glimpse extensibility model](Extensibility) to add functionality to Glimpse, first check the to see if someone has already has.
+Before leveraging the [Glimpse extensibility model](Extensibility) to add functionality to Glimpse, first check to see if someone already has.
 
 There are three ways to find Glimpse extensions:
 
@@ -23,6 +23,6 @@ To make adding the package feed even easier, GetGlimpse.com participates in [Pac
     Install-Package DiscoverPackageSources
     Discover-PackageSources -Url "http://getGlimpse.com"
 
-An additional package source will no be available in Visual Studio full of Glimpse Extensions!
+An additional package source will now be available in Visual Studio full of Glimpse Extensions!
 
 ![Glimpse Extension Gallery](//raw.github.com/wiki/Glimpse/Glimpse/images/glimpseExtensionGallery.png)
