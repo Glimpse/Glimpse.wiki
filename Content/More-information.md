@@ -2,6 +2,7 @@
 
 ## Blog Posts & Articles
 
+- [Getting Started With Glimpse In ASP.NET MVC](http://www.simpleprogrammer.com/2013/05/19/glimpse/) - written by John Sonmez on May 19, 2013
 - [ASP.NET Web Development: Get a Glimpse into Your Web Server](http://www.devproconnections.com/article/aspnet2/aspnet-web-development-glimpse-145387) - written by Don Kiely on April 4, 2013
 - [Hacking Up A Glimpse Plugin](http://odetocode.com/blogs/scott/archive/2013/03/15/hacking-up-a-glimpse-plugin.aspx) - written by K. Scott Allen on March 15, 2013
 - [Glimpse 1.0.1!](http://odetocode.com/blogs/scott/archive/2013/03/12/glimpse-1-0-1.aspx) - written by K. Scott Allen on March 12, 2013
