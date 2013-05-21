@@ -1,5 +1,3 @@
-## Debugging with SymbolSource ##
-
 SymbolSource is a service which exposes PDB symbols so you can step through Glimpse code while debugging your application. There are a few things to configure before we can begin, see [symbolsource.org](http://www.symbolsource.org/Public/Home/VisualStudio) for more information.
 
 Within Visual Studio:
