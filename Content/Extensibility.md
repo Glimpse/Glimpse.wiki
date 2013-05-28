@@ -15,3 +15,6 @@ Full server side [API documentation](https://github.com/Glimpse/Glimpse/raw/mast
 Efforts of varying maturity have begun to port the Glimpse server to [PHP](https://github.com/Glimpse/Glimpse.PHP), [Rack (Ruby)](https://github.com/Glimpse/Glimpse.Rack), [WSGI (Python)](https://github.com/Glimpse/Glimpse.WSGI) and [Connect (Node.js)](https://github.com/mwilliamson/node-glimpse-connect).
 
 Documentation has been contributed by [@mwilliamson](https://github.com/mwilliamson) covering [the basics of creating a server port](Server-Port).
+
+## ADO Integration
+If you're having trouble seeing your data in the SQL tab, you may need to set up [ADO Integration](https://github.com/Glimpse/Glimpse/wiki/ADO-Integration) manually.
