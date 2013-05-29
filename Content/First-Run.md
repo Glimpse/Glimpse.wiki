@@ -20,7 +20,7 @@ Glimpse can be turned off at the `endpointBaseUri` as well, just click the "Turn
 
 ### Glimpse Bookmarklets
 
-The buttons on the `endpointBaseUri` page can be used [bookmarklets](//en.wikipedia.org/wiki/Bookmarklet) to simplify turning Glimpse on and off.
+The buttons on the `endpointBaseUri` page can be used as [bookmarklets](//en.wikipedia.org/wiki/Bookmarklet) to simplify turning Glimpse on and off.
 
 * In Firefox drag the button onto your bookmarks toolbar or choose 'Bookmark This Link' from the right click context menu on the button.
 * In Chrome drag the button onto your bookmarks toolbar.
