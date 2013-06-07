@@ -4,7 +4,7 @@ Having a problem with Glimpse? Here are a few common troubleshooting tips.
 
 The first step is to enable Glimpse's internal logging mechanism, as described in the Logging section of [Configuration](Configuration).
 
-You can also debug Glimpse code by loading symbol files as described in [Debugging with SymbolSource](Debugging with SymbolSource)
+You can also debug Glimpse code by loading symbol files as described in [Debugging with SymbolSource](Debugging-with-SymbolSource)
 
 ---
 
