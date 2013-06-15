@@ -43,7 +43,7 @@ Glimpse follows a loose set of coding conventions. Chiefly among them:
 * Ensure all unit tests pass successfully
 * Cover additional code with passing unit tests
 * Try not to add any additional StyleCop warnings to the compilation process
-* Ensure your Git autocrlf setting is true to avoid "whole file" diffs.
+* Ensure your [Git autocrlf setting] (https://help.github.com/articles/dealing-with-line-endings) is true to avoid "whole file" diffs.
 
 # Additional Resources
 
