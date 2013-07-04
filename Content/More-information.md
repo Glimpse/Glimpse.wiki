@@ -2,6 +2,8 @@
 
 ## Blog Posts & Articles
 
+- [Glimpse and Why You Should Care] (http://bristowe.com/blog/2013/7/4/glimpse-and-why-you-should-care) - written by John Bristowe on July 4, 2013
+- [A Glimpse into the Gut of Your ASP.NET App] (https://s3-ap-southeast-1.amazonaws.com/dncmagazine/Edition7/DNCMagazine-AnnivIssue.pdf) - DNC Magazine, July/August, page 16-21  
 - [Getting Started With Glimpse In ASP.NET MVC](http://www.simpleprogrammer.com/2013/05/19/glimpse/) - written by John Sonmez on May 19, 2013
 - [ASP.NET Web Development: Get a Glimpse into Your Web Server](http://www.devproconnections.com/article/aspnet2/aspnet-web-development-glimpse-145387) - written by Don Kiely on April 4, 2013
 - [Hacking Up A Glimpse Plugin](http://odetocode.com/blogs/scott/archive/2013/03/15/hacking-up-a-glimpse-plugin.aspx) - written by K. Scott Allen on March 15, 2013
@@ -33,6 +35,7 @@
 
 [![Channel 9](//raw.github.com/wiki/Glimpse/Glimpse/images/channel9.png)](http://channel9.msdn.com/)
 
+- [Turning on Glimpse in an ASP.NET Application] (http://blog.pluralsight.com/2013/07/02/turning-on-glimpse-in-an-aspdotnet-application/) Pluralsight course preview by John Sonmez - July 2, 2013
 - [Web Camps TV: The Glimpse Team on Channel 9](http://channel9.msdn.com/Shows/Web+Camps+TV/The-Glimpse-Team-on-Channel-9) - March 4, 2013
 - [AspConf: Glimpse into ASP.NET - Taking a never before seen look inside your server!](http://channel9.msdn.com/Events/aspConf/aspConf/Glimpse-into-ASP-NET-Taking-a-never-before-seen-look-inside-your-server-) - July 19, 2012
 - [Hanselminutes on 9: "Glimpse" at the Mix11 Open Source Fest](http://channel9.msdn.com/Shows/HanselminutesOn9/Hanselminutes-on-9-Glimpse-at-the-Mix11-Open-Source-Fest) - May 12, 2011
