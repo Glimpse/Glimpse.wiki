@@ -30,7 +30,7 @@ OR if you are just using ADO directly:
 Also, just because you have a `Glimpse.MVC` package installed doesn't mean you automatically get these packages. You need to download the `Glimpse.EF` (or `Glimpse.ADO`) packages separately.
 
 ### Technical Details
-As you might now, most of the EF’s infrastructure ends up leveraging ADO's `DbProviderFactory` infrastructure. As such, this is the where we tap in and from this, we get a fair amount for free (this what also happens to be how we get the build of our raw ADO support).
+As you might know, most of the EF’s infrastructure ends up leveraging ADO's `DbProviderFactory` infrastructure. As such, this is the where we tap in and from this, we get a fair amount for free (this what also happens to be how we get the build of our raw ADO support).
 
 We also tap into the `DbConnectionFactory` and in Entity Framework 6 we tap `IDbProviderFactoryService` and DbProviderServices via the new `IDbDependencyResolver` infrastructure the EF team has provided. With this I believe we catch the majority of use cases.
 
@@ -41,4 +41,4 @@ For those using Entity Framework or using `DbProviderFactory` already you should
     Glimpse.Settings.Initialize.Ado();
     Glimpse.Settings.Initialize.EF();
 
-**Note:** Due to the way in which ADO works, are can't pick up on all activity, but if you are using `DbProvidierFacotries` or any data access framework with a Glimpse plugin (like Entity Framework) we have you covered.
+**Note:** Due to the way in which ADO works, we can't pick up on all activity, but if you are using `DbProvidierFacotries` or any data access framework with a Glimpse plugin (like Entity Framework) we have you covered.
