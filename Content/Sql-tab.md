@@ -41,4 +41,4 @@ For those using Entity Framework or using `DbProviderFactory` already you should
     Glimpse.Settings.Initialize.Ado();
     Glimpse.Settings.Initialize.EF();
 
-**Note:** Due to the way in which ADO works, we can't pick up on all activity, but if you are using `DbProvidierFactories` or any data access framework with a Glimpse plugin (like Entity Framework) we have you covered.
+**Note:** Due to the way in which ADO works, we can't pick up on all activity, but if you are using `DbProviderFactories` or any data access framework with a Glimpse plugin (like Entity Framework) we have you covered.
