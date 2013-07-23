@@ -50,7 +50,7 @@ Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package
 ###Configuring Glimpse
 If you installed Glimpse manually, you’ll need to update `web.config` with the minimal configuration yourself. This involves adding a custom `<section>` and registering a HTTP module and HTTP handler.
 
-### Custom Section
+### Custom section
 
 Add a custom `<section>` named `glimpse` to `web.config`:
 
@@ -60,7 +60,7 @@ Add a custom `<section>` named `glimpse` to `web.config`:
 		</configSections>
 	</configuration>
 
-### HTTP Module & HTTP Handler
+### HTTP module and HTTP handler
 
 Register a custom HTTP module and HTTP handler with ASP.NET. The module and handler can be registered in the `<system.web>` section (for older versions of IIS), in `<system.webServer>`, or in both.
 
