@@ -26,7 +26,7 @@ Note: the Glimpse Core (`Glimpse`) package is not meant for use in a web project
 
 ###Installing with the Package Manager Console
 
-In Visual Studio, open the **View** menu and select Other Windows -> Package Manager Console. Make sure your web project is the Default project.
+In Visual Studio, open the **View** menu and select **Other Windows** -> **Package Manager Console**. Make sure your web project is the Default project.
 
 For an ASP.NET Webforms project, enter `Install-Package Glimpse.AspNet`.
 
