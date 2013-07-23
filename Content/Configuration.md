@@ -1,14 +1,16 @@
-# Configuration
+Glimpse is configured with a custom section called `<glimpse>` in your web application's `web.config` file. [Installing](Installing) using NuGet will automatically update `web.config` to the minimal configuration.
 
-Glimpse is configured with a custom section called `<glimpse>` in a web applications `web.config` file. [Installation](Installation) via NuGet will automatically update `web.config` to the minimal configuration.
+- [Tab configuration](Configuration#Tab-configuration)
+- [Runtime policy configuration](Configuration#Runtime-policy-configuration)
+- [Logging](Configuration#logging)
 
-## Minimal Configuration
+##Minimal configuration
 
-The minimal configuration for Glimpse registers a HTTP Handler and HTTP Module, as well as a custom configuration section, used for further configuration.
+Glimpse's minimal configuration adds a custom configuration section, and registers a HTTP module and HTTP handler.
 
-### Custom Section
+###Custom section
 
-A custom `<section>`, named `glimpse` is required in `web.config` for Glimpse to work.
+Glimpse needs a  custom `<section>` in the `<configSections>`, named `glimpse`, in `web.config`.
 
 	<configuration>
 		<configSections>
@@ -16,9 +18,9 @@ A custom `<section>`, named `glimpse` is required in `web.config` for Glimpse to
 		</configSections>
 	</configuration>
 
-### HTTP Module & HTTP Handler
+###HTTP module and HTTP handler
 
-In addition to the custom `<section>`, Glimpse also requires a custom HTTP Module and HTTP Handler be registered with ASP.NET. The module and handler may be registered in the `<system.web>` section (for older versions of IIS) or `<system.webServer>` or both.
+Glimpse needs a custom HTTP module and HTTP handler be registered with ASP.NET. The module and handler canbe registered in the `<system.web>` section, (for older versions of IIS), in the `<system.webServer>` section, or both.
 
 For `<system.web>`:
 
@@ -42,13 +44,17 @@ For `<system.webServer>`:
 		</handlers>
 	</system.webServer>
 
-## Additional Configuration
+## Changing the configuration
 
-In addition to the minimal configuration, Glimpse can optionally have its behavior modified in various ways.
+You can change Glimpse's behavior by:
 
-### Tab Management
+- changing which tabs are displayed
+- enabling, disabling and customizing security policies
+- changing the logging level
 
-Individual Glimpse tabs can be disabled by instructing Glimpse to ignore their types:
+###Tab configuration
+
+You can disable Glimpse tabs by instructing Glimpse to ignore their types:
 
 	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
 		<tabs>
@@ -58,26 +64,40 @@ Individual Glimpse tabs can be disabled by instructing Glimpse to ignore their t
 		</tabs>
 	</glimpse>
 
-Common Glimpse tabs include:
+The default Glimpse tabs are:
+
+Diagnostics:
 
 - **[Timeline](Timeline-Tab)**: `Glimpse.Core.Tab.Timeline`
 - **[Trace](Trace-Tab)**: `Glimpse.Core.Tab.Trace`
+
+ASP.NET:
+
 - **[Configuration](Configuration-Tab)**: `Glimpse.AspNet.Tab.Configuration`
 - **[Environment](Environment-Tab)**: `Glimpse.AspNet.Tab.Environment`
 - **[Request](Request-Tab)**: `Glimpse.AspNet.Tab.Request`
 - **[Routes](Routes-Tab)**: `Glimpse.AspNet.Tab.Routes`
 - **[Server](Server-Tab)**: `Glimpse.AspNet.Tab.Server`
 - **[Session](Session-Tab)**: `Glimpse.AspNet.Tab.Session`
+
+ASP.NET MVC:
+
 - **[Execution](Execution-Tab)**: `Glimpse.Mvc.Tab.Execution`
 - **[Metadata](MetaData-Tab)**: `Glimpse.Mvc.Tab.Metadata`
 - **[Model Binding](Model-Binding-Tab)**: `Glimpse.Mvc.Tab.ModelBinding`
 - **[Views](Views-Tab)**: `Glimpse.Mvc.Tab.Views`
 
-## Policy Management
+ADO.NET:
 
-Policies dictate what Glimpse is allowed to do to any given request. Policies can be disabled and customized to simplify some scenarios.
+- **[SQL](sql-tab)**: `Glimpse.ADO.Tab.SQL` ?
 
-To run Glimpse on a remote server (like a server in Windows Azure), disable the `LocalPolicy`:
+You can't disable the Ajax or History tabs, because they're integral to Glimpse.
+
+###Runtime policy configuration
+
+Policies control what Glimpse is allowed to do to any given request. Policies can be disabled and customized to simplify some scenarios.
+
+For example, to run Glimpse on a remote server (like a server in Windows Azure), disable the `LocalPolicy`:
 
 	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd" >
 		<runtimePolicies>
@@ -97,7 +117,7 @@ Similarly, the `ControlCookiePolicy` can be disabled to remove the need to turn 
 		</runtimePolicies>
 	</glimpse>
 
-Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` allows. Values of `On` and `Off` are provided for easy configuration, but there any many values that can be set:
+Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` allows. `On` and `Off` are the simplest configuration values, but there are many more options:
 
 - `Off`: Does not allow Glimpse to perform any operations or capture any data.
 - `PersistResults`: Allows Glimpse to only capture request metadata.
@@ -139,7 +159,7 @@ In addition to the above policy configuration options, some policies allow for a
 		</runtimePolicies>
 	</glimpse>
 
-## Logging
+###Logging
 
 An internal Glimpse diagnostics log can be enabled to help troubleshoot problems with Glimpse.
 
