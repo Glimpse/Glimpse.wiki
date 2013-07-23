@@ -1,14 +1,12 @@
-#Trace
-
 The Trace tab shows any messages traced to `System.Diagnostics.Trace` or `System.Diagnostics.Debug` during the lifetime of the HTTP request.
 
 ![Trace Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/traceTab.png)
 
-## Tips & Tricks
+## Tips and tricks
 
-### TraceSoure Support
+### TraceSource Support
 
-The Trace tab can support messages traced from instances of `System.Diagnostics.TraceSource` as well.
+The Trace tab can trace messages from instances of `System.Diagnostics.TraceSource` as well.
 
 Configure the `<system.diagnostics>` section in `web.config`:
 
