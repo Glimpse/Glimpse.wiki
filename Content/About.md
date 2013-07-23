@@ -35,6 +35,4 @@ As if this view into your application wasn't enough, there are even more mind-bl
 
 The easiest way to install Glimpse is to use Visual Studio's NuGet package manager. Simply open NuGet, search for "Glimpse", and pick the ASP.Net webforms or MVC Glimpse package (depending on your application), and click **Install**. Your application's `web.config` file will be updated automatically with Glimpse's minimal configuration.
 
-When you're ready to start using Glimpse, simply browse to `http://your-application-url/Glimpse.axd` and click **Turn Glimpse On**.
-
-[More details...](Getting-Started)
+When you're ready to start using Glimpse, browse to `http://<your-site>/Glimpse.axd` and click **Turn Glimpse On**. See [Getting started](Getting-Started) for more details.
