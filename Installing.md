@@ -43,7 +43,7 @@ To install Glimpse manually, build the binaries, then update `web.config`.
 
 ###Building Glimpse
 
-1. Download the latest `.zip` of the source code from GitHub.
+1. Download the [latest `.zip` of the source code from GitHub](https://github.com/Glimpse/Glimpse/archive/master.zip).
 2. Extract the `.zip` file.
 3. From a command prompt, browse to the root of the extracted files and execute the command `psake pack`.
 4. In Windows Explorer, browse to `{extracted root}/builds/local` and locate `Glimpse.zip`. This file contains the assemblies required to build Glimpse.
