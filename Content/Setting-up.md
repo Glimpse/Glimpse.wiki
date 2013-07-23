@@ -111,3 +111,18 @@ To enable Glimpse, set the `defaultRuntimePolicy` to `On`. To disable Glimpse co
 Browse to the `endpointBaseUri`, which defaults to `http://<your-site>/Glimpse.axd`, and click **Turn Glimpse On**. When you go to `http://<your-site>/`, Glimpse should be running in the lower right corner.
 
 You can also turn Glimpse off at the `endpointBaseUri` by clicking **Turn Glimpse Off**.
+
+### Glimpse bookmarklets
+
+You can use the buttons on the `endpointBaseUri` page as [bookmarklets](//en.wikipedia.org/wiki/Bookmarklet) to simplify turning Glimpse on and off.
+
+In Firefox:
+* Drag the button onto your bookmarks toolbar
+* Right-click the button and select **Bookmark This Link**.
+
+In Chrome:
+* Drag the button onto your bookmarks toolbar.
+
+In Internet Explorer 9:
+* Drag the button onto your bookmarks toolbar
+* Right-click the button and select **Add to favorites**. In the **Create in** drop down, select **Favorites Bar**.
