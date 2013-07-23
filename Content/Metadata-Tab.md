@@ -1,4 +1,3 @@
-# Metadata
 
 The Metadata tab shows the model metadata that ASP.NET MVC has used to display the view for the HTTP request.
 
