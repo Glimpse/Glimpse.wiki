@@ -45,10 +45,10 @@ To install Glimpse manually, build the binaries, then update your web applicatio
 3. From a command prompt, browse to the root of the extracted files and execute the command `psake pack`.
 4. In Windows Explorer, browse to `{extracted root}/builds/local` and locate `Glimpse.zip`. This file contains the assemblies required to build Glimpse.
 
-Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package
+Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package.
 
 ###Configuring Glimpse
-If you installed Glimpse manually, you’ll need to update 'web.config' with the minimal configuration yourself. This involves adding a custom `<section>` and registering a HTTP module and HTTP handler.
+If you installed Glimpse manually, you’ll need to update `web.config` with the minimal configuration yourself. This involves adding a custom `<section>` and registering a HTTP module and HTTP handler.
 
 ### Custom Section
 
