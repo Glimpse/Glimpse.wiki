@@ -1,55 +1,39 @@
-﻿# Using Glimpse 
+Once you’ve [enabled Glimpse](Setting-up#enabling-glimpse) on the server and the client, the Glimpse bar appears in the lower right corner of your web application.
 
-Glimpse has a very familiar and friendly user interface, working as one might expect.
+## Navigating the Glimpse bar
 
-## Opening
-
-Once through the [first run](first-run) sequence, Glimpse will appear as a rectangle bar in the lower right corner of the web application. This bar contains basic details about the page that has just loaded. 
+The bar contains basic HTTP and Ajax details about the page that has just loaded.
 
 ![Glimpse Bar](http://dillieodigital.files.wordpress.com/2013/07/glimpsebar.png)
 
-Hovering over the HTTP section will provide additional details about the HTTP request made:
+Hover over the HTTP section to see more information about the HTTP request:
 
 ![Glimpse Bar HTTP Details](http://dillieodigital.files.wordpress.com/2013/07/glimpsebarhttp.png)
 
-Similarly, hovering over the AJAX section will provide additional details about the AJAX request(s):
+Similarly, hover over the AJAX section to see more information about the AJAX requests:
 
 ![Glimpse Bar AJAX Details](http://dillieodigital.files.wordpress.com/2013/07/glimpsebarajax.png)
 
-Click the icon at the right to open the full Glimpse panel.
+For more in-depth information, open the full Glimpse panel by clicking on the Glimpse icon on the right. 
+
+##Navigating the Glimpse panel
+
+In the panel, pick a tab to investigate. See [Default tabs](default-tabs) for information the tabs that come with Glimpse by default.
 
 ![Glimpse Panel](http://dillieodigital.files.wordpress.com/2013/07/glimpseconsole.png)
 
-The panel has several icons in the upper right to perform a variety of tasks:
+You can resize the panel by dragging the top edge up or down.
 
-![Glimpse Panel with Labels](http://dillieodigital.files.wordpress.com/2013/07/glimpseconsolelabels.png)
+If a tab has the **?** icon on the top right, you can click **?** to see documentation about that tab. If there's no icon, contact the creator of the tab to ask for documentation.
 
-## Minimizing
-
-Click the Minimize button to reduce the full Glimpse panel to a small square icon.
-
-## Closing
-
-Clicking the Close button turns off Glimpse for the current user. To re-enable Glimpse, follow the [first run](first-run) instructions.
-
-## Help
-
-Some tabs provide help documentation. If present on a selected tab, click the blue Help button to see the documentation.
-
-If a Help icon does not appear, contact the creator of the tab and request help documentation.
-
-## Pop Out
-
-Clicking the center red Pop Out button will open Glimpse in a new browser window, handy in multi-monitor environments.
-
-## Resize
-
-Resize the Glimpse panel to desired height by dragging the top edge of Glimpse up or down.
+Note: If you click the **Shut down** icon, you'll need to [re-enable Glimpse](Setting-up#enabling-glimpse) when you want to use it again.
 
 ## Status Bar
 
-Glimpse shows diagnostics information for one HTTP request at a time. The Status Bar, found at the top left of Glimpse, displays the URL of the request Glimpse is currently displaying, as well as the name of the client which made the request. (In this example, the client is `nikmd23`. By default, Glimpse shows the name and version of the browser that made the request.)
+Glimpse shows diagnostics information for one HTTP request at a time. 
 
-The Ajax and History tabs can be used to change the HTTP request that Glimpse is displaying information for, and the Status Bar will updated accordingly.
+The Status Bar, on the top left of the Glimpse panel, shows the URL of the request Glimpse is currently displaying, and the name of the client that made the request. By default, it also shows the name and version of the browser that made the request.
+
+Use the Ajax and History tabs, on the far right, to change the HTTP request that Glimpse is displaying information for.
 
 ![Glimpse Status Bar](http://dillieodigital.files.wordpress.com/2013/07/glimpsestatusbars.png)
