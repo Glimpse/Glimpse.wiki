@@ -10,33 +10,33 @@ Install Glimpse on each project you want to use it on, not once per server. The 
 ##Installing with NuGet
 NuGet is a .NET package manager for Visual Studio 2010, 2012 and 2013. You can download the NuGet Visual Studio extension on the [NuGet CodePlex site](http://nuget.codeplex.com/). For more information, see the [NuGet docs](http://docs.nuget.org/).
 
-Installing Glimpse with NuGet automatically updates `web.config` with the minimal configuration. See [Configuration](Configuration) if you want to change the configuration.
+Installing Glimpse with NuGet automatically updates `web.config` with the minimal configuration. See [Configuration](Configuration) for details of how you can change the configuration.
 
 ###Installing with the Manage NuGet Packages interface
 
-In Visual Studio, in the Solution Explorer, right-click on your web project and select Manage NuGet Packages. Select the Online tab and search _Glimpse_ in the search bar. 
+In Visual Studio, in the Solution Explorer, right-click on your web project and select Manage NuGet Packages. Select the Online tab and enter _Glimpse_ in the search bar. 
 
 ![NuGet Package Manager Interface](//raw.github.com/wiki/Glimpse/Glimpse/images/manageNuGetPackages.png)
 
-For an ASP.NET Webforms project, select the Glimpse ASP.NET package and click Install.
+For an ASP.NET Webforms project, select the **Glimpse ASP.NET** package and click **Install**.
 
-For an ASP.NET MVC project, select Glimpse Mvc3 or Mvc4 and click Install.
+For an ASP.NET MVC project, select **Glimpse Mvc3** or **Mvc4 **and click **Install**.
 
-Note: the Glimpse Core (`Glimpse`) package is not intended for direct use in a web project; it just contains extensibility interfaces.
+Note: the Glimpse Core (`Glimpse`) package is not meant for use in a web project; it contains extensibility interfaces.
 
 ###Installing with the Package Manager Console
 
-In Visual Studio, open the View menu and select Other Windows -> Package Manager Console. Make sure the Default project is set to your web project.
+In Visual Studio, open the **View **menu and select Other Windows -> Package Manager Console. Make sure your web project is the Default project.
 
 For an ASP.NET Webforms project, enter `Install-Package Glimpse.AspNet`.
 
 For an ASP.NET MVC project, enter `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc4`.
 
-Note: the Glimpse Core (`Glimpse`) package is not intended for direct use in a web project; it just contains extensibility interfaces.
+Note: the Glimpse Core (`Glimpse`) package is not meant for use in a web project; it contains extensibility interfaces.
 
 ##Installing manually
 
-To install Glimpse manually, build the binaries, then update `web.config`.
+To install Glimpse manually, build the binaries, then update your web application’s `web.config` file.
 
 ###Building Glimpse
 
@@ -48,4 +48,40 @@ To install Glimpse manually, build the binaries, then update `web.config`.
 Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package
 
 ###Configuring Glimpse
-Glimpse is configured with a custom section called `<glimpse>` in your web application’s `web.config` file. Installating via NuGet automatically updates `web.config` with the minimal configuration. If you installed Glimpse manually, you’ll need to update web.config with the minimal configuration yourself.
+If you installed Glimpse manually, you’ll need to update 'web.config' with the minimal configuration yourself. This involves adding a custom `<section>` and registering a HTTP module and HTTP handler.
+
+### Custom Section
+
+Add a custom `<section>` named `glimpse` to `web.config`:
+
+	<configuration>
+		<configSections>
+			<section name="glimpse" type="Glimpse.Core.Configuration.Section, Glimpse.Core" />
+		</configSections>
+	</configuration>
+
+### HTTP Module & HTTP Handler
+
+Register a custom HTTP module and HTTP handler with ASP.NET. The module and handler can be registered in the `<system.web>` section (for older versions of IIS), in `<system.webServer>`, or in both.
+
+For `<system.web>`:
+
+	<system.web>
+		<httpModules>
+			<add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet"/>
+		</httpModules>
+		<httpHandlers>
+			<add path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"/>
+		</httpHandlers>
+	</system.web>
+
+For `<system.webServer>`:
+
+	<system.webServer>
+		<modules>
+			<add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet" preCondition="integratedMode"/>
+		</modules>
+		<handlers>
+			<add name="Glimpse" path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"  preCondition="integratedMode" />
+		</handlers>
+	</system.webServer>
