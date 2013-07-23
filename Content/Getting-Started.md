@@ -1,11 +1,14 @@
-The following documentation helps you get Glimpse up and running as well as covers common configuration and customization options.
+The following documentation helps you get Glimpse up and running, and covers common configuration and customization options.
 
-1. [Setting up](Setting-up) contains instructions for installing, configuring and enabling Glimpse.
+To get Glimpse up and running:
 
-2. [Using Glimpse](Using-Glimpse) guides you around the Glimpse interface.
+1. Install Glimpse, either [using NuGet](Installing#installing-with-nuget) or [manually](Installing#installing-manually). If you installed manually, [make configuration changes](Installing#configuring-glimpse) to your web application’s `web.config` file.
+2. [Enable Glimpse](Enabling-glimpse)
 
-3. [Configuration](Configuration) documents all the various configuration options available to Glimpse in `web.config`, including tab management, security and logging.
+2. Start looking around the [Glimpse interface](Using-Glimpse).
 
-4. [Additional Help](Additional-Help) can be received in the GitHub Issues Tracker, on StackOverflow and the Developers List.
+3. Change the [Glimpse configuration](Configuration)in `web.config`, including tab management, security and logging.
 
-5. [More Information](More-Information) contains links to blog posts, articles, podcasts and videos about Glimpse.
+4. Find [additional help](Additional-Help) in the GitHub Issues Tracker, on StackOverflow and the Developers List.
+
+5. If you're keen, start [contributing](contributing) to Glimpse!
