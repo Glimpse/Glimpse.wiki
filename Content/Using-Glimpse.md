@@ -24,7 +24,7 @@ In the panel, pick a tab to investigate. See [Default tabs](default-tabs) for in
 
 You can resize the panel by dragging the top edge up or down.
 
-If a tab has the **?** icon on the top right of the Glimpse panel, you can click **?** to see documentation about that tab. If there's no icon, get in touch with the creator of the tab to ask for documentation.
+If a tab has the **?** icon on the top right of the Glimpse panel, you can click **?** to see documentation about that tab. If there's no icon, get in touch with the creator of the tab (via NuGet or GitHub) to ask for documentation.
 
 Note: If you click the **Shut down** icon, you'll need to [re-enable Glimpse](Setting-up#enabling-glimpse) when you want to use it again.
 
