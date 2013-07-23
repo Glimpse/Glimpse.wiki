@@ -1,5 +1,7 @@
 Install Glimpse on each project you want to use it on (rather than once per server). The quickest way to get Glimpse up and running is by [using one of the NuGet packages](Installing#installing-with-nuget), but you can also [install Glimpse manually](Installing#installing-manually).
 
+Once you've installed Glimpse, you need to [enable](enabling-Glimpse) it on both the server and the client.
+
 ##Prerequisites
 
 - ASP.NET applications using .NET 4.0 runtime or later, including ASP.NET Webforms and ASP.NET MVC
@@ -21,7 +23,9 @@ For an ASP.NET Webforms project, select the **Glimpse ASP.NET** package and clic
 
 For an ASP.NET MVC project, select **Glimpse Mvc3** or **Mvc4** and click **Install**.
 
-Note: the Glimpse Core (`Glimpse`) package is not meant for use in a web project; it contains extensibility interfaces.
+The Glimpse Core (`Glimpse`) package is not meant for use in a web project; it contains extensibility interfaces.
+
+Next: [Enable](enabling-Glimpse) Glimpse.
 
 ###Installing with the Package Manager Console
 
@@ -31,7 +35,7 @@ For an ASP.NET Webforms project, enter `Install-Package Glimpse.AspNet`.
 
 For an ASP.NET MVC project, enter `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc4`.
 
-Note: the Glimpse Core (`Glimpse`) package is not meant for use in a web project; it contains extensibility interfaces.
+Next: [Enable](enabling-Glimpse) Glimpse.
 
 ##Installing manually
 
@@ -89,3 +93,5 @@ For `<system.webServer>`:
 			<add name="Glimpse" path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"  preCondition="integratedMode" />
 		</handlers>
 	</system.webServer>
+
+Next: [Enable](enabling-Glimpse) Glimpse.
