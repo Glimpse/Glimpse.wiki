@@ -24,13 +24,13 @@ In the panel, pick a tab to investigate. See [Default tabs](default-tabs) for in
 
 You can resize the panel by dragging the top edge up or down.
 
-If a tab has the **?** icon on the top right, you can click **?** to see documentation about that tab. If there's no icon, contact the creator of the tab to ask for documentation.
+If a tab has the **?** icon on the top right of the Glimpse panel, you can click **?** to see documentation about that tab. If there's no icon, get in touch with the creator of the tab to ask for documentation.
 
 Note: If you click the **Shut down** icon, you'll need to [re-enable Glimpse](Setting-up#enabling-glimpse) when you want to use it again.
 
 ## Status Bar
 
-Glimpse shows diagnostics information for one HTTP request at a time. 
+Glimpse displays diagnostics information for one HTTP request at a time. 
 
 The Status Bar, on the top left of the Glimpse panel, shows the URL of the request Glimpse is currently displaying, and the name of the client that made the request. By default, it also shows the name and version of the browser that made the request.
 
