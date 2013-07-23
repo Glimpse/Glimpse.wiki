@@ -7,7 +7,7 @@ To get Glimpse up and running:
 
 2. Start looking around the [Glimpse interface](Using-Glimpse).
 
-3. Change the [Glimpse configuration](Configuration)in `web.config`, including tab management, security and logging.
+3. Change the [Glimpse configuration](Configuration) in your application's `web.config` file, including which tabs are displayed, security settings, and logging levels.
 
 4. Find [additional help](Additional-Help) in the GitHub Issues Tracker, on StackOverflow and the Developers List.
 
