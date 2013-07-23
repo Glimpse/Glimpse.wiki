@@ -1,8 +1,10 @@
 Glimpse is configured with a custom section called `<glimpse>` in your web application's `web.config` file. [Installing](Installing) using NuGet will automatically update `web.config` to the minimal configuration.
 
-- [Tab configuration](Configuration#Tab-configuration)
-- [Runtime policy configuration](Configuration#Runtime-policy-configuration)
-- [Logging](Configuration#logging)
+Configuration options:
+- [The minimal configuration](Configuration#minimal-configuration)
+- [Configuring tabs](Configuration#tab-configuration)
+- [Configuring runtime policy](Configuration#runtime-policy-configuration)
+- [Configuring logging](Configuration#logging)
 
 ##Minimal configuration
 
