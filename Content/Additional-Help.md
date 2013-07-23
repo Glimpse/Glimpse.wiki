@@ -1,4 +1,4 @@
-If you need additional help, investigate the following resources:
+If you need more help, investigate the following resources:
 
 - **[GitHub Issue Tracker](https://github.com/glimpse/glimpse/issues)** Found a problem? Report it on the GitHub Issue Tracker.
 - **[Troubleshooting](troubleshooting)** Having trouble? See if our troubleshooting page can help.
