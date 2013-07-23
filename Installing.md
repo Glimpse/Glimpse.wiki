@@ -50,6 +50,8 @@ To install Glimpse manually, build the binaries, then update `web.config`.
 
 Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package.
 
+Then, copy the Glimpse assemblies to your web application's libraries location, and add a project reference to them in Visual Studio.
+
 ###Configuring Glimpse
 
 If you installed Glimpse using NuGet, `web.config` should have been updated with the minimal configuration automatically, but you may want to check that this has happened correctly.
