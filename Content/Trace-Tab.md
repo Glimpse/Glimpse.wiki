@@ -4,7 +4,7 @@ The Trace tab shows any messages traced to `System.Diagnostics.Trace` or `System
 
 ## Tips and tricks
 
-### TraceSource Support
+### TraceSource support
 
 The Trace tab can trace messages from instances of `System.Diagnostics.TraceSource` as well.
 
