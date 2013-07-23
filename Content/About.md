@@ -31,8 +31,8 @@ As if this view into your application wasn't enough, there are even more mind-bl
 * Discrete tracing - Analyse traffic from production instances using a bookmarklet to gather data from your customers' browsing
 * [Customisable](Extending) - Glimpse is Open Source Software (OSS) so you can improve and adapt it however you want, but by simply creating a new assembly, referencing the `Glimpse.Core.dll` and implementing the `ITab` interface is practically all you need to start creating your own custom plugins and tabs.
 
-## Installing
+## More about Glimpse
 
-The easiest way to install Glimpse is to use Visual Studio's NuGet package manager. Simply open NuGet, search for "Glimpse", and pick the ASP.Net webforms or MVC Glimpse package (depending on your application), and click **Install**. Your application's `web.config` file will be updated automatically with Glimpse's minimal configuration.
+If you want to find out more about Glimpse, there are [articles, blog posts, podcasts and more](more-information)!
 
-When you're ready to start using Glimpse, browse to `http://<your-site>/Glimpse.axd` and click **Turn Glimpse On**. See [Getting started](Getting-Started) for more details.
+To get set up with Glimpse, see [Getting started](getting-started).
