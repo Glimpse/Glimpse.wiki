@@ -4,7 +4,7 @@ The Views tab displays all calls made to configured View Engine(s) and View(s).
 
 ![Views Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/viewsTab.png)
 
-## Tips & Tricks
+## Tips and tricks
 
 ### Unused View Engines
 
