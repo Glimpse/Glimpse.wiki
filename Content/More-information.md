@@ -1,5 +1,3 @@
-#More Information
-
 ## Blog Posts & Articles
 
 - [Glimpse and Why You Should Care] (http://bristowe.com/blog/2013/7/4/glimpse-and-why-you-should-care) - written by John Bristowe on July 4, 2013
