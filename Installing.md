@@ -21,9 +21,9 @@ In Visual Studio, in the Solution Explorer, right-click on your web project and 
 
 For an ASP.NET Webforms project, select the **Glimpse ASP.NET** package and click **Install**.
 
-For an ASP.NET MVC project, select **Glimpse Mvc3** or **Mvc4** and click **Install**.
+For an ASP.NET MVC project, select **Glimpse Mvc4**, **Glimpse Mvc3**, or **Glimpse Mvc3** (depending on your environment) and click **Install**.
 
-The Glimpse Core (`Glimpse`) package is not meant for use in a web project; it contains extensibility interfaces.
+The Glimpse Core (`Glimpse`) package contains the Glimpse framework infrastructure, and will be installed as part of the other Glimpse packages; you shouldn't install it on its own.
 
 Next: [Enable](enabling-Glimpse) Glimpse.
 
@@ -33,7 +33,7 @@ In Visual Studio, open the **View** menu and select **Other Windows** -> **Packa
 
 For an ASP.NET Webforms project, enter `Install-Package Glimpse.AspNet`.
 
-For an ASP.NET MVC project, enter `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc4`.
+For an ASP.NET MVC project, enter `Install-Package Glimpse.Mvc4`, `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc2` (depending on your environment).
 
 Next: [Enable](enabling-Glimpse) Glimpse.
 
