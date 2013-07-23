@@ -1,10 +1,8 @@
-# Configuration
-
 The Configuration tab displays `web.config` entries that are helpful during the course of debugging.
 
 ![Configuration Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/configurationTab.png)
 
-The Configuration tab shows the [XPath](http://en.wikipedia.org/wiki/XPath) query (**Key**) to a given element in `web.config` and the element's corresponding values in the **Value** column.
+The Configuration tab shows the [XPath](http://en.wikipedia.org/wiki/XPath) query ( **Key** ) to a given element in `web.config` and the element's corresponding values in the **Value** column.
 
 The Configuration tab is not currently extensible, but out of the box will display:
 
