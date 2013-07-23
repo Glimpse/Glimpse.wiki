@@ -14,7 +14,7 @@ Installing Glimpse with NuGet automatically updates `web.config` with the minima
 
 ###Installing with the Manage NuGet Packages interface
 
-In Visual Studio, in the Solution Explorer, right-click on your web project and select Manage NuGet Packages. Select the Online tab and enter _Glimpse_ in the search bar. 
+In Visual Studio, in the Solution Explorer, right-click on your web project and select **Manage NuGet Packages**. Select the Online tab and enter _Glimpse_ in the search bar. 
 
 ![NuGet Package Manager Interface](//raw.github.com/wiki/Glimpse/Glimpse/images/manageNuGetPackages.png)
 
