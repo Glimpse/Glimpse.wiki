@@ -6,7 +6,7 @@ If you installed using NuGet, the Glimpse `defaultRuntimePolicy` should have bee
 
 `<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>`
 
-To enable Glimpse, set the `defaultRuntimePolicy` to `On`. To disable Glimpse completely, set it to `Off`. See [Policy management](Configuration#policy-management) for other options for the runtime policy.
+To enable Glimpse, set the `defaultRuntimePolicy` to `On`. To disable Glimpse completely, set it to `Off`. See [Configuring runtime policy](Configuration#configuring-runtime-policy) for other options for the runtime policy.
 
 ###Enabling Glimpse on the client
 
