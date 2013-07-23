@@ -2,9 +2,9 @@ Glimpse is configured with a custom section called `<glimpse>` in your web appli
 
 Configuration options:
 - [The minimal configuration](Configuration#minimal-configuration)
-- [Configuring tabs](Configuration#tab-configuration)
-- [Configuring runtime policy](Configuration#runtime-policy-configuration)
-- [Configuring logging](Configuration#logging)
+- [Configuring tabs](Configuration#configuring-tabs)
+- [Configuring runtime policy](Configuration#configuring-runtime-policy)
+- [Configuring logging](Configuration#configuring-logging)
 
 ##Minimal configuration
 
@@ -54,7 +54,7 @@ You can change Glimpse's behavior by:
 - enabling, disabling and customizing security policies
 - changing the logging level
 
-###Tab configuration
+###Configuring tabs
 
 You can disable Glimpse tabs by instructing Glimpse to ignore their types:
 
@@ -95,7 +95,7 @@ ADO.NET:
 
 You can't disable the Ajax or History tabs, because they're integral to Glimpse.
 
-###Runtime policy configuration
+###Configuring runtime policy
 
 Policies control what Glimpse is allowed to do to any given request. Policies can be disabled and customized to simplify some scenarios.
 
@@ -161,7 +161,7 @@ In addition to the above policy configuration options, some policies allow for a
 		</runtimePolicies>
 	</glimpse>
 
-###Logging
+###Configuring logging
 
 An internal Glimpse diagnostics log can be enabled to help troubleshoot problems with Glimpse.
 
