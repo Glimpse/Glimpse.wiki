@@ -163,7 +163,7 @@ In addition to the above policy configuration options, some policies allow for a
 
 ###Configuring logging
 
-An internal Glimpse diagnostics log can be enabled to help troubleshoot problems with Glimpse.
+If you're having problems with Glimpse, you can enable the internal Glimpse diagnostics log:
 
 	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
 		<logging level="Trace" />
@@ -171,4 +171,4 @@ An internal Glimpse diagnostics log can be enabled to help troubleshoot problems
 
 The `level` attribute can be set to `Trace`, `Debug`, `Info`, `Warn`, `Error` or `Fatal`. The default value is `Off`.
 
-The `<logging>` element has an additional attribute called `logLocation` which can be used to set the location of the written log file. `logLocation` defaults to `Glimpse.log` in the web applications root directory.
+The `<logging>` element has an additional attribute called `logLocation` which sets the location of the log file. By default, `logLocation` is `Glimpse.log` in your web application's root directory.
