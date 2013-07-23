@@ -1,8 +1,8 @@
 The following documentation helps you get Glimpse up and running as well as covers common configuration and customization options.
 
-1. [Setting up](Setting-up) contains step by step instructions for installing, configuring and enabling Glimpse.
+1. [Setting up](Setting-up) contains instructions for installing, configuring and enabling Glimpse.
 
-2. [Using Glimpse](Using-Glimpse) demonstrates how to use the Glimpse interface.
+2. [Using Glimpse](Using-Glimpse) guides you around the Glimpse interface.
 
 3. [Configuration](Configuration) documents all the various configuration options available to Glimpse in `web.config`, including tab management, security and logging.
 
