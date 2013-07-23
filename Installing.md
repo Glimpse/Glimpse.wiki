@@ -61,7 +61,7 @@ Add a custom `<section>` named `glimpse` to the `<configSections>` in `web.confi
 
 ### HTTP module and HTTP handler
 
-Register a custom HTTP module and HTTP handler with ASP.NET. The module and handler can be registered in the `<system.web>` section (for older versions of IIS), in `<system.webServer>`, or in both.
+Register a custom HTTP module and HTTP handler with ASP.NET, in the `<system.web>` section (for older versions of IIS), in the `<system.webServer>` section, or in both.
 
 For `<system.web>`:
 
