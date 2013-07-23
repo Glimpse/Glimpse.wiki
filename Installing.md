@@ -1,3 +1,5 @@
+You can either install Glimpse [using NuGet](Installing#installing-with-nuget), or [manually](Installing#installing-manually).
+
 ##Installing with NuGet
 
 NuGet is a .NET package manager for Visual Studio 2010, 2012 and 2013. You can download the NuGet Visual Studio extension on the [NuGet CodePlex site](http://nuget.codeplex.com/). For more information, see the [NuGet docs](http://docs.nuget.org/).
