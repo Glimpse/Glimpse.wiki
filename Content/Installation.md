@@ -1,6 +1,9 @@
-To install Glimpse, just add a DLL reference and make a few changes to `web.config`.
+To get Glimpse up and running, you need to:
+- Install Glimpse, either [using NuGet](#installing-with-nuget) or [manually](#installing-manually)
+- [Make configuration changes](#configuring-glimpse) to your web application’s `web.config` file
+- [Enable Glimpse](#enabling-glimpse)
 
-Install Glimpse on each project you want to use it on, not once per server. The quickest way to get Glimpse up and running is by using one of the NuGet packages, but you can also install Glimpse manually.
+Install Glimpse on each project you want to use it on (rather than once per server). The quickest way to get Glimpse up and running is by using one of the NuGet packages, but you can also install Glimpse manually.
 
 ##Prerequisites
 
@@ -36,7 +39,7 @@ Note: the Glimpse Core (`Glimpse`) package is not meant for use in a web project
 
 ##Installing manually
 
-To install Glimpse manually, build the binaries, then update your web application’s `web.config` file.
+To install Glimpse manually, build the binaries, then update `web.config`.
 
 ###Building Glimpse
 
@@ -47,14 +50,17 @@ To install Glimpse manually, build the binaries, then update your web applicatio
 
 Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package.
 
-###Configuring Glimpse
+##Configuring Glimpse
+
+If you installed Glimpse using NuGet, `web.config` should have been updated with the minimal configuration automatically, but you may want to check that this has happened correctly.
+
 If you installed Glimpse manually, you’ll need to update `web.config` with the minimal configuration yourself. This involves adding a custom `<section>` and registering a HTTP module and HTTP handler.
 
 See [Configuration](Configuration) for details of how you can change the configuration from the minimal configuration.
 
 ### Custom section
 
-Add a custom `<section>` named `glimpse` to `web.config`:
+Add a custom `<section>` named `glimpse` to the `<configSections>` in `web.config`:
 
 	<configuration>
 		<configSections>
@@ -87,3 +93,21 @@ For `<system.webServer>`:
 			<add name="Glimpse" path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"  preCondition="integratedMode" />
 		</handlers>
 	</system.webServer>
+
+##Enabling Glimpse
+
+You need to enable Glimpse on both the server`, and on the client.
+
+###Enabling Glimpse on the server
+
+If you installed using NuGet, the Glimpse `defaultRuntimePolicy` should have been added to `web.config` automatically. Otherwise, add this to `web.config`:
+
+`<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>`
+
+To enable Glimpse, set the `defaultRuntimePolicy` to `On`. To disable Glimpse completely, set it to `Off`. See [Policy management](#Configuration#Policy-management) for other options for the runtime policy.
+
+###Enabling Glimpse on the client
+
+Browse to the `endpointBaseUri`, which defaults to `http://<your-site>/Glimpse.axd`, and click **Turn Glimpse On**. When you go to `http://<your-site>/`, Glimpse should be running in the lower right corner.
+
+You can also turn Glimpse off at the `endpointBaseUri` by clicking **Turn Glimpse Off**.
