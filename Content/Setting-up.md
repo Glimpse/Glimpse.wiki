@@ -11,6 +11,7 @@ Install Glimpse on each project you want to use it on (rather than once per serv
 - IIS 6+, IIS Express and Visual Studio's Web Development Server
 
 ##Installing with NuGet
+
 NuGet is a .NET package manager for Visual Studio 2010, 2012 and 2013. You can download the NuGet Visual Studio extension on the [NuGet CodePlex site](http://nuget.codeplex.com/). For more information, see the [NuGet docs](http://docs.nuget.org/).
 
 Installing Glimpse with NuGet automatically updates `web.config` with the minimal configuration. See [Configuration](Configuration) for details of how you can change the configuration.
