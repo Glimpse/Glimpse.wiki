@@ -11,5 +11,5 @@ The Configuration tab is not currently extensible, but out of the box will displ
 3. **Authentication**: Web application authentication settings.
 4. **RoleManager**: Configuration of the current `RoleProvider`.
 5. **CustomErrors**: Configuration of custom errors.
-6. **HttpModules**: A listing of all HTTP modules, including modules included in upstream configuration files.
-7. **HttpHandlers**: A listing of all HTTP handlers, including handlers included in upstream configuration files.
+6. **HttpModules**: All HTTP modules, including modules included in upstream configuration files.
+7. **HttpHandlers**: All HTTP handlers, including handlers included in upstream configuration files.
