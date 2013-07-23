@@ -12,7 +12,7 @@ Glimpse's minimal configuration adds a custom configuration section, and registe
 
 ###Custom section
 
-Glimpse needs a  custom `<section>` in the `<configSections>`, named `glimpse`, in `web.config`.
+Glimpse needs a custom `<section>` in the `<configSections>`, named `glimpse`, in `web.config`.
 
 	<configuration>
 		<configSections>
@@ -22,7 +22,7 @@ Glimpse needs a  custom `<section>` in the `<configSections>`, named `glimpse`, 
 
 ###HTTP module and HTTP handler
 
-Glimpse needs a custom HTTP module and HTTP handler be registered with ASP.NET. The module and handler canbe registered in the `<system.web>` section, (for older versions of IIS), in the `<system.webServer>` section, or both.
+Glimpse needs aa custom HTTP module and HTTP handler with ASP.NET, in the `<system.web>` section if you have IIS 6 or earlier, or in the `<system.webServer>` section for later versions of IIS.
 
 For `<system.web>`:
 
