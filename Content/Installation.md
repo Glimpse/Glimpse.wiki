@@ -96,7 +96,7 @@ For `<system.webServer>`:
 
 ##Enabling Glimpse
 
-You need to enable Glimpse on both the server`, and on the client.
+You need to enable Glimpse on both the server and the client.
 
 ###Enabling Glimpse on the server
 
