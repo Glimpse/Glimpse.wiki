@@ -1,5 +1,3 @@
-##Enabling Glimpse
-
 Once you've [installed](installing) Glimpse, you need to enable it on both the server and the client.
 
 ###Enabling Glimpse on the server
