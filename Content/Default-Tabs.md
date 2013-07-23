@@ -1,10 +1,24 @@
-# Tabs
+The diagnostics information displayed in the Glimpse panel is organised into tabs. Each tab contains data specific to various server side concerns, and comes as part of a NuGet package.
 
-The diagnostics information displayed in the Glimpse panel is separated across many tabs. Each tab contains data specific to various server side concerns, and comes as part of a NuGet package.
+##Universal
 
-## ASP.NET
+These tabs are part of the core `Glimpse` package, and so are always part of a Glimpse installation. They are not specific to any web development framework. These tabs fall into two categories:
 
-The `Glimpse.AspNet` package adds the following tabs to Glimpse, useful for diagnosing problems common to ASP.NET based frameworks.
+###Control
+
+These tabs allow you to change the HTTP request that Glimpse is currently displaying information for. Unlike all the other tabs, they don't display diagnostics information.
+
+ * [Ajax](Ajax-Tab)
+ * [History](History-Tab)
+
+###Diagnostics
+
+ * [Timeline](Timeline-Tab)
+ * [Trace](Trace-Tab)
+
+##ASP.NET
+
+The `Glimpse.AspNet` package adds these tabs to Glimpse, which can be used for diagnosing problems common to ASP.NET based frameworks:
 
  * [Configuration](Configuration-Tab)
  * [Environment](Environment-Tab)
@@ -13,39 +27,21 @@ The `Glimpse.AspNet` package adds the following tabs to Glimpse, useful for diag
  * [Server](Server-Tab)
  * [Session](Session-Tab)
  
-## ASP.NET MVC
+##ASP.NET MVC
 
-In addition to the ASP.NET tabs above, the `Glimpse.Mvc4`, `Glimpse.Mvc3` and `Glimpse.Mvc2` packages add tabs with functionality specific for Microsoft's ASP.NET MVC framework.
+In addition to the ASP.NET tabs above, the `Glimpse.Mvc4`, `Glimpse.Mvc3` and `Glimpse.Mvc2` packages add these tabs with functionality specific for Microsoft's ASP.NET MVC framework:
 
  * [Execution](Execution-Tab)
  * [Model Binding](Model-Binding-Tab)
  * [Metadata](MetaData-Tab)
  * [Views](Views-Tab)
 
-## ADO.NET
+##ADO.NET
 
-A SQL tab is available via the `Glimpse.ADO` package which provides insights into the various ADO.NET operations that your system is performing. Entity Framework specific packages are available as well for `Glimpse.EF6`, `Glimpse.EF5` and `Glimpse.EF43`.
+The `Glimpse.ADO` package adds the SQL tab, which provides insights into the ADO.NET operations that your system is performing. Entity Framework specific packages are available as well for `Glimpse.EF6`, `Glimpse.EF5` and `Glimpse.EF43`.
 
  * [SQL](SQL-Tab)
 
-## Universal
+##And More!
 
-Several Glimpse tabs are part of the core `Glimpse` package, and are thus universal. These tabs fall into two categories:
-
-### Diagnostics
-
-Universal diagnostics tabs are not specific to ASP.NET or any given web development framework.
-
- * [Timeline](Timeline-Tab)
- * [Trace](Trace-Tab)
-
-### Control
-
-There are two special universal tabs, which don't provide diagnostics information themselves, but rather provide a mechanism to change the HTTP request that Glimpse is displaying data for at any given time.
-
- * [Ajax](Ajax-Tab)
- * [History](History-Tab)
-
-## And More!
-
- Glimpse is an entirely extensible platform, with [many third party tabs available](Extensions-Gallery) to help with many .NET frameworks.
+Glimpse is an entirely extensible platform, with [many third party tabs available](Extensions-Gallery) to help with many .NET frameworks.
