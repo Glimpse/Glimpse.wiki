@@ -1,4 +1,4 @@
-The Configuration tab displays `web.config` entries that are helpful during the course of debugging.
+The Configuration tab displays `web.config` entries that could be helpful when debugging.
 
 ![Configuration Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/configurationTab.png)
 
