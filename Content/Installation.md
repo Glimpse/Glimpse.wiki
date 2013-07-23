@@ -50,6 +50,8 @@ Alternatively, you can get the Glimpse assemblies from the Glimpse NuGet Package
 ###Configuring Glimpse
 If you installed Glimpse manually, you’ll need to update `web.config` with the minimal configuration yourself. This involves adding a custom `<section>` and registering a HTTP module and HTTP handler.
 
+See [Configuration](Configuration) for details of how you can change the configuration from the minimal configuration.
+
 ### Custom section
 
 Add a custom `<section>` named `glimpse` to `web.config`:
