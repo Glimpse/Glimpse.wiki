@@ -6,11 +6,11 @@ If you installed using NuGet, the Glimpse `defaultRuntimePolicy` should have bee
 
 `<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>`
 
-To enable Glimpse, set the `defaultRuntimePolicy` to `On`. To disable Glimpse completely, set it to `Off`. See [Policy management](#Configuration#Policy-management) for other options for the runtime policy.
+To enable Glimpse, set the `defaultRuntimePolicy` to `On`. To disable Glimpse completely, set it to `Off`. See [Policy management](Configuration#policy-management) for other options for the runtime policy.
 
 ###Enabling Glimpse on the client
 
-Browse to the `endpointBaseUri`, which defaults to `http://<your-site>/Glimpse.axd`, and click **Turn Glimpse On**. When you go to `http://<your-site>/`, Glimpse should be running in the lower right corner.
+Browse to the `endpointBaseUri`, which defaults to `http://<your-site>/Glimpse.axd`, and click **Turn Glimpse On**. When you go to `http://<your-site>/`, the [Glimpse panel](Using-glimpse#navigating-the-glimpse-panel) should appear in the lower right corner.
 
 You can also turn Glimpse off at the `endpointBaseUri` by clicking **Turn Glimpse Off**.
 
@@ -28,3 +28,5 @@ In Chrome:
 In Internet Explorer 9:
 * Drag the button onto your bookmarks toolbar
 * Right-click the button and select **Add to favorites**. In the **Create in** drop down, select **Favorites Bar**.
+
+Next: [Explore the Glimpse interface](Using-Glimpse).
