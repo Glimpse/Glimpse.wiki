@@ -1,6 +1,6 @@
 To get Glimpse up and running, you need to:
 - Install Glimpse, either [using NuGet](Installing#installing-with-nuget) or [manually](Installing#installing-manually)
-- [Make configuration changes](Installing#configuring-glimpse) to your web application’s `web.config` file
+- If you installed manually, [make configuration changes](Installing#configuring-glimpse) to your web application’s `web.config` file
 - [Enable Glimpse](Enabling-glimpse)
 
 ##Prerequisites
