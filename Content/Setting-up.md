@@ -7,7 +7,7 @@ Install Glimpse on each project you want to use it on (rather than once per serv
 
 ##Prerequisites
 
-- ASP.NET applications using .NET 3.5 runtime or later, including ASP.NET Webforms and ASP.NET MVC
+- ASP.NET applications using .NET 4.0 runtime or later, including ASP.NET Webforms and ASP.NET MVC
 - IIS 6+, IIS Express and Visual Studio's Web Development Server
 
 ##Installing with NuGet
