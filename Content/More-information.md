@@ -1,4 +1,4 @@
-## Blog Posts & Articles
+## Blog posts and articles
 
 - [Glimpse and Why You Should Care] (http://bristowe.com/blog/2013/7/4/glimpse-and-why-you-should-care) - written by John Bristowe on July 4, 2013
 - [A Glimpse into the Gut of Your ASP.NET App] (https://s3-ap-southeast-1.amazonaws.com/dncmagazine/Edition7/DNCMagazine-AnnivIssue.pdf) - DNC Magazine, July/August, page 16-21  
