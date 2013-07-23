@@ -1,4 +1,4 @@
-This SQL tab displays any activity it can from the within ADO.NET. 
+The SQL tab displays any activity it can from ADO.NET. 
 
 ![Configuration Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/sqlTab.png)
 
