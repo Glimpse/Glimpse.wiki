@@ -1,5 +1,3 @@
-The following documentation helps you get Glimpse up and running, and covers common configuration and customization options.
-
 To get Glimpse up and running:
 
 1. [Install Glimpse](installing), either [using NuGet](Installing#installing-with-nuget) or [manually](Installing#installing-manually).
