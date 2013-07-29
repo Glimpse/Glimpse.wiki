@@ -16,6 +16,12 @@ If the Glimpse log file contains the warning:
 
 Than ensure that the page contains a closed body tag (`</body>`). In situations where HTML content is compressed, Glimpse will be unable to find the required closed body tag. In these cases, Glimpse requires additional configuration.
 
+One possible scenario where HTML content is compressed is by using [IIS URL Compression](http://www.iis.net/configreference/system.webserver/urlcompression).  One way this can be enabled is from the following Web.config setting:
+
+    <system.webServer>
+      <urlCompression doDynamicCompression="true" />
+    </system.webServer>
+
 For projects using ASP.NET MVC, add the `GlimpseClient` HtmlHelper to the end of the view or layout:
 
     @Html.GlimpseClient()
