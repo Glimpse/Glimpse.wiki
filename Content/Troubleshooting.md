@@ -19,8 +19,10 @@ Than ensure that the page contains a closed body tag (`</body>`). In situations 
 One possible scenario where HTML content is compressed is by using [IIS URL Compression](http://www.iis.net/configreference/system.webserver/urlcompression).  One way this can be enabled is from the following Web.config setting:
 
     <system.webServer>
-      <urlCompression doDynamicCompression="true" />
+      <urlCompression doDynamicCompression="true" dynamicCompressionBeforeCache="true" />
     </system.webServer>
+
+In this case, to get glimpse working you would set the value of the `dynamicCompressionBeforeCache` attribute to `false`.
 
 For projects using ASP.NET MVC, add the `GlimpseClient` HtmlHelper to the end of the view or layout:
 
