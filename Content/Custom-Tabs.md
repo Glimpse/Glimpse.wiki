@@ -81,4 +81,4 @@ The help button is only rendered when the tab also implements the `IDocumentatio
         }
     }
 
-Tab authors can feel free to host their tab's documentation on [getGlimpse.com](http://getGlimpse.com). Simply update the [documentation wiki](https://github.com/Glimpse/Glimpse/wiki/) and ask to for the content to be deployed.
+Tab authors can feel free to host their tab's documentation on [getGlimpse.com](http://getGlimpse.com). Simply update the [documentation wiki](https://github.com/Glimpse/Glimpse/wiki/) and ask for the content to be deployed.
