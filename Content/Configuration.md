@@ -22,7 +22,7 @@ Glimpse needs a custom `<section>` in the `<configSections>`, named `glimpse`, i
 
 ###HTTP module and HTTP handler
 
-Glimpse needs aa custom HTTP module and HTTP handler with ASP.NET, in the `<system.web>` section if you have IIS 6 or earlier, or in the `<system.webServer>` section for later versions of IIS.
+Glimpse needs a custom HTTP module and HTTP handler with ASP.NET, in the `<system.web>` section if you have IIS 6 or earlier, or in the `<system.webServer>` section for later versions of IIS.
 
 For `<system.web>`:
 
