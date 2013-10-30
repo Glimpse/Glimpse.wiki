@@ -1,5 +1,6 @@
 ## Blog posts and articles
 
+- [If you're not using Glimpse with ASP.NET for debugging and profiling, you're missing out] (http://www.hanselman.com/blog/IfYoureNotUsingGlimpseWithASPNETForDebuggingAndProfilingYoureMissingOut.aspx) - written by Scott Hanselman on July 20, 2013
 - [Glimpse and Why You Should Care] (http://bristowe.com/blog/2013/7/4/glimpse-and-why-you-should-care) - written by John Bristowe on July 4, 2013
 - [A Glimpse into the Gut of Your ASP.NET App] (https://s3-ap-southeast-1.amazonaws.com/dncmagazine/Edition7/DNCMagazine-AnnivIssue.pdf) - DNC Magazine, July/August, page 16-21  
 - [Getting Started With Glimpse In ASP.NET MVC](http://www.simpleprogrammer.com/2013/05/19/glimpse/) - written by John Sonmez on May 19, 2013
