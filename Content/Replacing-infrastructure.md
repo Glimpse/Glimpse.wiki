@@ -4,7 +4,7 @@ _Return to this after completing content focused on end users_
 
 Glimpse allows for various providers that the platform depends on to be replaced. To take advantage of this functionality, the system allows you to register a service locator that will be used by the platform. Once implemented, as an example, you could replace the default logger, with one of your own in order to unify logging across your system.
 
-## Implantation
+## Implementation
 To provider you own Service Locator you first need to implement the `Glimpse.Core.Framework.IServiceLocator` interface. This interface defines methods to implement a service locator. It is the means by which authors can provide alternative implementations to the default ones which the system will use by default. Primary extension injection mechanism.
 
 Once implemented and registered, the newly created class will be queried at various stages to see if it has an instance of a given type - this is done by calling the `GetInstance` or `GetAllInstance` method.
