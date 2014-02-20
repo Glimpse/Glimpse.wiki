@@ -7,7 +7,7 @@ Runtime policies are what dictate how Glimpse responds to any given HTTP request
 The `Glimpse` and `Glimpse.AspNet` packages ship with several runtime policies (source available on [GitHub](https://github.com/Glimpse/Glimpse/)) that define the common behavior of Glimpse:
 
 - `AjaxPolicy` disables Glimpse from making any changes to the HTTP response body for AJAX requests.
-- `LocalPolicy` forces Glimpse ignore requests from remote clients.
+- `LocalPolicy` forces Glimpse to ignore requests from remote clients.
 - `ContentTypePolicy`, `StatusCodePolicy` and `UriPolicy` each allow for a user turn Glimpse on and off based on a configurable white or black list of content types, status codes or URI regular expressions.
 
 Policies can be [configured](Configuration) in `web.config`.
