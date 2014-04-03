@@ -1,7 +1,3 @@
-_This page looks pretty good. Just a lite refresh and incorporate into the root contributing.md file_
-
----
-
 # How to Contribute
 This is a general guide about how to contribute to Glimpse. It is not a set of hard and fast rules. Any questions, concerns or suggestions should be raised on the [Glimpse Developers List](https://groups.google.com/forum/?fromgroups#!forum/getglimpse-dev).
 
