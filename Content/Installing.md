@@ -1,4 +1,3 @@
-#Installing
 Install Glimpse on each project you want to use it on (rather than once per server). The quickest way to get Glimpse up and running is by [using one of the NuGet packages](Installing#installing-with-nuget), but you can also [install Glimpse manually](Installing#installing-manually).
 
 Once you've installed Glimpse, you need to [enable](enabling-Glimpse) it on both the server and the client.
