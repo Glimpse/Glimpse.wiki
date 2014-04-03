@@ -1,12 +1,16 @@
-﻿# First Run
+Glimpse is designed to be secure by default. This means that unless you tell Glimpse otherwise, you can **only** access Glimpse from _localhost_.
+
+> **Note**, this means that you wont be able to access Glimpse remotely whilst policy is in place.
+
+Additionally, Glimpse will **only** listen to requests that you indicate you want targeted. You indicate this by setting a _specific_ cookie. This can easily be set in the `/glimpse.axd`
 
 ## Enable Glimpse on the Server
 
-Glimpse can be enabled and disabled on the server in the `web.config` file.
+Glimpse can be enabled and disabled on the server in the `web.config` file. Set the `defaultRuntimePolicy` to `On`, as shown below, to enable Glimpse:
 
-Set the `defaultRuntimePolicy` to `On`, as shown below, to enable Glimpse.
-
-`<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>`
+```
+<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd"/>
+```
 
 In addition, `defaultRuntimePolicy` can be set to `Off` to completely disable Glimpse.
 
