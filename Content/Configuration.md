@@ -87,7 +87,7 @@ The default Glimpse tabs are:
     - [Model Binding](Model-Binding-Tab) - `Glimpse.Mvc.Tab.ModelBinding`
     - [Views](Views-Tab) - `Glimpse.Mvc.Tab.Views`
 - ADO.NET:
-    - [SQL](sql-tab) - `Glimpse.ADO.Tab.SQL` ?
+    - [SQL](sql-tab) - `Glimpse.ADO.Tab.SQL`
 
 You can't disable the Ajax or History tabs, because they're integral to Glimpse.
 
