@@ -1,5 +1,6 @@
-* [Getting started](Getting-started)
+* [Getting started](http://getglimpse.com/Docs/)
 * [Tabs](Default-Tabs)
+* [Configuration](Configuration)
 * [Extensibility](Extensibility)
-* Contributing
+* [Contributing](Contributing)
 * [Troubleshooting](Troubleshooting)
