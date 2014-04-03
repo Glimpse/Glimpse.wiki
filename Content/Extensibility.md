@@ -1,5 +1,3 @@
-# Extensibility
-
 In addition to being open source, Glimpse is also highly extensible. Many community built extensions are already available in the [Glimpse Extensions Gallery](Extensions-Gallery), but further customizations are required, here are a few ways that Glimpse's behavior can be modified and extended.
 
 ## Server Side 
