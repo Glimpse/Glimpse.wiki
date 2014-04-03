@@ -1,13 +1,15 @@
+#Installing
 Install Glimpse on each project you want to use it on (rather than once per server). The quickest way to get Glimpse up and running is by [using one of the NuGet packages](Installing#installing-with-nuget), but you can also [install Glimpse manually](Installing#installing-manually).
 
 Once you've installed Glimpse, you need to [enable](enabling-Glimpse) it on both the server and the client.
 
 ##Prerequisites
 
-- ASP.NET applications using .NET 3.5 runtime or later, including ASP.NET Webforms and ASP.NET MVC
+- ASP.NET applications using .NET 3.5 runtime or later
+    - including ASP.NET Webforms and ASP.NET MVC
 - IIS 6+, IIS Express and Visual Studio's Web Development Server
 
-##Installing with NuGet
+##Installing via NuGet
 
 NuGet is a .NET package manager for Visual Studio 2010, 2012 and 2013. You can download the NuGet Visual Studio extension on the [NuGet CodePlex site](http://nuget.codeplex.com/). For more information, see the [NuGet docs](http://docs.nuget.org/).
 
@@ -19,24 +21,18 @@ In Visual Studio, in the Solution Explorer, right-click on your web project and 
 
 ![NuGet Package Manager Interface](//raw.github.com/wiki/Glimpse/Glimpse/images/manageNuGetPackages.png)
 
-For an ASP.NET Webforms project, select the **Glimpse ASP.NET** package and click **Install**.
-
-For an ASP.NET MVC project, select **Glimpse Mvc4**, **Glimpse Mvc3**, or **Glimpse Mvc3** (depending on your environment) and click **Install**.
+ - For an ASP.NET Webforms project, select the **Glimpse.WebForms** package and click **Install**.
+ - For an ASP.NET MVC project, select **Glimpse.Mvc4**, **Glimpse.Mvc3**, or **Glimpse.Mvc3** and click **Install**.
 
 The Glimpse Core (`Glimpse`) package contains the Glimpse framework infrastructure, and will be installed as part of the other Glimpse packages; you shouldn't install it on its own.
-
-Next: [Enable](enabling-Glimpse) Glimpse.
-
+ 
 ###Installing with the Package Manager Console
 
 In Visual Studio, open the **View** menu and select **Other Windows** -> **Package Manager Console**. Make sure your web project is the Default project.
 
-For an ASP.NET Webforms project, enter `Install-Package Glimpse.AspNet`.
-
-For an ASP.NET MVC project, enter `Install-Package Glimpse.Mvc4`, `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc2` (depending on your environment).
-
-Next: [Enable](enabling-Glimpse) Glimpse.
-
+ - For an ASP.NET Webforms project, enter `Install-Package Glimpse.AspNet`. 
+ - For an ASP.NET MVC project, enter `Install-Package Glimpse.Mvc4`, `Install-Package Glimpse.Mvc3` or `Install-Package Glimpse.Mvc2`.
+ 
 ##Installing manually
 
 To install Glimpse manually, build the binaries, then update `web.config`.
@@ -95,5 +91,3 @@ For `<system.webServer>`:
 			<add name="Glimpse" path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"  preCondition="integratedMode" />
 		</handlers>
 	</system.webServer>
-
-Next: [Enable](enabling-Glimpse) Glimpse.
