@@ -71,30 +71,23 @@ You can disable Glimpse tabs by instructing Glimpse to ignore their types:
 
 The default Glimpse tabs are:
 
-Diagnostics:
-
-- **[Timeline](Timeline-Tab)**: `Glimpse.Core.Tab.Timeline`
-- **[Trace](Trace-Tab)**: `Glimpse.Core.Tab.Trace`
-
-ASP.NET:
-
-- **[Configuration](Configuration-Tab)**: `Glimpse.AspNet.Tab.Configuration`
-- **[Environment](Environment-Tab)**: `Glimpse.AspNet.Tab.Environment`
-- **[Request](Request-Tab)**: `Glimpse.AspNet.Tab.Request`
-- **[Routes](Routes-Tab)**: `Glimpse.AspNet.Tab.Routes`
-- **[Server](Server-Tab)**: `Glimpse.AspNet.Tab.Server`
-- **[Session](Session-Tab)**: `Glimpse.AspNet.Tab.Session`
-
-ASP.NET MVC:
-
-- **[Execution](Execution-Tab)**: `Glimpse.Mvc.Tab.Execution`
-- **[Metadata](MetaData-Tab)**: `Glimpse.Mvc.Tab.Metadata`
-- **[Model Binding](Model-Binding-Tab)**: `Glimpse.Mvc.Tab.ModelBinding`
-- **[Views](Views-Tab)**: `Glimpse.Mvc.Tab.Views`
-
-ADO.NET:
-
-- **[SQL](sql-tab)**: `Glimpse.ADO.Tab.SQL` ?
+- Diagnostics:
+    - [Timeline](Timeline-Tab) - `Glimpse.Core.Tab.Timeline`
+    - [Trace](Trace-Tab) - `Glimpse.Core.Tab.Trace`
+- ASP.NET:
+    - [Configuration](Configuration-Tab) - `Glimpse.AspNet.Tab.Configuration`
+    - [Environment](Environment-Tab) - `Glimpse.AspNet.Tab.Environment`
+    - [Request](Request-Tab) - `Glimpse.AspNet.Tab.Request`
+    - [Routes](Routes-Tab) - `Glimpse.AspNet.Tab.Routes`
+    - [Server](Server-Tab) - `Glimpse.AspNet.Tab.Server`
+    - [Session](Session-Tab) - `Glimpse.AspNet.Tab.Session`
+- ASP.NET MVC:
+    - [Execution](Execution-Tab) - `Glimpse.Mvc.Tab.Execution`
+    - [Metadata](MetaData-Tab) - `Glimpse.Mvc.Tab.Metadata`
+    - [Model Binding](Model-Binding-Tab) - `Glimpse.Mvc.Tab.ModelBinding`
+    - [Views](Views-Tab) - `Glimpse.Mvc.Tab.Views`
+- ADO.NET:
+    - [SQL](sql-tab) - `Glimpse.ADO.Tab.SQL` ?
 
 You can't disable the Ajax or History tabs, because they're integral to Glimpse.
 
