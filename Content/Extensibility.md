@@ -11,6 +11,9 @@ Full server side [API documentation](https://github.com/Glimpse/Glimpse/raw/mast
 ### ADO Integration
 If you're having trouble seeing your data in the SQL tab, you may need to set up [ADO Integration](ADO-Integration) manually.
 
+## Client Side 
+The Glimpse client has a extensibility model which can be used to customise the look and feel of your tabs, make client side observations about the browser or inspect how various client side frameworks are operating. Currently, the APIs are very well documented and if you interested in learning more please [reach out to us](/Community).
+
 ## Porting to Other Platforms
 Efforts of varying maturity have begun to port the Glimpse server to [PHP](https://github.com/Glimpse/Glimpse.PHP), [Rack (Ruby)](https://github.com/Glimpse/Glimpse.Rack), [WSGI (Python)](https://github.com/Glimpse/Glimpse.WSGI) and [Connect (Node.js)](https://github.com/mwilliamson/node-glimpse-connect).
 
