@@ -1,3 +1,5 @@
+When installing Glimpse via Nuget, all of this configuration is taken care of for you. So you only need to worry about the details, when you want to change something or take manual control.
+
 Glimpse is configured with a custom section called `<glimpse>` in your web application's `web.config` file. [Installing](Installing) using NuGet will automatically update `web.config` to the minimal configuration.
 
 Configuration options:
