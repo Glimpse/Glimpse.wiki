@@ -114,7 +114,7 @@ Out of the box, Glimpse tries to layout your data based on the "shape" of the da
             private static readonly object Layout = new object[] {
                     new object[]
                     {
-                        new {Data = "key", Width = "200px", Key = true},
+                        new { Data = "key", Width = "200px", Key = true },
                         new { Data = "value" },
                         new { Data = "{{assembly}}::{{type}}", Class = "mono" }
                     } 
@@ -129,9 +129,12 @@ Out of the box, Glimpse tries to layout your data based on the "shape" of the da
             {
                 return new List<object>
                 {
-                    new {Key = "test", Value = "Value", Assembly = typeof(int).Assembly.FullName, Type = typeof(int)},
-                    new {Key = "test", Value = "Value", Assembly = typeof(string).Assembly.FullName, Type = typeof(string)},
-                    new {Key = "test", Value = "Value", Assembly = typeof(double).Assembly.FullName, Type = typeof(double)}
+                    new {Key = "test", Value = "Value", Assembly = typeof(int).Assembly.FullName, 
+							Type = typeof(int)},
+                    new {Key = "test", Value = "Value", Assembly = typeof(string).Assembly.FullName, 
+							Type = typeof(string)},
+                    new {Key = "test", Value = "Value", Assembly = typeof(double).Assembly.FullName, 
+							Type = typeof(double)}
                 };
             }
 

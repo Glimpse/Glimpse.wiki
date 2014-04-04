@@ -1,33 +1,30 @@
-_This page is not targeted at end users_
+The Data Endpoint API represents the contract that the Glimpse Client expects the server to provide for data access. This contract is important as the Glimpse Client is designed to work with multiple server implementations. 
 
----
-
-
-The Data Endpoint API represents the contract that the Glimpse Client expects the server to provide for data access. This contract is important as the Glimpse Client is designed to work with multiple server implementations. This definition allows anyone implementing a Glimpse Service to know what data the client expects when given Http request is received by the "Data Resource Endpoint".
+This allows anyone implementing a Glimpse Service to know what data the client expects when given Http request is received by the "Data Resource Endpoint".
 
 ## Data Resource Models
 
-The following models are what the client expects to receive when making requests against the Data Resource Endpoint. This is designed to be a formal definition and from this point on, data type described by [] will be defined throughout this section. Other "simple" data type will assume that the reader is able to derive the values via the names and examples. 
+The following models are what the client expects to receive when making requests against the Data Resource Endpoint. 
+
+This is designed to be a formal definition and from this point on, data type described by `[]` will be defined throughout this section. Other "simple" data type will assume that the reader is able to derive the values via the names and examples. 
 
 ### Glimpse Request
 
 Definition:
 
-``` 
-{  
-    ("method" : ("GET" | "POST" | "DELETE" | "PUT")),
-    ("duration" : numeric), 
-    ("browser" : (friendlyBrowserName | userAgent)),
-    ("clientName" : alphanumeric),
-    ("requestTime" : timestampAsString), 
-    ("requestId" : alphanumeric),
-    ("parentId" : alphanumeric)?,
-    ("isAjax" : bool),
-    ("url" : absolutePath),
-    ("metadata" : [Glimpse Metadata])?,
-    ("data" : [Glimpse Plugins])
-}
-```
+	{  
+		("method" : ("GET" | "POST" | "DELETE" | "PUT")),
+		("duration" : numeric), 
+		("browser" : (friendlyBrowserName | userAgent)),
+		("clientName" : alphanumeric),
+		("requestTime" : timestampAsString), 
+		("requestId" : alphanumeric),
+		("parentId" : alphanumeric)?,
+		("isAjax" : bool),
+		("url" : absolutePath),
+		("metadata" : [Glimpse Metadata])?,
+		("data" : [Glimpse Plugins])
+	}
 
 Remarks:
 
@@ -45,63 +42,60 @@ Remarks:
  * `data` - An key/value structure, representing the Glimpse Plugin's that where processed in this request
 
 Sample:
-```
-{ 
-    method : "GET",
-    duration : 123,
-    browser : "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.1 (KHTML, like Gecko) Chrome/22.0.1201.0 Safari/537.1",
-    clientName : "iPhone",
-    requestTime : "2011/11/09 12:00:00",
-    requestId : "33fe61d1-cc8c-42b3-8ff4-1b8185c1ee98",
-    isAjax : false,
-    url : "/Glimpse/Glimpse/wiki/Data-Endpoints/",
-    metadata : { /* [Glimpse Metadata] */ } ,
-    data: { /* [Glimpse Plugins] */ } 
-}
-```
+
+	{ 
+		method : "GET",
+		duration : 123,
+		browser : "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.1 (KHTML, like Gecko) Chrome/22.0.1201.0 Safari/537.1",
+		clientName : "iPhone",
+		requestTime : "2011/11/09 12:00:00",
+		requestId : "33fe61d1-cc8c-42b3-8ff4-1b8185c1ee98",
+		isAjax : false,
+		url : "/Glimpse/Glimpse/wiki/Data-Endpoints/",
+		metadata : { /* [Glimpse Metadata] */ } ,
+		data: { /* [Glimpse Plugins] */ } 
+	}
 
 ### Glimpse Metadata
 
 Definition:
+ 
+	{  
+		("version" : [Glimpse Metadata Versions]),
+		("paths" : [Glimpse Metadata Resources]),
+		("environmentUrls" : [Glimpse Metadata Environments])?,
+		("correlation" : [Glimpse Metadata Correlation])?,
+		("plugins" : [Glimpse Metadata Plugins])?
+	}
 
-```
-{  
-    ("version" : [Glimpse Metadata Versions]),
-    ("paths" : [Glimpse Metadata Resources]),
-    ("environmentUrls" : [Glimpse Metadata Environments])?,
-    ("correlation" : [Glimpse Metadata Correlation])?,
-    ("plugins" : [Glimpse Metadata Plugins])?
-}
+	/* [Glimpse Metadata Versions] */
+	[
+		({ 
+			("name" : alphanumeric),
+			("current" : versionNumber),
+			("channel" : alphanumeric)
+		})+
+	]
 
-/* [Glimpse Metadata Versions] */
-[
-    ({ 
-        ("name" : alphanumeric),
-        ("current" : versionNumber),
-        ("channel" : alphanumeric)
-    })+
-]
+	/* [Glimpse Metadata Resources] */
+	{  
+		(resourceName : absolutePath)+ 
+	}
 
-/* [Glimpse Metadata Resources] */
-{  
-    (resourceName : absolutePath)+ 
-}
+	/* [Glimpse Metadata Environments] */
+	{  
+		(environmentName : baseUrlPath)+ 
+	}
 
-/* [Glimpse Metadata Environments] */
-{  
-    (environmentName : baseUrlPath)+ 
-}
-
-/* [Glimpse Metadata Correlation] */
-{  
-    ("title" : alphanumeric),
-    ("legs" : [ (
-            ("method" : ("GET" | "POST" | "DELETE" | "PUT")),
-            ("url" : absolutePath),
-            ("requestId" : alphanumeric)
-         )+ ])
-}
-```
+	/* [Glimpse Metadata Correlation] */
+	{  
+		("title" : alphanumeric),
+		("legs" : [ (
+				("method" : ("GET" | "POST" | "DELETE" | "PUT")),
+				("url" : absolutePath),
+				("requestId" : alphanumeric)
+			 )+ ])
+	} 
 
 Remarks:
 
@@ -121,37 +115,34 @@ Remarks:
  * `plugins` - An key/value structure, the Glimpse Metadata Plugin that is to be applied to individual plugins 
 
 Sample:
-```
-{ 
-    version : '1.1.3.2',
-    paths : {
-        "data" : "/Glimpse/Data",
-        "paging" : "/Glimpse/Pager", 
-        "config" : "/Glimpse/Config",
-        "logo" : "/Glimpse/Logo",
-        "sprite" : "/Glimpse/Sprite",
-        "popup" : "/Glimpse/Popup"
-    },
-    environmentUrls : {
-        "Dev" : "http://localhost/",
-        "QA" : "http://qa.getglimpse.com/",
-        "Prod" : "http://getglimpse.com/"
-    },
-    plugins : { /* [Glimpse Metadata Plugins] */ }
-}
-```
+ 
+	{ 
+		version : '1.1.3.2',
+		paths : {
+			"data" : "/Glimpse/Data",
+			"paging" : "/Glimpse/Pager", 
+			"config" : "/Glimpse/Config",
+			"logo" : "/Glimpse/Logo",
+			"sprite" : "/Glimpse/Sprite",
+			"popup" : "/Glimpse/Popup"
+		},
+		environmentUrls : {
+			"Dev" : "http://localhost/",
+			"QA" : "http://qa.getglimpse.com/",
+			"Prod" : "http://getglimpse.com/"
+		},
+		plugins : { /* [Glimpse Metadata Plugins] */ }
+	} 
 
 ### Glimpse Plugin
 
 Definition:
-
-```
-{ 
-    ("name" : alphanumeric),
-    ("data" : ("" | null | alphanumeric | [Glimpse Simple Layout]))?, 
-    ("isLazy" : bool)?
-}
-```
+ 
+	{ 
+		("name" : alphanumeric),
+		("data" : ("" | null | alphanumeric | [Glimpse Simple Layout]))?, 
+		("isLazy" : bool)?
+	} 
 
 Remarks:
 
@@ -164,32 +155,29 @@ Remarks:
     * If this is the case "data" should be set to "".
 
 Sample:
-```
-{ 
-    name : "Routes",
-    data : { /* [Glimpse Simple Layout] */ }
-}
-```
+
+	{ 
+		name : "Routes",
+		data : { /* [Glimpse Simple Layout] */ }
+	} 
 
 ### Glimpse Metadata Plugin
 
 Definition: 
+ 
+	{  
+		("pagingInfo" : [Glimpse Metadata Paging])?,
+		("documentationUri" : url)?,
+		("structured" : [Glimpse Structured Metadata])?
+	}
 
-```
-{  
-    ("pagingInfo" : [Glimpse Metadata Paging])?,
-    ("documentationUri" : url)?,
-    ("structured" : [Glimpse Structured Metadata])?
-}
-
-/* [Glimpse Metadata Paging] */
-{  
-    ("pagerType" : ("continuous" | "traditional" | "scrolling"), 
-    ("pageSize" : numeric), 
-    ("pageIndex" : numeric), 
-    ("totalNumberOfRecords" : numeric) 
-}
-```
+	/* [Glimpse Metadata Paging] */
+	{  
+		("pagerType" : ("continuous" | "traditional" | "scrolling"), 
+		("pageSize" : numeric), 
+		("pageIndex" : numeric), 
+		("totalNumberOfRecords" : numeric) 
+	}
 
 Remarks:
 
@@ -205,28 +193,26 @@ Remarks:
  * `structured` - The Glimpse Structured Metadata that describes how the plugins data should be formatted
 
 Sample:
-```
-{
-    pagingInfo : { 
-        pagerType : 'continuous', 
-        pageSize : 5, 
-        pageIndex : 0, 
-        totalNumberOfRecords : 31 
-    },
-    documentationUri : "http://getGlimpse.com/Help/Plugin/Timeline",
-    structured : { /* [Glimpse Structured Metadata] */ }
-}
-```
+ 
+	{
+		pagingInfo : { 
+			pagerType : 'continuous', 
+			pageSize : 5, 
+			pageIndex : 0, 
+			totalNumberOfRecords : 31 
+		},
+		documentationUri : "http://getGlimpse.com/Help/Plugin/Timeline",
+		structured : { /* [Glimpse Structured Metadata] */ }
+	} 
 
 ### Glimpse Simple Layout
 
-See [[Glimpse Simple Layout|Simple Layout]] documentation for the formal specification.
+_Yet to be defined._
 
 
 ### Glimpse Structured Layout
 
-See [Glimpse Structured Layout](Structured-Layout) documentation for the formal specification.
-
+_Yet to be defined._
 
 
 ## Data Resource Endpoint
@@ -240,11 +226,10 @@ The following describes what URL can be used to access the corresponding resourc
 Single `[Glimpse Request]` that matches the given `requestId`.
 
 **/glimpse.axd?requestId=alphanumeric**
-```
-{
-    [Glimpse Request]
-}
-```
+
+	{
+		[Glimpse Request]
+	} 
 
 The data returned represents a requests full response. Meaning it not only includes the "header", but it contains the request specific metadata and request data payload. 
 
@@ -253,11 +238,10 @@ The data returned represents a requests full response. Meaning it not only inclu
 The `[Glimpse Plugin]` data for an individual plugin. Primarily used when lazy loading plugins. 
 
 **/glimpse.axd?requestId=alphanumeric&pluginKey=alphanumeric**
-```
-{
-    [Glimpse Plugin]
-}
-```
+
+	{
+		[Glimpse Plugin]
+	}  
 
 The data returned represents the payload for an individual plugin. Meaning it includes the payload which is normally embedded within one of the elements of the `[Glimpse Request]` responses `data` property.
 
@@ -266,11 +250,10 @@ The data returned represents the payload for an individual plugin. Meaning it in
 List of `[Glimpse Request Heads]` that represent the child ajax requests associated with a given origin `requestId`.
 
 **/glimpse.axd?parentRequestId=alphanumeric&ajaxResults=bool**
-```
-[
-    [Glimpse Request Heads]
-]
-```
+
+	[
+		[Glimpse Request Heads]
+	]
 
 The data returned represents the requests *header* response. Meaning it *only* includes the header.
 
@@ -281,13 +264,12 @@ The data returned represents the requests *header* response. Meaning it *only* i
 List of `[Glimpse Request Heads]` that represent all the requests that the glimpse storage provider knows about.
 
 **/glimpse.axd**
-```
-{
-    (sessionName : [
-        [Glimpse Request Heads]
-    ])+
-]
-```
+
+	{
+		(sessionName : [
+			[Glimpse Request Heads]
+		])+
+	}
 
 The data returned represents a requests *header* response. Meaning it *only* includes the header. It is grouped by the *client* that the request originated from. 
 

@@ -1,6 +1,4 @@
-# Server Port
-
-During [@mwilliamson](https://github.com/mwilliamson)'s efforts to port Glimpse to [Node.js](https://github.com/mwilliamson/node-glimpse-connect), he created contributed this document covering the basics required to port the code base
+When trying to create a server port, these are some basic concets that you can use to get up to speed.
 
 ## Injecting the Client
 
