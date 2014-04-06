@@ -190,4 +190,6 @@ Implementing  the `IKey` on your interface lets you control the key that is gene
 
 Here are some more examples of whats possible with creating different plugins, 
 
- - TODO
+ - [Creating a simple Tab - Your code, your plugins, part 1](http://blog.getglimpse.com/2013/07/15/creating-a-simple-tab-your-code-your-plugins-part-1/)
+ - [Creating a typical Tab - Your code, your plugins, part 2](http://blog.getglimpse.com/2013/07/17/creating-a-typical-tab-your-code-your-plugins-part-2/)
+ - [Extending your Tab - Your code, your plugins, part 3](http://blog.getglimpse.com/2013/07/18/extending-your-tab-your-code-your-plugins-part-3/)
