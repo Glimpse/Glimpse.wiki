@@ -1,15 +1,10 @@
-# ADO Integration
-
 To retrieve data for the SQL tab, Glimpse attaches itself by providing its own [`GlimpseDbProviderFactory`](https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Ado/AlternateType/GlimpseDbProviderFactory.cs) which wraps the standard ones.  This lets it collect information about how you're using your data connections.
 
-If you're not using an ADO connection that uses the [`DbProviderFactories`](http://msdn.microsoft.com/en-us/library/system.data.common.dbproviderfactories.aspx) class, Glimpse won't collect any data for the SQL tab (out of the box).
-
-You can fix this by manually providing a Glimpse-wrapped `IDbConnection`.
+If you're not using an ADO connection that uses the [`DbProviderFactories`](http://msdn.microsoft.com/en-us/library/system.data.common.dbproviderfactories.aspx) class, Glimpse won't collect any data for the SQL tab (out of the box). You can fix this by manually providing a Glimpse-wrapped `IDbConnection`.
 
 ## Setting up Glimpse with your ADO connection
 
 First, find the location where your connection or data context is created.  If you're using Linq to SQL, you'll find it in the `.designer.cs` file for your dbml.
-
 
     [global::System.Data.Linq.Mapping.DatabaseAttribute(Name="MyApp")]
     public partial class MyAppDataContext : System.Data.Linq.DataContext
