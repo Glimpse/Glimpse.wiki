@@ -1,4 +1,3 @@
-# How to Contribute
 This is a general guide about how to contribute to Glimpse. It is not a set of hard and fast rules. Any questions, concerns or suggestions should be raised on the [Glimpse Developers List](https://groups.google.com/forum/?fromgroups#!forum/getglimpse-dev).
 
 ## Submit Bugs
@@ -41,7 +40,7 @@ Glimpse follows a loose set of coding conventions. Chiefly among them:
 * Try not to add any additional StyleCop warnings to the compilation process
 * Ensure your [Git autocrlf setting] (https://help.github.com/articles/dealing-with-line-endings) is true to avoid "whole file" diffs.
 
-# Additional Resources
+## Additional Resources
 
 * [General GitHub documentation](http://help.github.com/)
 * [GitHub pull request documentation](http://help.github.com/send-pull-requests/)
