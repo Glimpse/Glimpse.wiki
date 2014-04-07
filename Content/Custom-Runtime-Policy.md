@@ -43,3 +43,9 @@ The `Glimpse.AspNet` NuGet package adds a stub `IRuntimePolicy` implementation t
 The stub shows an example of a policy that only allows Glimpse to run for users in the "Administrator" role. Role based security, as well as IP address and user agents, are common criteria for custom policy.
 
 > Glimpse allows for several runtime policies to be configured at any given time, but will only operate under the lowest policy returned by the collection.
+
+##More Exmpales
+
+Here are some more examples of whats possible with creating different policies, 
+
+ - [Protect Glimpse.axd with your custom runtime policy](http://blog.getglimpse.com/2013/12/09/protect-glimpse-axd-with-your-custom-runtime-policy/)
