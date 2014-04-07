@@ -1,14 +1,8 @@
-# Troubleshooting #
-
 Having a problem with Glimpse? Here are a few common troubleshooting tips.
 
-The first step is to enable Glimpse's internal logging mechanism, as described in the Logging section of [Configuration](Configuration).
+The first step is to enable Glimpse's internal logging mechanism, as described in the Logging section of [Configuration](Configuration). You can also debug Glimpse code by loading symbol files as described in [Debugging with SymbolSource](Debugging-with-SymbolSource)
 
-You can also debug Glimpse code by loading symbol files as described in [Debugging with SymbolSource](Debugging-with-SymbolSource)
-
----
-
-## Problem: Glimpse icon does not appear ##
+## Problem: Glimpse icon does not appear
 
 If the Glimpse log file contains the warning: 
 
@@ -38,10 +32,8 @@ then add the `Client` control to the end of `.aspx` or `.master` file:
         <glimpse:Client runat="server"/>
       </body>
     </html>
-
----
-
-## Problem: Glimpse does not work on remote servers ##
+ 
+## Problem: Glimpse does not work on remote servers
 
 To run Glimpse on a remote server (like a server in Windows Azure), disable the `LocalPolicy`:
 
@@ -52,3 +44,13 @@ To run Glimpse on a remote server (like a server in Windows Azure), disable the 
 			</ignoredTypes>
 		</runtimePolicies>
 	</glimpse>
+
+## Problem: Getting Glimpse to work with manual created SQL Connections/Commands 
+
+To retrieve data for the SQL tab, Glimpse attaches itself by providing its own [`GlimpseDbProviderFactory`](https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Ado/AlternateType/GlimpseDbProviderFactory.cs) which wraps the standard ones.  This lets it collect information about how you're using your data connections.
+
+If you're not using an ADO connection that uses the [`DbProviderFactories`](http://msdn.microsoft.com/en-us/library/system.data.common.dbproviderfactories.aspx) as part of its infrastructure, Glimpse won't collect any data for the SQL tab (out of the box). You can fix this by manually providing a Glimpse-wrapped `IDbConnection`.
+
+To find out more about setting this up, read the following:
+
+ - [Manual ADO Integration](Manual-ADO-Integration)
