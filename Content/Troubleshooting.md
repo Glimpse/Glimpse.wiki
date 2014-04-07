@@ -1,6 +1,8 @@
-Having a problem with Glimpse? Here are a few common troubleshooting tips.
+Having a problem with Glimpse? Here are a few common troubleshooting tips. If looking through these tips or the rest of the documentation doesn't fix your issue, and you think Glimpse could be causing the issue:
 
-The first step is to enable Glimpse's internal logging mechanism, as described in the Logging section of [Configuration](Configuration). You can also debug Glimpse code by loading symbol files as described in [Debugging with SymbolSource](Debugging-with-SymbolSource)
+### Debugging Glimpse
+
+If you haven't been able to fix your problem, The first step is to enable Glimpse's internal logging mechanism, as described in the Logging section of [Configuration](Configuration). You can also debug Glimpse code by loading symbol files as described in [Debugging with SymbolSource](Debugging-with-SymbolSource)
 
 ## Problem: Glimpse icon does not appear
 
@@ -54,3 +56,9 @@ If you're not using an ADO connection that uses the [`DbProviderFactories`](http
 To find out more about setting this up, read the following:
 
  - [Manual ADO Integration](Manual-ADO-Integration)
+
+## Question: How can I see the `Post` data in the case of the PRG scenario?
+
+By default, Glimpse shows you the data associated with the last request (whether that be a `Post` or `Get`), you may not see binding information in **Post/Redirect/Get** scenarios - As the binding Information is associated with the original `Post` but then the following `Get` is what Glimpse will show.
+
+In the near future (hopefully release v2 timeframe) we will make this experience better. In the mean time you can use the [History tab](History-Tab) to pull out the original `Post` request from the session.
