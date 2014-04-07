@@ -2,19 +2,24 @@ The SQL tab displays any activity it can from ADO.NET.
 
 ![Configuration Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/sqlTab.png)
 
-1. Connections and how long each connection is opened for
-1. Commands associated with those Connections, number of records affected, how long the command took to execute and any errors that may have occurred 
-1. Transactions and which commands are associated with those Transactions and end status 
-1. Additionally, the connection and command timing information is feed into the timeline, filling previously undefined gaps 
-
 **Errors**
 ![Error Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/sqlTabError.png) 
+
 **Transactions**
 ![Transactions](//raw.github.com/wiki/Glimpse/Glimpse/images/sqlTabTransactions.png) 
+
 **Timeline**
 ![Timeline](//raw.github.com/wiki/Glimpse/Glimpse/images/sqlTabTimeline.png) 
 
-### Relevant packages
+## Layout
+
+1. **Connections** and how long each connection is opened for
+1. **Commands** associated with those Connections, number of records affected, how long the command took to execute and any errors that may have occurred 
+1. **Transactions** and which commands are associated with those Transactions and end status 
+1. **Timeline:** Additionally, the connection and command timing information is feed into the timeline, filling previously undefined gaps 
+
+## Relevant Packages
+
 As usual, to get up and running simply go to Nuget and download the relevant package:
 
 * [Glimpse EF4.3](http://nuget.org/packages/Glimpse.EF43) – Install-Package Glimpse.EF43
@@ -29,7 +34,7 @@ OR if you are just using ADO directly:
 
 Also, just because you have a `Glimpse.MVC` package installed doesn't mean you automatically get these packages. You need to download the `Glimpse.EF` (or `Glimpse.ADO`) packages separately.
 
-### Technical Details
+## Technical Details
 As you might know, most of the EF’s infrastructure ends up leveraging ADO's `DbProviderFactory` infrastructure. As such, this is the where we tap in and from this, we get a fair amount for free (this what also happens to be how we get the build of our raw ADO support).
 
 We also tap into the `DbConnectionFactory` and in Entity Framework 6 we tap `IDbProviderFactoryService` and DbProviderServices via the new `IDbDependencyResolver` infrastructure the EF team has provided. With this I believe we catch the majority of use cases.
