@@ -1,8 +1,4 @@
-# Extensions Gallery
-
-Before leveraging the [Glimpse extensibility model](Extensibility) to add functionality to Glimpse, first check to see if someone already has.
-
-There are three ways to find Glimpse extensions:
+Before leveraging the [Glimpse extensibility model](Extensibility) to add functionality to Glimpse, first check to see if someone already has. There are three main ways to find Glimpse extensions:
 
 ## 1. NuGet.org
 
