@@ -12,7 +12,7 @@ Glimpse can be extended with .NET code right from a web application or a referen
 Full server side [API documentation](https://github.com/Glimpse/Glimpse/raw/master/source/Glimpse.Core.Net45/NuSpec/docs/Glimpse.Core.Documentation.chm) is available as a downloadable `.CHM` file.
 
 ### ADO Integration
-If you're having trouble seeing your data in the SQL tab, you may need to set up [ADO Integration](ADO-Integration) manually.
+If you're having trouble seeing your data in the SQL tab, you may need to set up [ADO Integration](Manual-ADO-Integration) manually.
 
 ## Client Side 
 The Glimpse client has a extensibility model which can be used to customise the look and feel of your tabs, make client side observations about the browser or inspect how various client side frameworks are operating. 
