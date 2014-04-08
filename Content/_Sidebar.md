@@ -1,4 +1,4 @@
-* [Getting started](/Docs/)
+* [Getting Started](/Docs/)
 * [Tabs](Tabs)
 * [Runtime Policies](Runtime-Policies)
 * [Configuration](Configuration)
