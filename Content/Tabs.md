@@ -1,5 +1,9 @@
 The diagnostics information displayed in the Glimpse panel is organised into tabs. Each tab contains data specific to various server side concerns, and comes as part of a NuGet package.
 
+##Concepts 
+
+Tabs are one of two main means (the other being [Heads-up Display](Heads-up-Display)) by which data is is transfered from the core of Glimpse to the UI. The tabs that are shown are driven by which packages you have referenced or have [created yourself](Custom-Tabs).
+
 ###Make your own
 
 Are you interested in creating your own tabs? It really is quite easy and straight forward.
@@ -8,7 +12,7 @@ Are you interested in creating your own tabs? It really is quite easy and straig
 
 ##Core
 
-These tabs are part of the core `Glimpse` package, and so are always part of a Glimpse installation. They are not specific to any web development framework. These tabs fall into two categories:
+These tabs are part of the core `Glimpse` package, and so are always part of a Glimpse installation. They are not specific to any web development framework:
 
 ###Tabs
 
