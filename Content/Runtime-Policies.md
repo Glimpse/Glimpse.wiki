@@ -4,7 +4,7 @@
 
 As mentioned, to make sure Glimpse doesn’t show possibly sensitive diagnostic data, it leverages Runtime Policies. These authorizes or prevents the Glimpse Runtime from returning the aggregated data or even from running in the first place – all of this is determined per request. 
 
-###Default Setup
+###Default Security
 
 An example of this is the Glimpse cookie. This is what drives the “Turn Glimpse On” button in the `glimpse.axd` and is checked by the `ControlCookiePolicy`. That said, it is **not** used to prevent access to aggregated data but rather to inform the Glimpse Runtime whether or not it should collect information during the execution of a request.
 
