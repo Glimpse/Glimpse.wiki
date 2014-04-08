@@ -1,5 +1,11 @@
 The diagnostics information displayed in the Glimpse panel is organised into tabs. Each tab contains data specific to various server side concerns, and comes as part of a NuGet package.
 
+###Make your own
+
+Are you interested in creating your own tabs? It really is quite easy and straight forward.
+
+ - [Creating your own custom tabs](Custom-Tabs)
+
 ##Core
 
 These tabs are part of the core `Glimpse` package, and so are always part of a Glimpse installation. They are not specific to any web development framework. These tabs fall into two categories:
