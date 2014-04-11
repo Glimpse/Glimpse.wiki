@@ -28,9 +28,9 @@ Glimpse has a feature which allows you to look at the "debug information" for pa
 ### Setup
 
  - First you need to make sure that Glimpse is installed on the production site and turned on
-     - To do this, you will want to ensure that the [Local Policy](Custom-Runtime-Policy) is [disabled](Troubleshooting) so that Glimpse can be accessed
+     - To do this, you will want to ensure that the [Local Policy](Rumtime-Policies) is [disabled](Troubleshooting) so that Glimpse can be accessed
  - Next, you will want to flag their "session" as having Glimpse enabled in a **read only** capacity (meaning Glimpse will collect the information but they can't view it)
-     - Typically this is done by setting a flag on their (perhaps in the `user` table or another like mechanism) and having a [Custom Runtime Policy](Custom-Runtime-Policy) look for that flag
+     - Typically this is done by setting a flag on their (perhaps in the `user` table or another like mechanism) and having a [Custom Runtime Policy](Custom-Rumtime-Policies) look for that flag
  - Once setup, we can now ask the user to load the problematic page again and you will be able to track their movements through the site as they replicate the problem 
 
 ### Tracking

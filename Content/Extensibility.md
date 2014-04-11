@@ -4,7 +4,7 @@ In addition to being open source, Glimpse is also highly extensible. Many commun
 Glimpse can be extended with .NET code right from a web application or a referenced assembly. Common points of extension include:
 
  - `ITab` - [Custom Tabs](Custom-Tabs) allow additional tabs can be added to the Glimpse client.
- - `IRuntimePolicy` - [Custom Runtime Policies](Custom-Runtime-Policy) harden (or soften) the rules used for when Glimpse should be run through the use of custom policy implementations. 
+ - `IRuntimePolicy` - [Custom Runtime Policies](Custom-Rumtime-Policies) harden (or soften) the rules used for when Glimpse should be run through the use of custom policy implementations. 
  - `IInspector` - [Custom Inspectors]() provides the means by which a Tab can setup any listeners, proxies, etc that are needed to gather the data needed the corresponding Tab.
  - `ISerializationConverter` - [Custom Serialization Converters]() allow you to control how a given object type is serilized out the to the client.
  - `IClientScript` - [Custom Client Scripts]() are a way by which you can tell Glimpse that you want to include additional scripts into the page (typically used for client side plugins).

@@ -49,7 +49,7 @@ If you love Glimpse, tell others about it! Present Glimpse at a company tech tal
 Get the best out of Glimpse by writing your own extension to expose diagnostic data that is meaningful for your applications. Creating extensions is easy, check [the docs](Custom-Tabs) or reference an [open source extension](/Extensions) to get started.
 
  - [Creating your own custom extensions and tabs](Custom-Tabs)
- - [Creating your own custom runtime policies](Custom-Runtime-Policy)
+ - [Creating your own custom runtime policies](Custom-Rumtime-Policies)
 
 ## Documentation
 
