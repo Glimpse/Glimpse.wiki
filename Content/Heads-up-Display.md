@@ -2,7 +2,7 @@
 
 ![HUD Intro](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_intro.png)
 
-[See video of HUD in action](https://www.youtube.com/watch?v=iJ9aW8Un7q4)
+[See launch video of HUD in action](https://www.youtube.com/watch?v=iJ9aW8Un7q4)
 
 ## Overview
 
