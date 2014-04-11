@@ -1,6 +1,7 @@
 * [Getting Started](/Docs/)
 * [Tabs](Tabs)
 * [Runtime Policies](Runtime-Policies)
+* [Heads-up Display](Heads-up-Display)
 * [Configuration](Configuration)
 * [Extensibility](Extensibility)
 * [Contributing](Contributing)
