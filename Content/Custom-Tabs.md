@@ -142,7 +142,7 @@ Out of the box, Glimpse tries to layout your data based on the "shape" of the da
         } 
     }
 
-The full interface of what is supported, hasn't been fully documented yet. That said, the [client rendering demo](glimpseclient.azurewebsites.net/test/Layout.html) has lots of examples of what is possible.
+The full interface of what is supported, hasn't been fully documented yet. That said, the [client rendering demo](http://glimpseclient.azurewebsites.net/test/Layout.html) has lots of examples of what is possible.
 	
 ###Setup Hook - `ITabSetup`
 
