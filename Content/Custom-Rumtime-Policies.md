@@ -44,7 +44,7 @@ The stub shows an example of a policy that only allows Glimpse to run for users 
 
 > Glimpse allows for several runtime policies to be configured at any given time, but will only operate under the lowest policy returned by the collection.
 
-##More Exmpales
+##More Examples
 
 Here are some more examples of whats possible with creating different policies, 
 
