@@ -186,7 +186,7 @@ Implementing  the `IKey` on your interface lets you control the key that is gene
         }
     } 
 
-##More Exmpales
+##More Examples
 
 Here are some more examples of whats possible with creating different plugins, 
 
