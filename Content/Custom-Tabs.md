@@ -1,4 +1,4 @@
-Tabs are used in the Glimpse client to logically separate diagnostics data and provide for extensibility. Out of the box, [we supply a number of tabs](Tabs), but its incredibly easy to creat your own tabs. 
+Tabs are used in the Glimpse client to logically separate diagnostics data and provide for extensibility. Out of the box, [we supply a number of tabs](Tabs), but its incredibly easy to create your own tabs. 
 
 Here we are looking at how you create your own tabs, showing the data that you care about.
 
