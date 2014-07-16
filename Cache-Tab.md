@@ -1,0 +1,1 @@
+The Cache tab provides insight into the state of the application’s usage of data caching via the HttpRuntime.Cache object.
