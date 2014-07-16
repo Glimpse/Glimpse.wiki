@@ -33,6 +33,7 @@ The `Glimpse.AspNet` package adds these tabs to Glimpse, which can be used for d
 
 ###Tabs
 
+ * [Cache](Cache-Tab)
  * [Configuration](Configuration-Tab)
  * [Environment](Environment-Tab)
  * [Request](Request-Tab)
