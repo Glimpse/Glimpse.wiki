@@ -4,10 +4,10 @@ At it's core, Glimpse is configured with a custom section called `<glimpse>` in 
 
 Configuration options:
 
- - [Minimal Configuration](Configuration#minimal-configuration)
- - [Configuring Tabs](Configuration#configuring-tabs)
- - [Configuring Runtime policy](Configuration#configuring-runtime-policy)
- - [Configuring Logging](Configuration#configuring-logging)
+ - [Minimal Configuration](#minimal-configuration)
+ - [Configuring Tabs](#configuring-tabs)
+ - [Configuring Runtime policy](#configuring-runtime-policy)
+ - [Configuring Logging](#configuring-logging)
 
 ##Minimal configuration
 
