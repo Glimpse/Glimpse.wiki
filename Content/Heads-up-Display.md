@@ -6,7 +6,7 @@
 
 ## Overview
 
-Historically, app developers usually missed subtle performance changes made while in the development phase, perf testing was often left until the project completed. Additionally, it was difficult to the request and response pipeline was operating like you expected (for example, which route was matched, which action methods were invoked). HUD provides rich profile information on every page in every environment (development, test and when configured, in production). HUD displays in real time the most important timing information broken down by browser (HTTP), server (HOST) and AJAX.
+Historically, app developers often missed subtle performance changes made while in the development phase, perf testing was often left until the project completed. Additionally, it was difficult to know that what you had just developed is operating like you expected (for example, which route was matched, which action methods were invoked). HUD provides rich profile information on every page in every environment (development, test and when configured, in production). HUD displays in real time the most important timing information broken down by browser (HTTP), server (HOST) and AJAX.
 
 ![HUD Detail](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Detail.png)
 
@@ -23,7 +23,7 @@ This is everything to do with the request. Here we break it down into a few key 
  - **Request:** Total request time from request to the DOM ready event.
  - **Wire:** Total time on the network – including DNS lookup, sending of request, receiving response.
  - **Server:** Total time on the server.
- - **Client:** Total time once client kicks in to dom ready
+ - **Client:** Total time once client kicks in to DOM ready.
  
 The popup provides the following additional information:
 
@@ -39,9 +39,9 @@ Once the request hits the server, the Host section shows the key points. This ai
 
 ![HUD Host](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Host.png)
 
- - **Action:** How long root Action took to execute.
+ - **Action:** How long root action took to execute.
  - **View:** How long root View took to render.
- - **Controller/Action:** Name of the root Controller and Action.
+ - **Controller/Action:** Name of the root controller and action.
  - **DB Queries:** Total query duration and number of all SQL queries.
 
 The popup provides the following additional information:
@@ -49,7 +49,7 @@ The popup provides the following additional information:
 ![HUD Host Popup](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Host_Pop.png)
 
  - **Server:** Total time on the server.
- - **DB Connections:** Total query duration and number of DB queries. A high number of DB queries can be significant with high latency to the database (for example in cloud apps).
+ - **DB Connections:** Total query duration and number of DB queries. A high number of DB queries can be significant when there is high latency to the database (for example in cloud apps).
 
 We also show a listing of the core events that occur on the server:
 
@@ -66,10 +66,10 @@ Lastly, is the AJAX section, which shows high-level details of any requests that
 
 ![HUD Ajax](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Ajax.png)
 
- - **Count:** Total Ajax requests detected on this page
- - **Details:** Last **2** requests that have occurred
+ - **Count:** Total Ajax requests detected on this page.
+ - **Details:** Last **2** requests that have occurred.
 
-In addition to this, the popup shows the last **6** requests to have occurred as well as a few additional pieces of information:
+Additionally, the popup shows the last **6** requests to have occurred as well as a few additional pieces of information:
 
 ![HUD Ajax Popup](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Ajax_Pop.png)
 
