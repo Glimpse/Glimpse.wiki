@@ -20,7 +20,7 @@ So you need to replace the `LocalPolicy` with your own custom security policy. T
 
 Are you interested in learning more about creating your own Runtime Policies and controlling when Glimpse runs for in your system (i.e. only if "Administrator" is logged on or some other arbitrary logic)? It really is quite easy.
 
- - [Creating your own custom runtime policies](Custom-Rumtime-Policies)
+ - [Creating your own custom runtime policies](Custom-Runtime-Policies)
 
 ##Core
 
