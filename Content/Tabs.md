@@ -60,7 +60,7 @@ In addition to the ASP.NET tabs above, the `Glimpse.Mvc4`, `Glimpse.Mvc3` and `G
 
 * [Glimpse MVC3](http://nuget.org/packages/Glimpse.MVC3) - `Install-Package Glimpse.MVC3`
 * [Glimpse MVC4](http://nuget.org/packages/Glimpse.MVC4) - `Install-Package Glimpse.MVC4`
-* [Glimpse MVC5](http://nuget.org/packages/Glimpse.MVC5) - `Install-Package Glimpse.MVC4`
+* [Glimpse MVC5](http://nuget.org/packages/Glimpse.MVC5) - `Install-Package Glimpse.MVC5`
 
 ##ADO.NET & EF
 
