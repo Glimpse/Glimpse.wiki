@@ -121,7 +121,7 @@ Glimpse will never be allowed more permissions than the `defaultRuntimePolicy` a
 - `PersistResults`: Allows Glimpse to only capture request metadata.
 - `ModifyResponseHeaders`: Allows Glimpse to write custom headers and set cookies on HTTP responses in addition to capturing and persisting results.
 - `ModifyResponseBody`: Allows Glimpse to write to a HTTP response body, in addition to modifying headers and to capture and persist results.
-- `DisplayGlimpseClient`: Allows Glimpse to write the Glimpse JavaScript client `<script>` tag to the HTTP response body, in addition to writting headers and to capture and persist results.
+- `DisplayGlimpseClient`: Allows Glimpse to write the Glimpse JavaScript client `<script>` tag to the HTTP response body, in addition to writing headers and to capture and persist results.
 - `On`: Allows Glimpse to run all above mentioned operations against an HTTP request/response.
 
 In addition to the above policy configuration options, some policies allow for additional configuration:
