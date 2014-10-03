@@ -10,7 +10,7 @@ The Views tab displays all calls made to configured View Engine(s) and View(s).
 
  - **Why are you showing me non matches (i.e. rows that aren't yellow)?**
 
-   As this tab is trying to show you how MVC is searching View Egines within your site, its important to show the non matches that are made. This helps you make decisions as to whether any optimizations can be made in this area (i.e. removing unused View Engines) or where something is not behaving as expected.
+   As this tab is trying to show you how MVC is searching View Engines within your site, its important to show the non matches that are made. This helps you make decisions as to whether any optimizations can be made in this area (i.e. removing unused View Engines) or where something is not behaving as expected.
 
 ## Tips and tricks
 
