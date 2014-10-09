@@ -12,9 +12,10 @@ All is not lost however. Glimpse is secure by default because it registers, out 
 
 ###Running Remotely
 
-Now if you remove the `LocalPolicy`, then basically everything is out in the open. There is nothing protecting you from having Glimpse gathering diagnostics and returning this to the person making the request. You could disable Glimpse completely in the `web.config` by setting the `defaultRuntimePolicy="Off"` in the glimpse config section, but then there is not much for you to personally get either.
+Now if you remove the `LocalPolicy`, there is no security policy and every request can display all the Glimpse data. You could disable Glimpse completely in the `web.config` by setting the `defaultRuntimePolicy="Off"` in the glimpse config section, but then no one would be able to gather Glimpse data.
 
-So you need to replace the `LocalPolicy` with your own custom security policy. This sounds harder than it is – usually only a few lines of code are involved. There might already be an example of such a policy in your project (albeit commented out) if you installed the `Glimpse.AspNet` NuGet package, just look for a file named `GlimpseSecurityPolicy.cs`.
+So you need to replace the `LocalPolicy` with your own custom security policy. For example, to allow only users in the *Administration* role to see Glimpse data, remove the comments from the `GlimpseSecurityPolicy.cs` file. (This is available if you have installed the `Glimpse.AspNet` NuGet package.) See  [Creating your own custom runtime policies](Custom-Runtime-Policies)
+
 
 ###Make your own
 
