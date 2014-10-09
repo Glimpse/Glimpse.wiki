@@ -1,6 +1,6 @@
-When installing Glimpse via Nuget, all of this configuration is taken care of for you. So you only need to worry about the details, when you want to change something or take manual control.
+When Glimpse is installed from NuGet, it is configured with settings that work for most web apps. You can easily make changes to the configuration to meet your requirements.
 
-At it's core, Glimpse is configured with a custom section called `<glimpse>` in your web application's `web.config` file. [Installing](Installing) using NuGet will automatically update `web.config` to the minimal configuration.
+At its core, Glimpse is configured with a custom section called `<glimpse>` in your web application's `web.config` file. [Installing](Installing) using NuGet will automatically update `web.config` to the minimal configuration.
 
 Configuration options:
 
@@ -9,13 +9,14 @@ Configuration options:
  - [Configuring Runtime policy](#configuring-runtime-policy)
  - [Configuring Logging](#configuring-logging)
 
-##Minimal configuration
+
+###<a name="minimal-configuration"></a>Minimal Configuration
 
 Glimpse's minimal configuration adds a custom configuration section, and registers a HTTP module and HTTP handler.
 
 ###Custom section
 
-Glimpse needs a custom `<section>` in the `<configSections>`, named `glimpse`, in `web.config`.
+Glimpse adds a custom `<section>` in the `<configSections>`, named `glimpse`, in the `web.config` file.
 
 	<configuration>
 		<configSections>
@@ -25,20 +26,9 @@ Glimpse needs a custom `<section>` in the `<configSections>`, named `glimpse`, i
 
 ###HTTP module and HTTP handler
 
-Glimpse needs a custom HTTP module and HTTP handler with ASP.NET, in the `<system.web>` section if you have IIS 6 or earlier, or in the `<system.webServer>` section for later versions of IIS.
+Glimpse adds a custom HTTP module and HTTP handler with ASP.NET.  
 
-For `<system.web>`:
-
-	<system.web>
-		<httpModules>
-			<add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet"/>
-		</httpModules>
-		<httpHandlers>
-			<add path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"/>
-		</httpHandlers>
-	</system.web>
-
-For `<system.webServer>`:
+Under `<system.webServer>`,  for in IIS 7 and higher:
 
 	<system.webServer>
 		<modules>
@@ -49,15 +39,28 @@ For `<system.webServer>`:
 		</handlers>
 	</system.webServer>
 
+Under `<system.web>`, for in IIS 6 and lower:
+
+	<system.web>
+		<httpModules>
+			<add name="Glimpse" type="Glimpse.AspNet.HttpModule, Glimpse.AspNet"/>
+		</httpModules>
+		<httpHandlers>
+			<add path="glimpse.axd" verb="GET" type="Glimpse.AspNet.HttpHandler, Glimpse.AspNet"/>
+		</httpHandlers>
+	</system.web>
+
+
 ## Changing the configuration
 
 You can change Glimpse's behavior by:
 
-- changing which tabs are displayed
-- enabling, disabling and customizing security policies
-- changing the logging level
+- Changing which tabs are displayed.
+- Enabling, disabling and customizing security policies.
+- Changing the logging level.
 
-###Configuring tabs
+
+###<a name="configuring-tabs"></a>Configuring Tabs
 
 You can disable Glimpse tabs by instructing Glimpse to ignore their types:
 
@@ -89,13 +92,29 @@ The default Glimpse tabs are:
 - ADO.NET:
     - [SQL](sql-tab) - `Glimpse.ADO.Tab.SQL`
 
+The following markup disables several tabs:
+
+    <glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+        <tabs>
+          <ignoredTypes>
+            <add type="Glimpse.AspNet.Tab.Configuration, Glimpse.AspNet"/>
+            <add type="Glimpse.Core.Tab.Timeline, Glimpse.Core"/>
+            <add type="Glimpse.Core.Tab.Trace, Glimpse.Core"/>
+            <add type="Glimpse.AspNet.Tab.Environment, Glimpse.AspNet"/>
+            <add type="Glimpse.AspNet.Tab.Request, Glimpse.AspNet"/>
+          </ignoredTypes>
+        </tabs>
+    </glimpse>
+
+
 You can't disable the Ajax or History tabs, because they're integral to Glimpse.
 
-###Configuring runtime policy
+
+###<a name="configuring-runtime-policy"></a>Configuring runtime policy
 
 Policies control what Glimpse is allowed to do to any given request. Policies can be disabled and customized to simplify some scenarios.
 
-For example, to run Glimpse on a remote server (like a server in Windows Azure), disable the `LocalPolicy`:
+For example, to run Glimpse on a remote server (for example on Azure), disable the `LocalPolicy`:
 
 	<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd" >
 		<runtimePolicies>
@@ -104,6 +123,9 @@ For example, to run Glimpse on a remote server (like a server in Windows Azure),
 			</ignoredTypes>
 		</runtimePolicies>
 	</glimpse>
+
+Security warning: When the markup above is used and local policy is ignored, every request can display Glimpse data. Production apps should limit who can view Glimpse data. See 
+ - [Creating your own custom runtime policies](Custom-Runtime-Policies)
 
 Similarly, the `ControlCookiePolicy` can be disabled to remove the need to turn Glimpse on and off in the browser:
 
@@ -157,7 +179,8 @@ In addition to the above policy configuration options, some policies allow for a
 		</runtimePolicies>
 	</glimpse>
 
-###Configuring logging
+
+###<a name="configuring-logging"></a>Configuring logging
 
 If you're having problems with Glimpse, you can enable the internal Glimpse diagnostics log:
 
