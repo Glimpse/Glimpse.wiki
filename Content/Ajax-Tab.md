@@ -31,7 +31,7 @@ The Ajax request currently looked at is highlighted in yellow.
 
  - **I'm seeing requests my requests crossed out, what does this mean?**
 
-   This means the request was identified as a Ajax request (we do this by looking for an http header "X-Requested-With" with the value "XMLHttpRequest" in the request) but for some reason Glimpse did not provide the debug data on the server. This may be because you are using a Content-Type other that text/html in your Ajax calls. Many people use JSON or XML as there content type. To enable Glimpse for such requests add the following to the Glimpse configuration node:
+   This means the request was identified as a Ajax request (we do this by looking for an http header "X-Requested-With" with the value "XMLHttpRequest" in the request) but for some reason Glimpse did not provide the debug data on the server. This may be because you are using a Content-Type other that text/html in your Ajax calls. Many people use JSON or XML as their content type. To enable Glimpse for such requests add the following to the Glimpse configuration node:
 
 Example:
 
@@ -45,4 +45,4 @@ Example:
 
 While for a normal page request, Glimpse adds the "debug data" to the end of the page, this is not possible for an Ajax request.
 
-Instead it saved the debug information for the request on the server and creates a unique Id to identify it. This Id is then send to the browser in the http header of the Ajax response. The Glimpse client side component picks up that Id and issues a new request to the server to get the debug information. When you click the 'Inspect' link it re-fills the Glimpse panel with the information of the Ajax request.
+Instead, it saves the debug information for the request on the server and creates a unique Id to identify it. This Id is then sent to the browser in the http header of the Ajax response. The Glimpse client side component picks up that Id and issues a new request to the server to get the debug information. When you click the 'Inspect' link it re-fills the Glimpse panel with the information of the Ajax request.
