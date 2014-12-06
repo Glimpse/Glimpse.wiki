@@ -21,7 +21,7 @@ In Visual Studio, in the Solution Explorer, right-click on your web project and 
 ![NuGet Package Manager Interface](//raw.github.com/wiki/Glimpse/Glimpse/images/manageNuGetPackages.png)
 
  - For an ASP.NET Webforms project, select the **Glimpse.WebForms** package and click **Install**.
- - For an ASP.NET MVC project, select **Glimpse.Mvc4**, **Glimpse.Mvc3**, or **Glimpse.Mvc3** and click **Install**.
+ - For an ASP.NET MVC project, select **Glimpse.Mvc5**, **Glimpse.Mvc4**, or **Glimpse.Mvc3** and click **Install**.
 
 _**Note:** The Glimpse Core (`Glimpse`) package contains the Glimpse framework infrastructure, and will be installed as part of the other Glimpse packages; you shouldn't install it on its own._
  
