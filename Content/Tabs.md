@@ -2,11 +2,11 @@ The diagnostics information displayed in the Glimpse panel is organised into tab
 
 ##Concepts 
 
-Tabs are one of two main means (the other being [Heads-up Display](Heads-up-Display)) by which data is is transfered from the core of Glimpse to the UI. The tabs that are shown are driven by which packages you have referenced or have [created yourself](Custom-Tabs).
+Tabs are one of two main means (the other being [Heads-up Display](Heads-up-Display)) by which data is is transferred from the core of Glimpse to the UI. The tabs that are shown are driven by which packages you have referenced or have [created yourself](Custom-Tabs).
 
 ###Make your own
 
-Are you interested in creating your own tabs? It really is quite easy and straight forward.
+Are you interested in creating your own tabs? It's easy and straight forward.
 
  - [Creating your own custom tabs](Custom-Tabs)
 
@@ -33,9 +33,9 @@ The `Glimpse.AspNet` package adds these tabs to Glimpse, which can be used for d
 
 ###Tabs
 
- * [Cache](Cache-Tab)
  * [Configuration](Configuration-Tab)
  * [Environment](Environment-Tab)
+ * [Model Binding](Model-Binding-Tab)
  * [Request](Request-Tab)
  * [Routes](Routes-Tab)
  * [Server](Server-Tab)
