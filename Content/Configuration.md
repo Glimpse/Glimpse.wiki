@@ -9,12 +9,12 @@ Configuration options:
  - [Configuring Runtime policy](#configuring-runtime-policy)
  - [Configuring Logging](#configuring-logging)
 
-
-###<a name="minimal-configuration"></a>Minimal Configuration
+<a name="minimal-configuration"></a>
+### Minimal Configuration
 
 Glimpse's minimal configuration adds a custom configuration section, and registers a HTTP module and HTTP handler.
 
-###Custom section
+### Custom section
 
 Glimpse adds a custom `<section>` in the `<configSections>`, named `glimpse`, in the `web.config` file.
 
@@ -24,7 +24,7 @@ Glimpse adds a custom `<section>` in the `<configSections>`, named `glimpse`, in
 		</configSections>
 	</configuration>
 
-###HTTP module and HTTP handler
+### HTTP module and HTTP handler
 
 Glimpse adds a custom HTTP module and HTTP handler with ASP.NET.  
 
@@ -59,8 +59,8 @@ You can change Glimpse's behavior by:
 - Enabling, disabling and customizing security policies.
 - Changing the logging level.
 
-
-###<a name="configuring-tabs"></a>Configuring Tabs
+<a name="configuring-tabs"></a>
+### Configuring Tabs
 
 You can disable Glimpse tabs by instructing Glimpse to ignore their types:
 
@@ -109,8 +109,8 @@ The following markup disables several tabs:
 
 You can't disable the Ajax or History tabs, because they're integral to Glimpse.
 
-
-###<a name="configuring-runtime-policy"></a>Configuring runtime policy
+<a name="configuring-runtime-policy"></a>
+### Configuring runtime policy
 
 Policies control what Glimpse is allowed to do to any given request. Policies can be disabled and customized to simplify some scenarios.
 
@@ -179,8 +179,8 @@ In addition to the above policy configuration options, some policies allow for a
 		</runtimePolicies>
 	</glimpse>
 
-
-###<a name="configuring-logging"></a>Configuring logging
+<a name="configuring-logging"></a>
+### Configuring logging
 
 If you're having problems with Glimpse, you can enable the internal Glimpse diagnostics log:
 
