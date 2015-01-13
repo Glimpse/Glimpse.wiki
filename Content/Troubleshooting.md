@@ -57,6 +57,20 @@ To find out more about setting this up, read the following:
 
  - [Manual ADO Integration](Manual-ADO-Integration)
 
+## Problem: Configuration exception with child application
+
+If you have a child application, you may see exceptions like this:
+
+> The value of the property 'type' cannot be parsed. The error is: Could not load file or assembly 'Glimpse.{X}' or one of its dependencies. The system cannot find the file specified.
+
+This problem can be solved by wrapping the `<glimpse>` element in a `<location>` section:
+
+    <location path="." inheritInChildApplications="false">
+      <glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+        ...
+      </glimpse>
+    </location>
+
 ## Question: How can I see the `Post` data in the case of the PRG scenario?
 
 By default, Glimpse shows you the data associated with the last request (whether that be a `Post` or `Get`), you may not see binding information in **Post/Redirect/Get** scenarios - As the binding Information is associated with the original `Post` but then the following `Get` is what Glimpse will show.
