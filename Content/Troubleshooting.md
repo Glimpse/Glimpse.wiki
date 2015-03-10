@@ -76,3 +76,39 @@ This problem can be solved by wrapping the `<glimpse>` element in a `<location>`
 By default, Glimpse shows you the data associated with the last request (whether that be a `Post` or `Get`), you may not see binding information in **Post/Redirect/Get** scenarios - As the binding Information is associated with the original `Post` but then the following `Get` is what Glimpse will show.
 
 In the near future (hopefully release v2 timeframe) we will make this experience better. In the mean time you can use the [History tab](History-Tab) to pull out the original `Post` request from the session.
+
+## Problem: Getting a System.NullReferenceException in one of the Tabs when accessing the Session object
+
+Most of the AspNet tabs executes on the [`RuntimeEvent.EndRequest`](https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Core/Extensibility/RuntimeEvent.cs) event, this means that the tab will execute after the Http Request has ended, which also happens after access to the Session object has ended, if for some reason Glimpse tries to access the `Session` object to render the contents of a tab you may get a `System.NullReferenceException`.  
+ 
+A possible scenario would be if your code access the `Session` object in a method that is used to render a property in your view:
+```C#
+public static string ToStringCurrentCulture(this decimal obj)
+{
+    return obj.ToString("N2", (CultureInfo)HttpContext.Current.Session["culture"]);
+}
+```
+The code above would result in a `System.NullReferenceException` in the [Metadata Tab](https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Mvc/Tab/Metadata.cs) because it runs after Glimpse can no longer access the `Session` object.  
+
+This problem can be solved by implementing your own custom tab that would run on `RuntimeEvent.EndSessionAccess`:
+```C#
+public class MyMetadataTab : Glimpse.Mvc.Tab.Metadata
+{
+    public override RuntimeEvent ExecuteOn
+    {
+        get { return RuntimeEvent.EndSessionAccess; }
+    }
+}
+```
+Then you must ignore the original Metadata tab by adapting your `web.config`:
+```XML
+<glimpse defaultRuntimePolicy="On" endpointBaseUri="~/Glimpse.axd">
+    ...
+    <tabs>
+        <ignoredTypes>
+            <add type="Glimpse.Mvc.Tab.Metadata, Glimpse.Mvc" />
+        </ignoredTypes>
+    </tabs>
+</glimpse>
+```
+That way Glimpse can access the Session object to render your tab.
