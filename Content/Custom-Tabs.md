@@ -186,6 +186,21 @@ Implementing  the `IKey` on your interface lets you control the key that is gene
         }
     } 
 
+###Customizing the RuntimeEvent from a tab
+
+Sometimes you may want to customize to which event your tab hooks, this makes a difference when you try to access objects that can be disposed depending on the [RuntimeEvent](https://github.com/Glimpse/Glimpse/blob/master/source/Glimpse.Core/Extensibility/RuntimeEvent.cs) used. For example: if your tab tries to access the Session object from AspNet and you use the RuntimeEvent.EndRequest you will get a `System.NullReferenceException` because the session object is already disposed.
+
+You can change the event of a custom tab overriding the `ExecuteOn` property:
+
+```C#
+public class MyMetadataTab : Glimpse.Mvc.Tab.Metadata
+{
+    public override RuntimeEvent ExecuteOn
+    {
+        get { return RuntimeEvent.EndSessionAccess; }
+    }
+}
+```
 ##More Examples
 
 Here are some more examples of whats possible with creating different plugins, 
