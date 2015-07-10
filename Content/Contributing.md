@@ -1,4 +1,4 @@
-Open source projects thrive on contributions from the developer community. Would like to get involved? There is plenty that you can do to help!
+Open source projects thrive on contributions from the developer community. Would you like to get involved? There is plenty that you can do to help!
 
 This is a general guide about how to contribute to Glimpse. It is not a set of hard and fast rules. Any questions, concerns or suggestions should be raised on the [Glimpse Developers List](https://groups.google.com/forum/?fromgroups#!forum/getglimpse-dev).
 
