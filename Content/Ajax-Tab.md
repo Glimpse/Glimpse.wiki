@@ -35,6 +35,7 @@ The Ajax request currently looked at is highlighted in yellow.
 
 Example:
 
+```
   <runtimePolicies>
     <contentTypes>
        <add contentType="text/html" />
@@ -42,6 +43,7 @@ Example:
        <add contentType="application/json" />
     </contentTypes>
   </runtimePolicies>
+```
 
 ## How does it work
 
