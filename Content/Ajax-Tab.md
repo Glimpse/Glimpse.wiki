@@ -35,11 +35,13 @@ The Ajax request currently looked at is highlighted in yellow.
 
 Example:
 
+  <runtimePolicies>
     <contentTypes>
        <add contentType="text/html" />
        <add contentType="text/xml" />
        <add contentType="application/json" />
     </contentTypes>
+  </runtimePolicies>
 
 ## How does it work
 
