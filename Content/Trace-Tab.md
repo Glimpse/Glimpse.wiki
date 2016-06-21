@@ -18,9 +18,7 @@ The Trace tab shows any messages traced to `System.Diagnostics.Trace` or `System
     - Trace.TraceWarning("...") : void
     - Trace.TraceError("...") : void
     - Trace.TraceInformation("...") : void
-    - Debug.TraceWarning("...") : void
-    - Debug.TraceError("...") : void
-    - Debug.TraceInformation("...") : void
+    - Debug.Write("...") : void
 
     See full list of [Trace](http://msdn.microsoft.com/en-us/library/system.diagnostics.trace.aspx) & [Debug](http://msdn.microsoft.com/en-us/library/system.diagnostics.debug.aspx) methods on MSDN
 
