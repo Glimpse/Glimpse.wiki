@@ -2,7 +2,7 @@ The diagnostics information displayed in the Glimpse panel is organised into tab
 
 ##Concepts 
 
-Tabs are one of two main means (the other being [Heads-up Display](Heads-up-Display)) by which data is is transferred from the core of Glimpse to the UI. The tabs that are shown are driven by which packages you have referenced or have [created yourself](Custom-Tabs).
+Tabs are one of two main means (the other being [Heads-up Display](Heads-up-Display)) by which data is transferred from the core of Glimpse to the UI. The tabs that are shown are driven by which packages you have referenced or have [created yourself](Custom-Tabs).
 
 ###Make your own
 
