@@ -9,13 +9,15 @@ This tab allows you to view requests from not only your own browser, but from ot
 1. **Client Session Panel:** List of available client session's
 1. **Client Request Panel:** List of available client request's
 1. **Client Name:** Name given to the session that is being tracked by Glimpse
-1. **Method:** HTTP method used for the individual request (typically GET or POST)
-1. **Request URL:** URL that can be used identity individual requests
-1. **Browser:** Browser name that has been used for the request
-1. **Data/Time:** When the request was made
-1. **Ajax:** Whether the request was made via Ajax
-1. **Launch:** Opens a given request as the current context
 1. **Count:** Number of requests that are available to be viewed
+1. **View:** Show requests from a client
+1. **Request URL:** URL that can be used identity individual requests
+1. **Method:** HTTP method used for the individual request (typically GET or POST)
+1. **Status Code:** Response status code for a HTTP Request
+1. **Duration:** Duration time of a request in ms
+1. **Data/Time:** When the request was made
+1. **Is Ajax:** Whether the request was made via Ajax
+1. **View:** Opens a given request as the current context
 
 ## Case study
 
@@ -35,9 +37,9 @@ Glimpse has a feature which allows you to look at the "debug information" for pa
 
 ### Tracking
 
-When using the 'History' tab, you will note that the right hand side you should see a list of different clients and the number of request that were monitored by Glimpse. In the 'Client' column you should see the name that was specified by the user. Click on 'Launch' next to it to show the requests for the client.
+When using the 'History' tab, you will note that the right hand side you should see a list of different clients and the number of request that were monitored by Glimpse. In the 'Client' column you should see the name that was specified by the user. Click on 'Inspect' next to it to show the requests for the client.
 
-The History tab behaves similar to the Ajax tab, you can 'Launch' one request to see the full data about that request. On the Request tab you can verify that the request was made by a History client machine. You can further review the information to find out what may have caused the problem.
+The History tab behaves similar to the Ajax tab, you can 'Inspect' one request to see the full data about that request. On the Request tab you can verify that the request was made by a History client machine. You can further review the information to find out what may have caused the problem.
 
 It can also be helpful for local development. You can use different browsers to access your site and then compare the requests in one place.
  
