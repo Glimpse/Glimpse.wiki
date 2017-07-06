@@ -7,10 +7,9 @@ This tab allows you to view requests from not only your own browser, but from ot
 ## Layout
 
 1. **Client Session Panel:** List of available client session's
-1. **Client Name:** Name given to the session that is being tracked by Glimpse
+1. **Client:** Name given to the session that is being tracked by Glimpse
 1. **Count:** Number of requests that are available to be viewed
 1. **View:** Show requests from a client
-
 1. **Client Request Panel:** List of available client request's
 1. **Request URL:** URL that can be used identity individual requests
 1. **Method:** HTTP method used for the individual request (typically GET or POST)
