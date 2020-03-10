@@ -1,6 +1,6 @@
 Glimpse Heads-Up Display (HUD) is a mini dashboard that pulls out the most important details about a request and displays it at the bottom of your page. 
 
-![HUD Intro](//raw.githubusercontent.com/wiki/glimpse/glimpse/images/HUD_Intro.png)
+![HUD Intro](https://raw.githubusercontent.com/wiki/glimpse/glimpse/images/HUD_Intro.png)
 
 [See launch video of HUD in action](https://www.youtube.com/watch?v=iJ9aW8Un7q4)
 
