@@ -1,6 +1,6 @@
 Glimpse Heads-Up Display (HUD) is a mini dashboard that pulls out the most important details about a request and displays it at the bottom of your page. 
 
-![HUD Intro](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Intro.png)
+![HUD Intro](//../images/HUD_Intro.png)
 
 [See launch video of HUD in action](https://www.youtube.com/watch?v=iJ9aW8Un7q4)
 
@@ -8,7 +8,7 @@ Glimpse Heads-Up Display (HUD) is a mini dashboard that pulls out the most impor
 
 Historically, app developers often missed subtle performance changes made while in the development phase, perf testing was often left until the project completed. Additionally, it was difficult to know that what you had just developed is operating like you expected (for example, which route was matched, which action methods were invoked). HUD provides rich profile information on every page in every environment (development, test and when configured, in production). HUD displays in real time the most important timing information broken down by browser (HTTP), server (HOST) and AJAX.
 
-![HUD Detail](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Detail.png)
+![HUD Detail](//../images/HUD_Detail.png)
 
 ## Breakdown
 
