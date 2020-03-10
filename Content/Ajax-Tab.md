@@ -2,7 +2,7 @@ The Ajax tab shows a list of Ajax requests handled by your application.  Click t
 
 When you click 'Inspect' on a request, the request URL is shown in the status bar at the top of the Glimpse.
 
-![Ajax Tab](//raw.github.com/wiki/Glimpse/Glimpse/images/ajaxTab.png)
+![Ajax Tab](https://raw.githubusercontent.com/wiki/Glimpse/Glimpse/images/ajaxTab.png)
 
 ### Background
 By default the Glimpse panel shows information about the web page currently shown in your browser. It is likely that your page contains JavaScript that makes further requests to the server using Ajax. Because this is happening in the background and no new page is loaded in the browser, the Glimpse panel does not show information about those requests.
