@@ -46,7 +46,7 @@ Once the request hits the server, the Host section shows the key points. This ai
 
 The popup provides the following additional information:
 
-![HUD Host Popup](https://raw.githubusercontent.com.com/wiki/glimpse/glimpse/images/HUD_Host_Pop.png)
+![HUD Host Popup](https://raw.githubusercontent.com/wiki/glimpse/glimpse/images/HUD_Host_Pop.png)
 
  - **Server:** Total time on the server.
  - **DB Connections:** Total query duration and number of DB queries. A high number of DB queries can be significant when there is high latency to the database (for example in cloud apps).
