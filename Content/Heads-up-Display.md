@@ -1,6 +1,6 @@
 Glimpse Heads-Up Display (HUD) is a mini dashboard that pulls out the most important details about a request and displays it at the bottom of your page. 
 
-![HUD Intro](////raw.github.com/wiki/glimpse/glimpse/wiki/images/HUD_Intro.png)
+![HUD Intro](//raw.github.com/wiki/glimpse/glimpse/images/HUD_Intro.png)
 
 [See launch video of HUD in action](https://www.youtube.com/watch?v=iJ9aW8Un7q4)
 
@@ -8,7 +8,7 @@ Glimpse Heads-Up Display (HUD) is a mini dashboard that pulls out the most impor
 
 Historically, app developers often missed subtle performance changes made while in the development phase, perf testing was often left until the project completed. Additionally, it was difficult to know that what you had just developed is operating like you expected (for example, which route was matched, which action methods were invoked). HUD provides rich profile information on every page in every environment (development, test and when configured, in production). HUD displays in real time the most important timing information broken down by browser (HTTP), server (HOST) and AJAX.
 
-![HUD Detail](//../images/HUD_Detail.png)
+![HUD Detail](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Detail.png)
 
 ## Breakdown
 
@@ -27,7 +27,7 @@ This is everything to do with the request. Here we break it down into a few key 
  
 The popup provides the following additional information:
 
-![HUD HTTP Popup](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_HTTP_Pop.png)
+![HUD HTTP Popup](//raw.github.com/wiki/glimpse/glimpse/images/HUD_HTTP_Pop.png)
 
  - **Graph:** Shows the relative time that each part of the request takes.
  - **Host:**  Server that responded to the request.
@@ -37,7 +37,7 @@ The popup provides the following additional information:
 
 Once the request hits the server, the Host section shows the key points. This aims to merge the most important data points on the server in a meaningful, related way. The best example of this is the contextual linking of SQL queries to the actions that caused these events to occur. The breakdown is:
 
-![HUD Host](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Host.png)
+![HUD Host](//raw.github.com/wiki/glimpse/glimpse/images/HUD_Host.png)
 
  - **Action:** How long root action took to execute.
  - **View:** How long root View took to render.
@@ -46,7 +46,7 @@ Once the request hits the server, the Host section shows the key points. This ai
 
 The popup provides the following additional information:
 
-![HUD Host Popup](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Host_Pop.png)
+![HUD Host Popup](//raw.github.com.com/wiki/glimpse/glimpse/images/HUD_Host_Pop.png)
 
  - **Server:** Total time on the server.
  - **DB Connections:** Total query duration and number of DB queries. A high number of DB queries can be significant when there is high latency to the database (for example in cloud apps).
@@ -64,7 +64,7 @@ In this listing we also show any SQL queries that belong to a given event and th
 
 Lastly, is the AJAX section, which shows high-level details of any requests that your page makes. Without opening any other tool, you will instantly know when a request is made. You will also know if any errors occurred in processing the request. This is the breakdown:
 
-![HUD Ajax](//raw.github.com/wiki/Glimpse/Glimpse/images/HUD_Ajax.png)
+![HUD Ajax](//raw.github.com/wiki/glimpse/glimpse/images/HUD_Ajax.png)
 
  - **Count:** Total Ajax requests detected on this page.
  - **Details:** Last **2** requests that have occurred.
